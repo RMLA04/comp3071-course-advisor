@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Model training and results
+results/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
