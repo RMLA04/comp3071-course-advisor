@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Course Advisor
 
 An explainable AI study-planning assistant. COMP3071 Artificial Intelligence, Assignment 3.
@@ -79,3 +80,6 @@ All data is synthetic and was created for this project. No real student records 
   interests, so the recommender scores are optimistic compared with real students.
 - Timetables, course capacity and credit limits are not modelled.
 - The advisor understands English only.
+=======
+# comp3071-course-advisor
+>>>>>>> 99cf957cbf6193be8ac8c3da836efbd85078b9c3
