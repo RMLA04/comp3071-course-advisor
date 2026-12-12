@@ -140,3 +140,20 @@ def test_what_if_with_a_second_course():
 def test_what_if_on_a_passed_course_reads_well():
     r = advisor.answer("What if I get below 50 in Calculus I?", student)
     assert "had not passed Calculus I" in r.text
+
+
+def test_interests_shape_the_electives_without_slowing_the_plan():
+    early = ["PROG1", "CALC1", "PHYS1"]
+    web = advisor.plan(Profile("A", "websites, apps, backend", early, {}))
+    data = advisor.plan(Profile("B", "data mining, patterns in data, statistics", early, {}))
+    plain = advisor.planner.plan(early)
+    assert web.n_terms == data.n_terms == plain.n_terms          # interests never cost time
+    assert "MOBILE" in web.electives and "DM" in data.electives
+    assert web.elective_choice == "interests"
+
+
+def test_plan_says_when_only_one_elective_set_is_fastest():
+    p = Profile("C", "hacking", ["PROG1", "PROG2", "CALC1", "CALC2", "PHYS1", "PHYS2", "STAT1"], {})
+    plan = advisor.plan(p)
+    assert plan.elective_choice == "only_fastest"
+    assert "only combination" in advisor.answer("When can I graduate?", p).text
