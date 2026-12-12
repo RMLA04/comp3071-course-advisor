@@ -68,6 +68,7 @@ class GraduationPlan:
     credit_limit: int
     lower_bound: int
     trace: list[str] = field(default_factory=list)
+    elective_choice: str = "none"        # none | preferred | only_fastest | interests | fastest
 
     @property
     def n_terms(self) -> int:
@@ -134,21 +135,25 @@ class Planner:
     def _electives_counted(self, done: set[str], needed: set[str]) -> set[str]:
         return {c for c in done | needed if self.cat[c].type == "elective"}
 
-    def required_courses(self, completed, grades=None, preferred_electives=None, limit=None):
+    def required_courses(self, completed, grades=None, preferred_electives=None, limit=None,
+                         interest_scores: dict | None = None):
         """(needed courses, electives counted, retakes) for graduation.
 
         Electives: those already passed or forced by a core course count first.
-        With preferred_electives (for example ranked by the recommender) the
-        student's preferences are followed in order. Without them, every
-        combination of the remaining electives is tried and the one that gives
-        the shortest plan (then the fewest credits) is chosen."""
+        With preferred_electives the student's own order is followed. Otherwise
+        every combination of the remaining electives is tried: the shortest plan
+        wins, then (with interest_scores, e.g. from the recommender) the
+        combination that matches the student's interests best, then the fewest
+        credits."""
         done = {c for c in (completed or []) if c in self.cat}
         grades = grades or {}
+        self.last_choice = "none"
         needed = self._core_needed(done, grades)
         n_missing = self.cat.program.electives_required - len(self._electives_counted(done, needed))
         options = [c for c in self.cat.electives() if c not in done and c not in needed]
         pref = [c for c in (preferred_electives or []) if c in options]
         if n_missing > 0 and pref:
+            self.last_choice = "preferred"
             for e in pref + [c for c in options if c not in pref]:
                 if len(self._electives_counted(done, needed)) >= self.cat.program.electives_required:
                     break
@@ -156,15 +161,21 @@ class Planner:
         elif n_missing > 0:
             from itertools import combinations
             limit = limit or self.credit_limit()
+            scores = interest_scores or {}
             best = None
+            keys = []
             for combo in combinations(options, min(n_missing, len(options))):
                 cand = self._with_electives(needed, combo, done, grades)
                 terms, unreachable = self._schedule(done, grades, cand, limit)
-                key = (bool(unreachable), len(terms), sum(self.cat[c].credits for c in cand),
-                       sum(self.cat[c].level for c in combo))
+                key = (bool(unreachable), len(terms), -round(sum(scores.get(c, 0.0) for c in combo), 4),
+                       sum(self.cat[c].credits for c in cand), sum(self.cat[c].level for c in combo))
+                keys.append(key)
                 if best is None or key < best[0]:
                     best = (key, cand)
             needed = best[1]
+            fastest = [k for k in keys if k[:2] == best[0][:2]]
+            self.last_choice = ("only_fastest" if len(fastest) == 1
+                                else "interests" if scores else "fastest")
         retakes = sorted(needed & done, key=self._order.get)
         electives = sorted(self._electives_counted(done, needed), key=self._order.get)
         return needed, electives, retakes
@@ -220,11 +231,13 @@ class Planner:
         return terms, unreachable
 
     def plan(self, completed, grades=None, part_time: bool = False, preferred_electives=None,
-             constraints: dict | None = None, start: str | None = None) -> GraduationPlan:
+             constraints: dict | None = None, start: str | None = None,
+             interest_scores: dict | None = None) -> GraduationPlan:
         done = {c for c in (completed or []) if c in self.cat}
         grades = dict(grades or {})
         limit = self.credit_limit(part_time)
-        needed, electives, retakes = self.required_courses(done, grades, preferred_electives, limit)
+        needed, electives, retakes = self.required_courses(done, grades, preferred_electives, limit,
+                                                           interest_scores)
         terms, unreachable = self._schedule(done, grades, needed, limit, constraints, start)
 
         # Lower bound: longest chain with no credit limit, or total credits / limit.
@@ -257,15 +270,16 @@ class Planner:
         else:
             trace.append("Every graduation requirement is already met.")
         return GraduationPlan(terms, sorted(needed, key=self._order.get), electives, retakes,
-                              unreachable, limit, lower, trace)
+                              unreachable, limit, lower, trace, self.last_choice)
 
     # ---- what-if ------------------------------------------------------------------
     def what_if(self, completed, grades=None, kind: str = "fail", course: str | None = None,
-                part_time: bool = False, preferred_electives=None, term_index: int = 0) -> WhatIfResult:
+                part_time: bool = False, preferred_electives=None, term_index: int = 0,
+                interest_scores: dict | None = None) -> WhatIfResult:
         """kind: "fail" | "drop" | "skip_term" | "part_time"."""
         done = {c for c in (completed or []) if c in self.cat}
         grades = dict(grades or {})
-        before = self.plan(done, grades, part_time, preferred_electives)
+        before = self.plan(done, grades, part_time, preferred_electives, interest_scores=interest_scores)
         name = self.cat.name
         trace: list[str] = []
 
@@ -276,7 +290,7 @@ class Planner:
             if course in done and kind == "fail":
                 # "What if I had failed it": it is no longer passed.
                 after = self.plan(done - {course}, {c: g for c, g in grades.items() if c != course},
-                                  part_time, preferred_electives)
+                                  part_time, preferred_electives, interest_scores=interest_scores)
                 scenario = f"had not passed {name(course)}"
                 trace.append(f"Remove passed({course}) from the knowledge base and replan")
             elif when is None:
@@ -287,7 +301,7 @@ class Planner:
                 label = before.terms[when].label
                 rule = {"fail": {course}} if kind == "fail" else {"exclude": {course}}
                 rule["note"] = f"{kind} {name(course)}"
-                after = self.plan(done, grades, part_time, preferred_electives, {when: rule})
+                after = self.plan(done, grades, part_time, preferred_electives, {when: rule}, interest_scores=interest_scores)
                 verb = "fail" if kind == "fail" else "drop"
                 scenario = f"{verb} {name(course)} in {label}"
                 trace.append(f"Assume you {verb} {name(course)} in {label}: it still counts as needed")
@@ -301,11 +315,11 @@ class Planner:
         elif kind == "skip_term":
             label = term_sequence(self.start_term, term_index + 1)[-1]
             after = self.plan(done, grades, part_time, preferred_electives,
-                              {term_index: {"skip": True, "note": "term off"}})
+                              {term_index: {"skip": True, "note": "term off"}}, interest_scores=interest_scores)
             scenario = f"take {label} off"
             trace.append(f"No courses in {label}; everything else is replanned")
         elif kind == "part_time":
-            after = self.plan(done, grades, True, preferred_electives)
+            after = self.plan(done, grades, True, preferred_electives, interest_scores=interest_scores)
             scenario = "switch to part-time"
             trace.append(f"Credit limit drops from {before.credit_limit} to {after.credit_limit} per term")
         else:

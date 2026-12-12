@@ -47,23 +47,30 @@ class CourseAdvisor:
         self.next_term = self.planner.start_term
 
     # ---- direct calls for the interface (no language understanding needed) ----
-    def preferred_electives(self, profile: Profile) -> list[str]:
-        """Electives ranked by the recommender, used to personalise the plan."""
+    def interest_scores(self, profile: Profile) -> dict[str, float]:
+        """How well each elective fits the student (hybrid recommender score, no threshold)."""
         if not profile.interests:
-            return []
+            return {}
         ranked = self.recommender.recommend(profile.interests, profile.completed, profile.grades,
-                                            k=len(self.cat), use_threshold=True,
+                                            k=len(self.cat), use_threshold=False,
                                             candidates=set(self.cat.electives()))
-        return [r.course for r in ranked]
+        return {r.course: r.score for r in ranked}
+
+    def preferred_electives(self, profile: Profile) -> list[str]:
+        """Electives ranked by how well they fit the student's interests."""
+        scores = self.interest_scores(profile)
+        return sorted(scores, key=lambda c: -scores[c])
 
     def plan(self, profile: Profile) -> GraduationPlan:
+        """Shortest plan; among equally short plans, the electives that fit the student best."""
         return self.planner.plan(profile.completed, profile.grades, profile.part_time,
-                                 self.preferred_electives(profile))
+                                 interest_scores=self.interest_scores(profile))
 
     def what_if(self, profile: Profile, kind: str, course: str | None = None,
                 term_index: int = 0) -> WhatIfResult:
         return self.planner.what_if(profile.completed, profile.grades, kind, course,
-                                    profile.part_time, self.preferred_electives(profile), term_index)
+                                    profile.part_time, term_index=term_index,
+                                    interest_scores=self.interest_scores(profile))
 
     # ---- entry point -------------------------------------------------------
     def answer(self, message: str, profile: Profile | None = None) -> Response:
@@ -305,18 +312,30 @@ class CourseAdvisor:
         if plan.retakes:
             lines.append(f"This includes retaking {', '.join(self.cat.names(plan.retakes))} "
                          f"because the grade is too low for a later course.")
-        fastest = self.planner.plan(completed, profile.grades, profile.part_time)
-        trace["rule_trace"] = plan.trace + ["--- fastest plan, electives chosen for speed ---"] + fastest.trace
+        trace["rule_trace"] = plan.trace
+        why = {"only_fastest": " (the only combination that keeps the plan this short).",
+               "interests": " (among the fastest plans, the best match for your interests).",
+               "fastest": " (chosen to keep the plan as short as possible)."}
         if plan.electives:
-            lines.append(f"Electives chosen from your interests: {', '.join(self.cat.names(plan.electives))}.")
-        if fastest.n_terms < plan.n_terms:
-            swap_in = [e for e in fastest.electives if e not in plan.electives]
-            gain = plan.n_terms - fastest.n_terms
-            lines.append(f"Trade-off: with {', '.join(self.cat.names(swap_in))} as electives instead, "
-                         f"you could graduate in **{fastest.graduation_term}** "
-                         f"({gain} term{'s' if gain > 1 else ''} earlier).")
-        elif plan.optimal:
+            lines.append(f"Electives: {', '.join(self.cat.names(plan.electives))}"
+                         + why.get(plan.elective_choice, "."))
+        if plan.optimal:
             lines.append("This is the shortest possible plan.")
+        # Trade-off: would a good-matching elective that is not in the plan cost time?
+        scores = self.interest_scores(profile)
+        top = next((e for e in self.preferred_electives(profile)
+                    if e not in plan.electives and e not in completed
+                    and scores[e] >= self.recommender.threshold), None)
+        if top:
+            alt = self.planner.plan(completed, profile.grades, profile.part_time, preferred_electives=[top])
+            extra = alt.n_terms - plan.n_terms
+            trace["rule_trace"] += [f"--- alternative with {top} as an elective ---"] + alt.trace
+            if extra > 0:
+                lines.append(f"Another good match for your interests, **{self.cat.name(top)}**, would add "
+                             f"{extra} term{'s' if extra > 1 else ''} (graduation {alt.graduation_term}).")
+            else:
+                lines.append(f"**{self.cat.name(top)}** also matches your interests; you could swap it in "
+                             f"without delaying graduation.")
         return "\n".join(lines)
 
     def _handle_what_if(self, message, ents, completed, profile, trace) -> str:
