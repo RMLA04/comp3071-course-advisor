@@ -88,7 +88,7 @@ with st.sidebar:
     part_time = st.checkbox(
         "Part-time student",
         value=bool(sample and sample.get("status") == "part_time"), key=f"part_time_{key}",
-        help=f"Part-time students take at most {cat.program.part_time_max_credits_per_term} "
+        help=f"Part-time students take at most {cat.program.part_time_max_major_credits_per_term}"
              f"credits a term instead of {cat.program.max_credits_per_term}.")
     grades = dict(sample["grades"]) if sample else {}
     with st.expander("Grades (optional)"):
@@ -174,7 +174,7 @@ def show_trace(trace: dict) -> None:
 # ---- tab 1: my plan --------------------------------------------------------------------------
 with plan_tab:
     done_credits = sum(cat[c].credits for c in completed)
-    total_credits = done_credits + sum(cat[c].credits for c in plan.needed)
+    total_credits = done_credits + sum(cat[c].credits for c in plan.needed if c not in plan.retakes)
     open_next = [c for c in advisor.rules.eligible_courses(completed, grades, term=SEASON)
                  if c not in completed]
 
@@ -187,8 +187,8 @@ with plan_tab:
     m4.metric(f"Open in {advisor.next_term}", len(open_next))
 
     st.markdown("#### Roadmap")
-    load = (f"{cat.program.part_time_max_credits_per_term} credits a term (part-time)" if part_time
-            else f"up to {cat.program.max_credits_per_term} credits a term")
+    load = (f"{cat.program.part_time_max_major_credits_per_term}credits a term (part-time)" if part_time
+            else f"up to {cat.program.max_major_credits_per_term}credits a term")
     note = ("This is provably the shortest possible plan." if plan.optimal
             else f"At least {plan.lower_bound} terms are needed; this plan takes {plan.n_terms}.")
     st.caption(f"Planned with {load}. {note}")
@@ -330,4 +330,3 @@ with eval_tab:
                     st.image(str(fig))
         with st.expander("All numbers (results.json)"):
             st.json(res, expanded=False)
-            
