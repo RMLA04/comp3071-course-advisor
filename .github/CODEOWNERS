@@ -1,0 +1,42 @@
+# Who owns which files. GitHub asks the owner to review pull requests that touch them.
+# Format: path  @github-username
+
+# Interface and repository files (taken over from Agakhan)
+/app.py                     @Farahnozzz
+/assets/                    @Farahnozzz
+/.streamlit/                @Farahnozzz
+/tests/test_app.py          @Farahnozzz
+/README.md                  @Farahnozzz
+/CONTRIBUTING.md            @Farahnozzz
+/requirements.txt           @Farahnozzz
+/.gitignore                 @Farahnozzz
+/.github/                   @Farahnozzz
+
+# Language understanding
+/advisor/nlp.py             @Farahnozzz
+/data/intents_train.json    @Farahnozzz
+/evaluate.py                @Farahnozzz
+/evaluation/eval_nlp.py     @Farahnozzz
+/tests/test_nlp.py          @Farahnozzz
+
+# Catalogue, data and recommender
+/advisor/catalogue.py           @RMLA04
+/advisor/recommender.py         @RMLA04
+/data/catalogue.json            @RMLA04
+/data/program.json              @RMLA04
+/data/generate_data.py          @RMLA04
+/data/students.json             @RMLA04
+/data/intents_test.json         @RMLA04
+/evaluation/eval_recommender.py @RMLA04
+/tests/test_recommender.py      @RMLA04
+/tests/test_data.py             @RMLA04
+
+# Rules, planner and router (Ailin): replace @RMLA04 with Ailin's GitHub username
+/advisor/__init__.py        @RMLA04
+/advisor/rules.py           @RMLA04
+/advisor/planner.py         @RMLA04
+/advisor/router.py          @RMLA04
+/evaluation/eval_rules.py   @RMLA04
+/tests/test_rules.py        @RMLA04
+/tests/test_router.py       @RMLA04
+/tests/test_planner.py      @RMLA04

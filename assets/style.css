@@ -1,0 +1,31 @@
+/* Course Advisor: small additions on top of the theme in .streamlit/config.toml */
+
+/* Hide the Streamlit menu, deploy button and footer. */
+#MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"] { visibility: hidden; }
+header[data-testid="stHeader"] { background: transparent; }
+
+/* Narrower, calmer page. */
+.block-container { padding-top: 2rem; max-width: 1200px; }
+h1 { font-weight: 600; letter-spacing: -0.01em; margin-bottom: 0; }
+
+/* Cards: bordered containers and metrics. */
+[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 12px; background: #FFFFFF; }
+[data-testid="stMetric"] {
+    background: #FFFFFF; border: 1px solid #E4E7EB; border-radius: 12px; padding: 14px 16px;
+}
+[data-testid="stMetricLabel"] p { color: #52606D; font-size: 0.85rem; }
+[data-testid="stMetricValue"] { font-size: 1.6rem; }
+
+/* Small grey text inside cards. */
+.muted { color: #616E7C; font-size: 0.85rem; }
+.term-title { font-weight: 600; font-size: 1rem; margin-bottom: 2px; }
+.course-line { font-size: 0.92rem; line-height: 1.55; }
+.course-code { color: #616E7C; font-size: 0.8rem; margin-right: 6px; }
+.tag {
+    display: inline-block; font-size: 0.72rem; padding: 1px 8px; border-radius: 999px;
+    background: #E8EEF5; color: #2F5D8A; margin-left: 6px;
+}
+.tag-warn { background: #FBEFE6; color: #9A4A12; }
+
+/* Tabs: a little more space. */
+button[data-baseweb="tab"] { padding-left: 14px; padding-right: 14px; }

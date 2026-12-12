@@ -1,21 +1,25 @@
-<<<<<<< HEAD
 # Course Advisor
 
-An explainable AI study-planning assistant. COMP3071 Artificial Intelligence, Assignment 3.
+An explainable AI study-planning assistant for a Computer Science degree.
+COMP3071 Artificial Intelligence, group project.
 
-A student asks questions in plain English ("Can I take Machine Learning next term?")
-and gets an answer together with the reasoning behind it: the recognised intent,
-the rule derivation and the similarity scores.
+A student asks questions in plain English ("Can I take Machine Learning next term?",
+"What if I fail Linear Algebra?") or opens the **My plan** dashboard, and gets an
+answer together with the reasoning behind it.
 
-## Intelligent behaviours
+## What it does
 
 | Behaviour | Method | File |
 |---|---|---|
-| Language understanding | TF-IDF + logistic regression intent classifier, entity extraction with typo tolerance | `advisor/nlp.py` |
-| Logical reasoning | Horn rule for eligibility, backward chaining for missing courses, forward chaining for the shortest plan | `advisor/rules.py` |
-| Recommendation | Content-based filtering with cosine similarity and a score threshold | `advisor/recommender.py` |
+| Language understanding | TF-IDF (words + characters) and logistic regression over 7 intents, entity extraction with typo tolerance, out-of-scope detection | `advisor/nlp.py` |
+| Logical reasoning | Horn rules with either/or prerequisites and minimum grades, backward chaining for missing courses | `advisor/rules.py` |
+| Planning | Critical-path scheduling of every remaining course into terms, with credit limits, term availability and part-time study; what-if analysis by replanning | `advisor/planner.py` |
+| Recommendation | Hybrid: content-based (interests vs course descriptions) plus collaborative (students with similar interests) | `advisor/recommender.py` |
 
-`advisor/router.py` connects the three parts and builds the explanation trace.
+`advisor/router.py` connects the parts and builds the explanation trace shown in the **Why?** panel.
+
+The catalogue has 32 courses modelled on the UCA Computer Science programme (`data/catalogue.json`,
+`data/program.json`). All student data is synthetic.
 
 ## How to run
 
@@ -23,63 +27,85 @@ Python 3.10 or newer.
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py          # the web interface, opens http://localhost:8501
+streamlit run app.py              # the web interface, opens http://localhost:8501
+python -m pytest                  # all unit and interface tests
+python evaluate.py                # evaluation against baselines -> results/
+python data/generate_data.py      # regenerate the synthetic students (fixed seed)
 ```
 
-Other commands:
+Run `python evaluate.py` once before opening the **Evaluation** tab.
 
-```bash
-python -m pytest              # 82 unit and end-to-end tests
-python evaluate.py            # evaluation against baselines -> results/
-python data/generate_data.py  # regenerate the synthetic students (fixed seed)
-```
+## The interface
+
+- **My plan**: credits done, courses passed, expected graduation term, courses open next term;
+  a roadmap with one card per term; a what-if panel (fail or drop a course, take a term off,
+  switch to part-time) that shows the plan before and after; recommended courses with the reason.
+- **Chat**: questions in plain English, with a **Why?** panel under each answer.
+- **Course map**: the prerequisite graph. Dashed arrows are either/or prerequisites.
+- **Evaluation**: the headline numbers and figures from `python evaluate.py`.
 
 ## Demo script (about 3 minutes)
 
-Use the default profile (Programming and Statistics completed; interests: data analysis,
-statistics, prediction). Open the "Why?" panel under each answer.
+The default sample student has failed a course before, which makes the what-if part interesting.
 
-1. `Can I take Machine Learning next term?` - No, Linear Algebra is missing; earliest term 2.
-2. `What do I need before Cybersecurity?` - a 3-term plan found by forward chaining.
-3. `What can I take now?` - eligible courses, ordered by interest match.
-4. `Recommend me a course` - recommendations with matched terms and eligibility status.
-5. `I like hacking and privacy, what do you suggest?` - interests taken from the question itself.
-6. `can i take machne learning` - typo tolerance.
-7. `hello there` - low confidence, so the advisor asks for clarification instead of guessing.
-8. Add Linear Algebra in the sidebar, open the **Course map** tab, then repeat question 1.
+1. **My plan**: read the four numbers and the roadmap. Click **Show new plan** for "Fail a course".
+2. **Chat**: `Can I take Machine Learning next term?`, then open **Why?**.
+3. `When can I graduate?` and `What if I fail Linear Algebra?`
+4. `I like hacking and privacy, what do you suggest?`: interests taken from the question itself.
+5. `can i take machne learning`: typo tolerance.
+6. `what's the weather`: low confidence, so the advisor asks to rephrase instead of guessing.
+7. Tick **Part-time student** in the sidebar and look at the new graduation term.
+
+## Results (from `python evaluate.py`)
+
+| Component | Result | Baseline |
+|---|---|---|
+| Intent classifier, 70 held-out phrases | 97% accuracy | keyword rules 43% |
+| Out-of-scope detection | 12/12 off-topic messages rejected, 65/70 real questions accepted | - |
+| Rule engine | 9,900 random checks against an oracle, 0 wrong | - |
+| Planner | 118 of 120 plans provably shortest | - |
+| Recommender, 112 students, leave-one-out | precision@3 0.71 | random 0.24, popularity 0.22 |
 
 ## Project structure
 
 ```
-app.py                  Streamlit interface (chat, course map, evaluation)
-evaluate.py             evaluation of every component against baselines
+app.py                  Streamlit interface
+assets/style.css        small style additions to the theme
+.streamlit/config.toml  theme
+evaluate.py             runs every evaluation file in evaluation/
 advisor/
-  catalogue.py          course catalogue, validation (unknown prerequisites, cycles)
+  catalogue.py          course catalogue and programme rules, validation
   nlp.py                intent classifier, entity extractor, keyword baseline
-  rules.py              rule engine: eligibility, backward and forward chaining
-  recommender.py        content-based recommender
+  rules.py              rule engine
+  planner.py            graduation planner and what-if analysis
+  recommender.py        hybrid recommender
   router.py             CourseAdvisor: message -> answer + trace
+evaluation/             eval_nlp.py, eval_rules.py, eval_recommender.py
 data/
-  catalogue.json        16 courses with descriptions and prerequisites
-  intents_train.json    125 labelled phrases (25 per intent)
-  intents_test.json     50 held-out phrases (10 per intent), written separately
+  catalogue.json        32 courses with prerequisites, credits and terms
+  program.json          degree rules (credit limits, pass grade, electives)
+  intents_train.json    420 labelled training phrases (60 per intent)
+  intents_test.json     70 held-out phrases, written separately
   generate_data.py      synthetic student generator
-  students.json         90 synthetic students
-tests/                  pytest suite
-results/                results.json and figures written by evaluate.py
+  students.json         120 synthetic students
+tests/                  pytest suite, including tests/test_app.py for the interface
+results/                written by evaluate.py (not in git)
 ```
-
-## Data
-
-All data is synthetic and was created for this project. No real student records are used.
 
 ## Limitations
 
-- The catalogue is a small invented programme, not the real university catalogue.
-- The recommender ground truth comes from the same generator that writes the student
-  interests, so the recommender scores are optimistic compared with real students.
-- Timetables, course capacity and credit limits are not modelled.
+- The catalogue is modelled on the UCA programme but simplified; it is not the official catalogue.
+- Students are synthetic, so recommender scores are likely optimistic compared with real students.
+- Timetable clashes and course capacity are not modelled.
 - The advisor understands English only.
-=======
-# comp3071-course-advisor
->>>>>>> 99cf957cbf6193be8ac8c3da836efbd85078b9c3
+
+## Team
+
+| Member | Part |
+|---|---|
+| Farahnoz | Language understanding, evaluation runner, interface |
+| Adolat | Catalogue, synthetic data, recommender, held-out test phrases |
+| Ailin | Rule engine, planner, what-if, router |
+| Agakhan | Repository setup |
+
+See `CONTRIBUTING.md` for how we work with branches and pull requests.
