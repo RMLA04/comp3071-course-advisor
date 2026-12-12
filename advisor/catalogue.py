@@ -68,6 +68,8 @@ class Program:
     part_time_max_credits_per_term: int = 18
     pass_grade: int = 50
     electives_required: int = 4
+    max_major_credits_per_term: int = 24          # the rest of the load is general education
+    part_time_max_major_credits_per_term: int = 12
 
     @classmethod
     def load(cls, path: str | Path | None = None) -> "Program":
@@ -80,7 +82,9 @@ class Program:
                    max_credits_per_term=raw.get("max_credits_per_term", 30),
                    part_time_max_credits_per_term=raw.get("part_time_max_credits_per_term", 18),
                    pass_grade=raw.get("pass_grade", 50),
-                   electives_required=raw.get("electives_required", 4))
+                   electives_required=raw.get("electives_required", 4),
+                   max_major_credits_per_term=raw.get("max_major_credits_per_term", 24),
+                   part_time_max_major_credits_per_term=raw.get("part_time_max_major_credits_per_term", 12))
 
 
 def _groups(raw_prereqs: list) -> tuple:
