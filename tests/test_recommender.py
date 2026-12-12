@@ -1,3 +1,5 @@
+import pytest
+
 from advisor import Catalogue, Recommender
 
 cat = Catalogue.load()
@@ -44,3 +46,53 @@ def test_good_grades_shift_the_ranking():
 def test_candidates_filter():
     recs = top("machine learning, images", candidates={"STAT1", "LINALG"})
     assert set(recs) <= {"STAT1", "LINALG"}
+
+
+# ---- hybrid part (similar students) ----------------------------------------------
+STUDENTS = [
+    {"id": "X1", "name": "Ana", "interests": "hacking, privacy", "completed": ["SEC", "NET"],
+     "grades": {"SEC": 95, "NET": 70}},
+    {"id": "X2", "name": "Bek", "interests": "hacking, networks", "completed": ["SEC", "IOT"],
+     "grades": {"SEC": 90, "IOT": 88}},
+    {"id": "X3", "name": "Cai", "interests": "websites, javascript", "completed": ["WEB", "MOBILE"],
+     "grades": {"WEB": 92, "MOBILE": 85}},
+]
+small = Recommender(cat, students=STUDENTS, k_neighbours=2)
+
+
+def test_neighbours_are_students_with_similar_interests():
+    names = [small.students[i]["name"] for _, i in small.neighbours("hacking and cryptography")]
+    assert set(names) == {"Ana", "Bek"}
+
+
+def test_a_student_is_never_their_own_neighbour():
+    assert all(small.students[i]["id"] != "X1"
+               for _, i in small.neighbours("hacking, privacy", exclude="X1"))
+
+
+def test_collaborative_scores_come_from_what_neighbours_liked():
+    scores, counts, _, n = small.collaborative_scores("hacking")
+    assert n == 2 and counts["SEC"] == 2 and scores["SEC"] > scores["WEB"] == 0
+
+
+def test_hybrid_recommendation_is_explained_by_both_parts():
+    r = small.recommend("hacking, privacy", completed=[], k=1)[0]
+    assert r.course == "SEC" and r.content_score > 0 and r.similar_students == 2
+    assert "similar interests" in r.reason and r.score <= 1
+
+
+def test_methods_and_unknown_method():
+    assert all(r.collab_score == 0 for r in small.recommend("hacking", method="content"))
+    assert [r.course for r in small.recommend("hacking", method="collaborative", k=1)] == ["SEC"]
+    with pytest.raises(ValueError):
+        small.recommend("hacking", method="magic")
+
+
+def test_no_students_means_content_only():
+    empty = Recommender(cat, students=[])
+    assert empty.collaborative_scores("hacking")[3] == 0
+    assert top("hacking, privacy, cryptography")[0] == empty.recommend("hacking, privacy, cryptography")[0].course
+
+
+def test_loads_the_real_population_by_default():
+    assert len(rec.students) >= 80
