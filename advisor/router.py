@@ -135,13 +135,25 @@ class CourseAdvisor:
 
     @staticmethod
     def _what_if_kind(message: str) -> str:
-        m = message.lower()
-        if any(w in m for w in ("part-time", "part time", "parttime", "fewer courses")):
+        """fail | drop | skip_term | part_time | pass | add, from the words of the question."""
+        m = " " + message.lower().replace("'", "").replace("’", "") + " "
+        if any(w in m for w in ("part-time", "part time", "parttime", "fewer courses", "only two",
+                                "only 2", "less courses", "lighter load", "18 credits", "12 credits")):
             return "part_time"
-        if any(w in m for w in ("skip", "break", "gap", "term off", "semester off", "leave", "pause")):
+        if any(w in m for w in (" skip a ", "skip a term", "skip a semester", "skip the ", " gap ",
+                                "term off", "semester off", "year off", " break ", " pause ",
+                                "take a leave")):
             return "skip_term"
-        if any(w in m for w in ("drop", "withdraw", "don't take", "do not take", "postpone", "delay")):
+        if any(w in m for w in (" fail", "dont pass", "do not pass", "didnt pass", "did not pass",
+                                "not pass", "below 50", "dont get the grade", "retake")):
+            return "fail"
+        if any(w in m for w in (" drop", "withdraw", "dont take", "do not take", "postpone",
+                                "delay", " skip ", "cancel", "move ")):
             return "drop"
+        if any(w in m for w in (" pass", " finish", " complete", " get through", " done with")):
+            return "pass"
+        if any(w in m for w in (" add ", " include ", " take ", " do ", " swap ")):
+            return "add"
         return "fail"
 
     # ---- handlers -------------------------------------------------------------
@@ -309,9 +321,14 @@ class CourseAdvisor:
 
     def _handle_what_if(self, message, ents, completed, profile, trace) -> str:
         kind = self._what_if_kind(message)
-        course = ents.targets[0] if ents.targets else None
-        if kind in ("fail", "drop") and course is None:
+        targets = list(ents.targets) if ents and ents.targets else []
+        course = targets[0] if targets else None
+        if kind in ("fail", "drop", "pass", "add") and course is None:
             return self._need_course("What if I fail Data Structures and Algorithms?")
+        if kind == "pass":
+            return self._what_if_pass(course, completed, profile, trace)
+        if kind == "add":
+            return self._what_if_add(course, completed, profile, trace)
         w = self.what_if(profile, kind, course)
         trace["rule_trace"] = w.trace + ["--- new plan ---"] + w.after.trace
         trace["what_if"] = {"scenario": w.scenario, "delay_terms": w.delay_terms,
@@ -323,9 +340,77 @@ class CourseAdvisor:
         else:
             head = (f"If you {w.scenario}, you still graduate in **{w.after.graduation_term}**.")
         lines = [head]
-        for c, b, a in w.moved[:6]:
+        order = {t: i for i, t in enumerate(t.label for t in w.before.terms + w.after.terms)}
+        later = [(c, b, a) for c, b, a in w.moved
+                 if b is None or a is None or order.get(a, 0) > order.get(b, 0)]
+        if later:
+            lines.append("Courses that move later:")
+        for c, b, a in later[:6]:
             lines.append(f"- {self.cat.name(c)}: {b or 'not planned'} → {a or 'not needed'}")
+        # A second course in the question: "If I fail ML, could I still do NLP?"
+        for other in targets[1:]:
+            b, a = w.before.term_of(other), w.after.term_of(other)
+            if a is None and other in w.after.needed:
+                lines.append(f"{self.cat.name(other)} could not be scheduled.")
+            elif a is None:
+                lines.append(f"{self.cat.name(other)} is not in your current plan. It needs "
+                             f"{self.cat.requirement_text(other)}, so it is still possible later.")
+            elif a == b:
+                lines.append(f"You can still take {self.cat.name(other)} in {a}.")
+            else:
+                lines.append(f"{self.cat.name(other)} moves from {b or 'not planned'} to {a}.")
         reason = [t.rstrip(".") + "." for t in w.trace if "runs in" in t or "wait" in t]
         if reason:
             lines.append(" ".join(reason))
+        return "\n".join(lines)
+
+    def _what_if_pass(self, course, completed, profile, trace) -> str:
+        """'If I pass X, what can I take next?': add passed(X) and derive what opens up."""
+        name = self.cat.name(course)
+        if course in completed:
+            return f"You have already passed **{name}**."
+        res = self.rules.check_eligibility(completed, course, profile.grades)
+        before = set(self.rules.eligible_courses(completed, profile.grades))
+        after = set(self.rules.eligible_courses(list(completed) + [course], profile.grades)) - {course}
+        opened = sorted(after - before, key=lambda c: self.cat[c].level)
+        trace["rule_trace"] = res.trace + [f"Assume passed({course}) and fire the rules again"] + [
+            f"eligible({c}) derived from [{self.cat.requirement_text(c)}]" for c in opened]
+        lines = []
+        if not res.eligible:
+            lines.append(f"Note: you cannot take {name} yet. It needs "
+                         f"{', '.join(self.cat.names(res.missing))} first.")
+        if opened:
+            lines.append(f"If you pass **{name}**, these open up: "
+                         + ", ".join(f"**{n}**" for n in self.cat.names(opened)) + ".")
+        else:
+            waiting = [c for c in self.rules.unlocks(course) if c not in completed]
+            lines.append(f"Passing **{name}** does not open a new course on its own."
+                         + (f" {', '.join(self.cat.names(waiting))} also need other courses."
+                            if waiting else ""))
+        return "\n".join(lines)
+
+    def _what_if_add(self, course, completed, profile, trace) -> str:
+        """'What if I add X?': put X first among the electives and compare the plans."""
+        name = self.cat.name(course)
+        if course in completed:
+            return f"You have already passed **{name}**."
+        before = self.plan(profile)
+        if course in before.needed:
+            return (f"**{name}** is already in your plan, in **{before.term_of(course)}**. "
+                    f"You graduate in {before.graduation_term}.")
+        prefs = [course] + [e for e in self.preferred_electives(profile) if e != course]
+        after = self.planner.plan(completed, profile.grades, profile.part_time, prefs)
+        trace["rule_trace"] = [f"Put {course} first among the electives and replan"] + after.trace
+        delay = after.n_terms - before.n_terms
+        head = (f"With **{name}** in your plan you would take it in **{after.term_of(course)}**"
+                + (f" and graduate in **{after.graduation_term}**, {delay} term{'s' if delay > 1 else ''} "
+                   f"later than now ({before.graduation_term})." if delay > 0
+                   else f" and still graduate in **{after.graduation_term}**."))
+        extra = [c for c in after.needed if c not in before.needed and c != course]
+        lines = [head]
+        if extra:
+            lines.append("It also needs: " + ", ".join(self.cat.names(extra)) + ".")
+        dropped = [e for e in before.electives if e not in after.electives]
+        if dropped:
+            lines.append("It replaces the elective(s): " + ", ".join(self.cat.names(dropped)) + ".")
         return "\n".join(lines)
