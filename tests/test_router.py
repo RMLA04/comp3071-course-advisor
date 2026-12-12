@@ -109,3 +109,34 @@ def test_missing_course_name_is_handled():
 
 def test_empty_message():
     assert advisor.answer("   ", student).intent == "none"
+
+
+def test_what_if_kind_covers_pass_add_and_lighter_load():
+    k = advisor._what_if_kind
+    assert k("If I pass Data Structures, what can I take next?") == "pass"
+    assert k("Suppose I finish Databases this term") == "pass"
+    assert k("what if i dont pass dsa") == "fail"
+    assert k("What if I get below 50 in Calculus I?") == "fail"
+    assert k("What if I add Computer Vision to my plan?") == "add"
+    assert k("what if i take only two courses next term") == "part_time"
+
+
+def test_what_if_pass_lists_what_opens_up():
+    r = advisor.answer("If I pass Linear Algebra, what opens up?", student)
+    assert r.intent == "what_if"
+    assert "Machine Learning" in r.text and "Data Science" in r.text and "fail" not in r.text
+
+
+def test_what_if_add_compares_plans():
+    r = advisor.answer("What if I add Computer Vision to my plan?", student)
+    assert "Computer Vision" in r.text and "graduate" in r.text and "fail" not in r.text
+
+
+def test_what_if_with_a_second_course():
+    r = advisor.answer("If I failed Machine Learning, could I still do NLP?", student)
+    assert "Natural Language Processing" in r.text and "Machine Learning" in r.text
+
+
+def test_what_if_on_a_passed_course_reads_well():
+    r = advisor.answer("What if I get below 50 in Calculus I?", student)
+    assert "had not passed Calculus I" in r.text
