@@ -58,5 +58,29 @@
   "Which classes am I qualified to take now?",
   "what's unlocked for me so far",
   "Out of the whole catalogue, what can I take?"
+ ],
+ "plan_graduation": [
+  "when do i finally get my degree",
+  "Lay out every remaining term for me, start to finish",
+  "If nothing goes wrong, which semester is my last?",
+  "Could you schedule the rest of my CS courses up to the capstone?",
+  "how long is left for me at uni",
+  "I'd like a semester-by-semester roadmap to my bachelor's",
+  "Is graduating in 2029 realistic for me?",
+  "Put together my study plan until the end",
+  "What's the quickest route through the rest of the programme?",
+  "Which term do I walk at graduation?"
+ ],
+ "what_if": [
+  "Hypothetically, if Physics II goes badly, what's the damage?",
+  "imagine i flunk linear algebra",
+  "What if I postpone Operating Systems by a year?",
+  "Say I pass Discrete Mathematics, what does that unlock?",
+  "If I took a term off in spring, how late would I finish?",
+  "What happens if I can only manage two courses a term from now on?",
+  "Suppose I drop Computer Architecture, does Networks move?",
+  "What if I squeeze Data Mining into my plan?",
+  "if i fail programming 2 am i screwed",
+  "Picture me not passing Statistics, what then?"
  ]
 }
