@@ -89,7 +89,7 @@ data/
   generate_data.py      synthetic student generator
   students.json         120 synthetic students
 tests/                  pytest suite, including tests/test_app.py for the interface
-results/                written by evaluate.py (not in git)
+results/                written by evaluate.py (committed so the online Evaluation tab works)
 ```
 
 ## Limitations
