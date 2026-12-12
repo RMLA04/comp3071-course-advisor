@@ -43,6 +43,14 @@ def test_chat_answers_when_can_i_graduate(app):
     assert answers and any(season in answers[-1] for season in ("Fall 20", "Spring 20"))
 
 
+def test_newest_answer_is_shown_first(app):
+    app.chat_input[0].set_value("Can I take Machine Learning?").run()
+    app.chat_input[0].set_value("When can I graduate?").run()
+    assert not app.exception
+    users = [m.markdown[0].value for m in app.chat_message if m.name == "user"]
+    assert users == ["When can I graduate?", "Can I take Machine Learning?"]
+
+
 def test_what_if_button_shows_before_and_after(app):
     app.selectbox(key="wi_action").set_value("Fail a course")
     app.button(key="wi_run").click().run()
@@ -68,4 +76,5 @@ def test_custom_profile_works(app):
     app.selectbox(key="student").set_value("Custom profile").run()
     assert not app.exception
     assert "Expected graduation" in [m.label for m in app.metric]
+
     
