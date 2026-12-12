@@ -7,6 +7,16 @@ Intent classification
     COURSE") and not individual course names. This lets it generalise to
     courses that never appeared in the training phrases.
 
+    Character n-grams (2 to 5 letters, inside word boundaries) are added next
+    to the word n-grams. They make the model robust to typos and word forms it
+    has not seen ("enrol" / "enroll" / "enrolling").
+
+Out-of-scope detection
+    A softmax always picks some intent, even for "what's the weather". So the
+    confidence is multiplied by the share of the message's words that occur in
+    the training vocabulary. Off-topic messages get a low confidence and the
+    router asks for clarification instead of guessing.
+
 Entity extraction
     Course names are found by alias matching, with fuzzy matching as a
     fallback for typos. Each mention is then labelled as *completed*
@@ -23,7 +33,7 @@ from pathlib import Path
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.pipeline import Pipeline
+from sklearn.pipeline import FeatureUnion, Pipeline
 
 from .catalogue import Catalogue, DATA_DIR
 
@@ -119,19 +129,31 @@ class IntentPrediction:
 
 
 class IntentClassifier:
-    def __init__(self, extractor: EntityExtractor, C: float = 10.0):
+    def __init__(self, extractor: EntityExtractor, C: float = 10.0, use_chars: bool = True):
         self.extractor = extractor
+        word = TfidfVectorizer(lowercase=True, ngram_range=(1, 2), sublinear_tf=True)
+        if use_chars:
+            features = FeatureUnion([
+                ("word", word),
+                ("char", TfidfVectorizer(lowercase=True, analyzer="char_wb",
+                                         ngram_range=(2, 5), sublinear_tf=True)),
+            ])
+        else:
+            features = FeatureUnion([("word", word)])
         self.model = Pipeline([
-            ("tfidf", TfidfVectorizer(lowercase=True, ngram_range=(1, 2), sublinear_tf=True)),
+            ("tfidf", features),
             ("clf", LogisticRegression(C=C, max_iter=2000)),
         ])
+        self.vocabulary: set[str] = set()
         self.trained = False
 
     def _prepare(self, texts):
         return [self.extractor.extract(t).masked_text for t in texts]
 
     def fit(self, texts: list[str], labels: list[str]) -> "IntentClassifier":
-        self.model.fit(self._prepare(texts), labels)
+        prepared = self._prepare(texts)
+        self.model.fit(prepared, labels)
+        self.vocabulary = {w for t in prepared for w in _words(t)}
         self.trained = True
         return self
 
@@ -141,11 +163,20 @@ class IntentClassifier:
         texts, labels = load_phrases(path or DATA_DIR / "intents_train.json")
         return cls(extractor).fit(texts, labels)
 
+    def coverage(self, text: str) -> float:
+        """Share of the message's words that the classifier saw in training (0 to 1)."""
+        words = _words(self._prepare([text])[0])
+        if not words:
+            return 0.0
+        return sum(w in self.vocabulary for w in words) / len(words)
+
     def predict(self, text: str) -> IntentPrediction:
         probs = self.model.predict_proba(self._prepare([text]))[0]
         classes = self.model.classes_
         best = probs.argmax()
-        return IntentPrediction(classes[best], float(probs[best]),
+        # Out-of-scope check: unfamiliar words lower the confidence.
+        confidence = float(probs[best]) * self.coverage(text)
+        return IntentPrediction(classes[best], confidence,
                                 {c: float(round(p, 3)) for c, p in zip(classes, probs)})
 
     def predict_many(self, texts: list[str]) -> list[str]:
@@ -156,7 +187,15 @@ class IntentClassifier:
         clf = self.model.named_steps["clf"]
         names = self.model.named_steps["tfidf"].get_feature_names_out()
         row = clf.coef_[list(clf.classes_).index(intent)]
-        return [names[i] for i in row.argsort()[::-1][:n]]
+        # Only word n-grams are shown: character pieces like "nro" mean little to a reader.
+        words = [names[i].split("__", 1)[1] for i in row.argsort()[::-1]
+                 if names[i].startswith("word__")]
+        return words[:n]
+
+
+def _words(text: str) -> list[str]:
+    """Words of two or more letters, the same tokens the word vectorizer uses."""
+    return re.findall(r"\b\w\w+\b", text.lower())
 
 
 def load_phrases(path: str | Path) -> tuple[list[str], list[str]]:
