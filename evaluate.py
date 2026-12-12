@@ -1,96 +1,43 @@
-"""Evaluate every AI component against simple baselines.
+"""Run every evaluation and save the results.
 
 Run:  python evaluate.py
-Prints the results and saves them to results/results.json, together with
-two figures used in the report.
+Writes results/results.json and the figures in results/.
+
+Each part of the project has its own evaluation file in evaluation/:
+    evaluation/eval_nlp.py          intents, entities      (Farahnoz)
+    evaluation/eval_rules.py        rule engine            (Ailin)
+    evaluation/eval_recommender.py  recommender            (Adolat)
+
+Every evaluation file provides:
+    run(cat) -> dict              its own section(s) of results.json
+    report(res)                   optional: print a summary
+    make_figures(res, out_dir)    optional: save its figures
+
+Until eval_rules.py and eval_recommender.py exist, the prototype versions
+below are used, so results.json always has the "rules" and "recommender"
+sections that app.py reads.
 """
 from __future__ import annotations
 
+import importlib
 import json
 import random
 from collections import Counter
 from pathlib import Path
 
 import numpy as np
-from sklearn.metrics import accuracy_score, confusion_matrix, f1_score
-from sklearn.model_selection import StratifiedKFold, cross_val_score
 
-from advisor import Catalogue, EntityExtractor, IntentClassifier, Recommender, RuleEngine
-from advisor.nlp import INTENTS, keyword_baseline, load_phrases
+from advisor import Catalogue, Recommender, RuleEngine
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "results"
 K = 3
 
-
-# ---- 1. intent classifier ---------------------------------------------------
-def evaluate_intents(cat: Catalogue) -> dict:
-    extractor = EntityExtractor(cat)
-    x_train, y_train = load_phrases(ROOT / "data" / "intents_train.json")
-    x_test, y_test = load_phrases(ROOT / "data" / "intents_test.json")
-    clf = IntentClassifier(extractor).fit(x_train, y_train)
-
-    def score(pred):
-        return {"accuracy": round(accuracy_score(y_test, pred), 3),
-                "macro_f1": round(f1_score(y_test, pred, average="macro", zero_division=0), 3)}
-
-    pred = clf.predict_many(x_test)
-    majority = Counter(y_train).most_common(1)[0][0]
-    cv = cross_val_score(clf.model, clf._prepare(x_train), y_train, scoring="accuracy",
-                         cv=StratifiedKFold(5, shuffle=True, random_state=0))
-    # Ablation: the same model without replacing course names by the COURSE token.
-    raw = IntentClassifier(extractor)
-    raw._prepare = lambda texts: list(texts)
-    raw.fit(x_train, y_train)
-
-    errors = [{"text": t, "true": y, "predicted": p}
-              for t, y, p in zip(x_test, y_test, pred) if y != p]
-    return {
-        "n_train": len(x_train), "n_test": len(x_test),
-        "logistic_regression": score(pred),
-        "without_course_masking": score(raw.predict_many(x_test)),
-        "keyword_baseline": score([keyword_baseline(t) for t in x_test]),
-        "majority_baseline": score([majority] * len(x_test)),
-        "cv5_accuracy_train": round(float(cv.mean()), 3),
-        "confusion_matrix": confusion_matrix(y_test, pred, labels=INTENTS).tolist(),
-        "labels": INTENTS,
-        "errors": errors,
-    }
+MODULES = ["evaluation.eval_nlp", "evaluation.eval_rules", "evaluation.eval_recommender"]
 
 
-# ---- 2. entity extraction ------------------------------------------------------
-ENTITY_CASES = [
-    ("Can I take Machine Learning?", ["ML"], []),
-    ("I finished Programming and Statistics, can I take ML?", ["ML"], ["PROG1", "STAT1"]),
-    ("What do I need before Cybersecurity?", ["SEC"], []),
-    ("Can I take Web Development after Programming?", ["WEB"], ["PROG1"]),
-    ("Tell me about NLP", ["NLP"], []),
-    ("I passed Linear Algebra, can I take Computer Vision?", ["CV"], ["LINALG"]),
-    ("can i take machne learning", ["ML"], []),
-    ("What is the Data Structures and Algorithms course about?", ["DSA"], []),
-    ("Having completed Databases, am I eligible for Data Mining?", ["DM"], ["DB"]),
-    ("What can I take now?", [], []),
-    ("How do I reach natural language processing?", ["NLP"], []),
-    ("I took Operating Systems. Can I enrol in Computer Networks?", ["NET"], ["OS"]),
-    ("Is the AI course open to me?", ["AI"], []),
-    ("describe cyber security", ["SEC"], []),
-    ("What comes before Software Engineering?", ["SE"], []),
-]
-
-
-def evaluate_entities(cat: Catalogue) -> dict:
-    ex = EntityExtractor(cat)
-    failures = []
-    for text, targets, completed in ENTITY_CASES:
-        e = ex.extract(text)
-        if e.targets != targets or sorted(e.completed) != sorted(completed):
-            failures.append({"text": text, "got_targets": e.targets, "got_completed": e.completed})
-    n = len(ENTITY_CASES)
-    return {"cases": n, "correct": n - len(failures),
-            "accuracy": round((n - len(failures)) / n, 3), "failures": failures}
-
-
-# ---- 3. rule engine ---------------------------------------------------------------
+# ---- prototype fallbacks (delete once eval_rules / eval_recommender exist) ----
+# ---- rule engine ---------------------------------------------------------------
 def evaluate_rules(cat: Catalogue) -> dict:
     """Check the engine against an independent brute-force oracle on random states."""
     rules = RuleEngine(cat)
@@ -187,32 +134,33 @@ def evaluate_recommender(cat: Catalogue) -> dict:
     return results
 
 
-# ---- figures -------------------------------------------------------------------------
-def make_figures(res: dict) -> None:
+# ---- summary figure shown in the app's Evaluation tab -------------------------------
+def make_summary_figure(res: dict) -> None:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
+    if "intents" not in res or "recommender" not in res:
+        return
     blue, grey = "#2f6fb3", "#b8bfc8"
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.6))
     i = res["intents"]
     names = ["Majority\nclass", "Keyword\nrules", "TF-IDF + LR\n(no masking)", "TF-IDF + LR\n(ours)"]
     keys = ["majority_baseline", "keyword_baseline", "without_course_masking", "logistic_regression"]
-    vals = [i[k]["accuracy"] for k in keys]
-    bars = axes[0].bar(names, vals, color=[grey, grey, grey, blue])
+    bars = axes[0].bar(names, [i[k]["accuracy"] for k in keys], color=[grey, grey, grey, blue])
     axes[0].bar_label(bars, fmt="%.2f")
     axes[0].set_ylim(0, 1.1)
-    axes[0].set_title("Intent classification: accuracy on 50 held-out phrases", fontsize=10)
+    axes[0].set_title(f"Intent classification: accuracy on {i['n_test']} held-out phrases", fontsize=10)
 
     r = res["recommender"]
     names = ["Random", "Popularity", "Content-based\n(interests only)", "Content-based\n+ grade history"]
     keys = ["random_baseline", "popularity_baseline", "content_based_interests_only",
             "content_based_with_history"]
-    vals = [r[k]["precision_at_3"] for k in keys]
-    bars = axes[1].bar(names, vals, color=[grey, grey, blue, blue])
-    axes[1].bar_label(bars, fmt="%.2f")
-    axes[1].set_ylim(0, 1.1)
-    axes[1].set_title(f"Recommender: precision@3 on {r['n_students']} synthetic students", fontsize=10)
+    if all(k in r for k in keys):
+        bars = axes[1].bar(names, [r[k]["precision_at_3"] for k in keys], color=[grey, grey, blue, blue])
+        axes[1].bar_label(bars, fmt="%.2f")
+        axes[1].set_ylim(0, 1.1)
+        axes[1].set_title(f"Recommender: precision@3 on {r['n_students']} synthetic students", fontsize=10)
     for ax in axes:
         ax.spines[["top", "right"]].set_visible(False)
         ax.tick_params(axis="x", labelsize=8)
@@ -220,55 +168,61 @@ def make_figures(res: dict) -> None:
     fig.savefig(OUT / "results.png", dpi=200)
     plt.close(fig)
 
-    cm = np.array(i["confusion_matrix"])
-    fig, ax = plt.subplots(figsize=(4.6, 4))
-    ax.imshow(cm, cmap="Blues")
-    ax.set_xticks(range(len(INTENTS)), INTENTS, rotation=40, ha="right", fontsize=8)
-    ax.set_yticks(range(len(INTENTS)), INTENTS, fontsize=8)
-    for a in range(len(INTENTS)):
-        for b in range(len(INTENTS)):
-            ax.text(b, a, cm[a, b], ha="center", va="center",
-                    color="white" if cm[a, b] > cm.max() / 2 else "black")
-    ax.set_xlabel("Predicted intent")
-    ax.set_ylabel("True intent")
-    ax.set_title("Intent confusion matrix (test set)", fontsize=10)
-    fig.tight_layout()
-    fig.savefig(OUT / "confusion_matrix.png", dpi=200)
-    plt.close(fig)
+
+def print_fallback(res: dict) -> None:
+    ru = res.get("rules")
+    if ru and "random_checks" in ru:
+        print(f"RULE ENGINE  {ru['random_checks']} randomised checks, {ru['wrong']} wrong")
+    r = res.get("recommender")
+    if r and "content_based_with_history" in r:
+        print("RECOMMENDER (students: %d)" % r["n_students"])
+        for k in ("content_based_with_history", "content_based_interests_only",
+                  "popularity_baseline", "random_baseline"):
+            print(f"  {k:30s} P@3 {r[k]['precision_at_3']:.3f}   R@3 {r[k]['recall_at_3']:.3f}")
 
 
 def main() -> None:
     OUT.mkdir(exist_ok=True)
     cat = Catalogue.load()
-    res = {"intents": evaluate_intents(cat), "entities": evaluate_entities(cat),
-           "rules": evaluate_rules(cat), "recommender": evaluate_recommender(cat)}
+    res: dict = {}
+    loaded = []
+    for name in MODULES:
+        try:
+            module = importlib.import_module(name)
+        except ModuleNotFoundError as e:
+            if e.name != name:
+                raise                    # a missing package inside the file: show the real error
+            print(f"({name} not written yet: using the prototype version)")
+            continue
+        res.update(module.run(cat))
+        loaded.append(module)
+
+    used_fallback = []
+    if "rules" not in res:
+        res["rules"] = evaluate_rules(cat)
+        used_fallback.append("rules")
+    if "recommender" not in res:
+        res["recommender"] = evaluate_recommender(cat)
+        used_fallback.append("recommender")
+
     (OUT / "results.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
+
+    for module in loaded:
+        if hasattr(module, "report"):
+            module.report(res)
+    if used_fallback:
+        print_fallback(res)
+
     try:
-        make_figures(res)
+        for module in loaded:
+            if hasattr(module, "make_figures"):
+                module.make_figures(res, OUT)
+        make_summary_figure(res)
     except ImportError:
         print("matplotlib not installed: figures skipped")
-
-    i, r = res["intents"], res["recommender"]
-    print("INTENT CLASSIFIER (test phrases: %d)" % i["n_test"])
-    for k in ("logistic_regression", "without_course_masking", "keyword_baseline", "majority_baseline"):
-        print(f"  {k:26s} accuracy {i[k]['accuracy']:.3f}   macro-F1 {i[k]['macro_f1']:.3f}")
-    print(f"  5-fold CV accuracy on the training phrases: {i['cv5_accuracy_train']:.3f}")
-    for e in i["errors"]:
-        print(f"  error: '{e['text']}'  true={e['true']}  predicted={e['predicted']}")
-    e = res["entities"]
-    print(f"ENTITY EXTRACTION  {e['correct']}/{e['cases']} cases correct")
-    for f in e["failures"]:
-        print("  failure:", f)
-    ru = res["rules"]
-    print(f"RULE ENGINE  {ru['random_checks']} randomised checks, {ru['wrong']} wrong")
-    print("RECOMMENDER (students: %d)" % r["n_students"])
-    for k in ("content_based_with_history", "content_based_interests_only",
-              "popularity_baseline", "random_baseline"):
-        print(f"  {k:30s} P@3 {r[k]['precision_at_3']:.3f}   R@3 {r[k]['recall_at_3']:.3f}")
-    print("  threshold ablation:", r["threshold_ablation"])
-    print("  by profile type:", r["by_profile_type"])
     print(f"Saved to {OUT}")
 
 
 if __name__ == "__main__":
     main()
+    
