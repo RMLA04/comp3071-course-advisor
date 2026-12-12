@@ -51,3 +51,57 @@ def test_intents_on_clear_questions(text, intent):
 
 def test_unrelated_text_has_low_confidence():
     assert classifier.predict("hello there").confidence < 0.4
+
+
+# ---- added: out-of-scope detection, data hygiene, robustness ------------------
+import json
+from pathlib import Path
+
+from advisor.nlp import load_phrases
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+
+
+@pytest.mark.parametrize("text", [
+    "what's the weather", "how are you today", "tell me a joke", "who won the football match",
+])
+def test_off_topic_messages_have_low_confidence(text):
+    # Below the router's 0.40 threshold, so the advisor asks for clarification.
+    assert classifier.predict(text).confidence < 0.4
+
+
+def test_every_test_phrase_is_confident_enough():
+    texts, _ = load_phrases(DATA / "intents_test.json")
+    assert min(classifier.predict(t).confidence for t in texts) >= 0.4
+
+
+def test_train_and_test_phrases_do_not_overlap():
+    def norm(s):
+        return "".join(ch for ch in s.lower() if ch.isalnum() or ch == " ").strip()
+    train, _ = load_phrases(DATA / "intents_train.json")
+    test, _ = load_phrases(DATA / "intents_test.json")
+    assert not {norm(t) for t in train} & {norm(t) for t in test}
+
+
+def test_training_data_is_balanced():
+    data = json.loads((DATA / "intents_train.json").read_text(encoding="utf-8"))
+    assert set(data) == {"prereq_check", "recommend", "course_info", "plan_path", "list_eligible"}
+    assert len({len(v) for v in data.values()}) == 1
+
+
+@pytest.mark.parametrize("text,intent", [
+    # None of these phrases is in the training data.
+    ("nlp prereqs pls", "plan_path"),
+    ("r u sure i can take databases now?", "prereq_check"),
+    ("suggst me smth to study", "recommend"),          # typo
+    ("whats open for me rn", "list_eligible"),
+    ("plz explain what os is", "course_info"),
+])
+def test_intents_on_informal_questions(text, intent):
+    assert classifier.predict(text).intent == intent
+
+
+def test_top_features_are_readable_words():
+    feats = classifier.top_features("plan_path")
+    assert feats and all("__" not in f for f in feats)
+    
