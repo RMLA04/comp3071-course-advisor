@@ -1,0 +1,62 @@
+{
+ "prereq_check": [
+  "Would I be able to take Data Mining in spring?",
+  "Is Cybersecurity something I can enrol in yet?",
+  "Can I study Computer Vision now that I passed Machine Learning?",
+  "Am I permitted to take Software Engineering?",
+  "Can I get into the AI course?",
+  "I have done Programming, may I take Operating Systems?",
+  "Do I qualify for Natural Language Processing?",
+  "Is it ok if I take Databases this term?",
+  "Can i take ml",
+  "Am I good to go for Computer Networks?"
+ ],
+ "recommend": [
+  "Which course would you recommend to me?",
+  "I like robots and smart agents, what should I take?",
+  "Could you suggest a few courses for me?",
+  "What fits a student who enjoys statistics and data?",
+  "Any recommendations for next term?",
+  "I am interested in hacking and privacy, what do you suggest?",
+  "Help me pick something I would enjoy",
+  "what should i study",
+  "Advise me on a course that matches my interests",
+  "Recommend something about websites"
+ ],
+ "course_info": [
+  "What is Data Mining about?",
+  "Tell me what Computer Networks covers",
+  "Could you describe the Machine Learning course?",
+  "What do students learn in Cybersecurity?",
+  "Information about Linear Algebra",
+  "What is the Software Engineering course about?",
+  "Describe Operating Systems",
+  "Tell me about NLP",
+  "What topics are in Statistics?",
+  "Give me an overview of Artificial Intelligence"
+ ],
+ "plan_path": [
+  "What do I need to take before Cybersecurity?",
+  "What are the requirements for Machine Learning?",
+  "How do I reach Computer Vision?",
+  "Which courses am I still missing for NLP?",
+  "What is the route to Data Mining?",
+  "What has to be completed before Software Engineering?",
+  "Prerequisites of Artificial Intelligence?",
+  "Steps to get into Computer Networks",
+  "What should I finish first for Natural Language Processing?",
+  "How to unlock Machine Learning"
+ ],
+ "list_eligible": [
+  "Which courses can I take right now?",
+  "What is open to me?",
+  "Show the courses I am eligible for",
+  "What are my available options this semester?",
+  "List everything I am allowed to enrol in",
+  "What can I register for now?",
+  "What have I unlocked?",
+  "which courses can i take",
+  "Tell me the courses I qualify for",
+  "What can I pick from at the moment?"
+ ]
+}
