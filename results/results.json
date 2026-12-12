@@ -1,0 +1,444 @@
+{
+ "intents": {
+  "n_train": 420,
+  "n_test": 70,
+  "logistic_regression": {
+   "accuracy": 0.971,
+   "macro_f1": 0.971
+  },
+  "without_course_masking": {
+   "accuracy": 0.871,
+   "macro_f1": 0.876
+  },
+  "without_char_ngrams": {
+   "accuracy": 0.971,
+   "macro_f1": 0.972
+  },
+  "keyword_baseline": {
+   "accuracy": 0.429,
+   "macro_f1": 0.458
+  },
+  "majority_baseline": {
+   "accuracy": 0.143,
+   "macro_f1": 0.036
+  },
+  "cv5_accuracy_train": 0.943,
+  "model_comparison": [
+   {
+    "model": "Logistic regression",
+    "features": "word",
+    "cv5_accuracy": 0.9,
+    "test_accuracy": 0.971
+   },
+   {
+    "model": "Logistic regression",
+    "features": "word + char",
+    "cv5_accuracy": 0.943,
+    "test_accuracy": 0.971
+   },
+   {
+    "model": "Linear SVM",
+    "features": "word",
+    "cv5_accuracy": 0.9,
+    "test_accuracy": 0.971
+   },
+   {
+    "model": "Linear SVM",
+    "features": "word + char",
+    "cv5_accuracy": 0.938,
+    "test_accuracy": 0.971
+   },
+   {
+    "model": "Naive Bayes",
+    "features": "word",
+    "cv5_accuracy": 0.838,
+    "test_accuracy": 0.914
+   },
+   {
+    "model": "Naive Bayes",
+    "features": "word + char",
+    "cv5_accuracy": 0.864,
+    "test_accuracy": 0.9
+   }
+  ],
+  "out_of_scope": {
+   "threshold": 0.4,
+   "off_topic_rejected": 12,
+   "off_topic_total": 12,
+   "real_questions_accepted": 65,
+   "real_questions_total": 70,
+   "off_topic_confidence": {
+    "hello there": 0.0,
+    "hi": 0.0,
+    "what's the weather": 0.267,
+    "how are you today": 0.241,
+    "tell me a joke": 0.298,
+    "who won the football match": 0.228,
+    "what time is it": 0.318,
+    "I am hungry": 0.241,
+    "thanks, bye": 0.0,
+    "what is your name": 0.375,
+    "play some music": 0.153,
+    "lol": 0.0
+   }
+  },
+  "confusion_matrix": [
+   [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    10,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    9,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    9
+   ]
+  ],
+  "labels": [
+   "prereq_check",
+   "recommend",
+   "course_info",
+   "plan_path",
+   "list_eligible",
+   "plan_graduation",
+   "what_if"
+  ],
+  "top_features": {
+   "prereq_check": [
+    "take course",
+    "course",
+    "can",
+    "for course",
+    "am",
+    "is course"
+   ],
+   "recommend": [
+    "should",
+    "course for",
+    "best",
+    "suggest",
+    "you",
+    "recommend"
+   ],
+   "course_info": [
+    "course",
+    "of course",
+    "about",
+    "in course",
+    "in",
+    "of"
+   ],
+   "plan_path": [
+    "to course",
+    "for course",
+    "to",
+    "course",
+    "before",
+    "first"
+   ],
+   "list_eligible": [
+    "what can",
+    "courses",
+    "courses can",
+    "can",
+    "now",
+    "list"
+   ],
+   "plan_graduation": [
+    "my",
+    "graduate",
+    "plan",
+    "degree",
+    "graduation",
+    "my degree"
+   ],
+   "what_if": [
+    "if",
+    "what if",
+    "fail",
+    "fail course",
+    "course what",
+    "pass"
+   ]
+  },
+  "errors": [
+   {
+    "text": "anything i can enroll in right now?",
+    "true": "list_eligible",
+    "predicted": "prereq_check"
+   },
+   {
+    "text": "If I took a term off in spring, how late would I finish?",
+    "true": "what_if",
+    "predicted": "plan_graduation"
+   }
+  ]
+ },
+ "entities": {
+  "cases": 20,
+  "correct": 20,
+  "accuracy": 1.0,
+  "failures": []
+ },
+ "rules": {
+  "random_checks": 9900,
+  "wrong": 0,
+  "correctness": 1.0,
+  "checks_with_either_or": 900,
+  "checks_with_min_grade": 1500,
+  "planner": {
+   "students": 120,
+   "legal_plans": 120,
+   "provably_shortest": 118,
+   "share_provably_shortest": 0.983,
+   "mean_gap_to_lower_bound": 0.017,
+   "mean_terms_critical_path": 5.58,
+   "mean_terms_curriculum_order": 5.84,
+   "students_faster_with_critical_path": 31,
+   "students_slower_with_critical_path": 0,
+   "ms_per_plan_both_planners": 35.5
+  },
+  "what_if": {
+   "scenarios": 377,
+   "share_that_delay_graduation": 0.552,
+   "most_costly_to_fail": [
+    {
+     "course": "PHYS2",
+     "name": "Physics II",
+     "mean_delay_terms": 1.59,
+     "students": 34
+    },
+    {
+     "course": "FYP2",
+     "name": "Final Year Project II",
+     "mean_delay_terms": 1.58,
+     "students": 12
+    },
+    {
+     "course": "PROG2",
+     "name": "Programming II",
+     "mean_delay_terms": 1.43,
+     "students": 35
+    },
+    {
+     "course": "DLD",
+     "name": "Digital Logic Design",
+     "mean_delay_terms": 0.97,
+     "students": 37
+    },
+    {
+     "course": "CALC2",
+     "name": "Calculus II",
+     "mean_delay_terms": 0.94,
+     "students": 33
+    },
+    {
+     "course": "DS",
+     "name": "Data Science",
+     "mean_delay_terms": 0.7,
+     "students": 27
+    }
+   ],
+   "least_costly_to_fail": [
+    {
+     "course": "OS",
+     "name": "Operating Systems and System Programming",
+     "mean_delay_terms": 0.38,
+     "students": 21
+    },
+    {
+     "course": "ML",
+     "name": "Machine Learning",
+     "mean_delay_terms": 0.36,
+     "students": 14
+    },
+    {
+     "course": "DSA",
+     "name": "Data Structures and Algorithms",
+     "mean_delay_terms": 0.11,
+     "students": 35
+    }
+   ]
+  }
+ },
+ "recommender": {
+  "n_students": 112,
+  "hybrid": {
+   "precision_at_3": 0.705,
+   "recall_at_3": 0.751
+  },
+  "content_based_with_history": {
+   "precision_at_3": 0.655,
+   "recall_at_3": 0.69
+  },
+  "content_based_interests_only": {
+   "precision_at_3": 0.664,
+   "recall_at_3": 0.704
+  },
+  "collaborative_only": {
+   "precision_at_3": 0.461,
+   "recall_at_3": 0.499
+  },
+  "popularity_baseline": {
+   "precision_at_3": 0.22,
+   "recall_at_3": 0.244
+  },
+  "random_baseline": {
+   "precision_at_3": 0.244,
+   "recall_at_3": 0.258
+  },
+  "settings": {
+   "k_neighbours": 10,
+   "collab_weight": 0.25,
+   "interest_share": 0.7,
+   "threshold": 0.08
+  },
+  "threshold_ablation": {
+   "threshold": 0.08,
+   "with_threshold": {
+    "courses_shown": 295,
+    "relevant_shown": 219,
+    "precision_of_shown": 0.742
+   },
+   "without_threshold": {
+    "courses_shown": 336,
+    "relevant_shown": 237,
+    "precision_of_shown": 0.705
+   }
+  },
+  "weight_sweep": [
+   {
+    "collab_weight": 0.0,
+    "precision_at_3": 0.655,
+    "recall_at_3": 0.69
+   },
+   {
+    "collab_weight": 0.1,
+    "precision_at_3": 0.693,
+    "recall_at_3": 0.74
+   },
+   {
+    "collab_weight": 0.25,
+    "precision_at_3": 0.705,
+    "recall_at_3": 0.751
+   },
+   {
+    "collab_weight": 0.5,
+    "precision_at_3": 0.676,
+    "recall_at_3": 0.722
+   },
+   {
+    "collab_weight": 1.0,
+    "precision_at_3": 0.649,
+    "recall_at_3": 0.69
+   },
+   {
+    "collab_weight": 2.0,
+    "precision_at_3": 0.598,
+    "recall_at_3": 0.637
+   }
+  ],
+  "by_profile_type": {
+   "ai_data": {
+    "students": 31,
+    "hybrid": 0.86,
+    "content": 0.914
+   },
+   "software_web": {
+    "students": 35,
+    "hybrid": 0.705,
+    "content": 0.552
+   },
+   "systems_security": {
+    "students": 19,
+    "hybrid": 0.737,
+    "content": 0.737
+   },
+   "theory": {
+    "students": 27,
+    "hybrid": 0.506,
+    "content": 0.432
+   }
+  },
+  "by_year": {
+   "1": {
+    "students": 33,
+    "hybrid": 0.808,
+    "content": 0.737
+   },
+   "2": {
+    "students": 36,
+    "hybrid": 0.722,
+    "content": 0.676
+   },
+   "3": {
+    "students": 24,
+    "hybrid": 0.625,
+    "content": 0.597
+   },
+   "4": {
+    "students": 19,
+    "hybrid": 0.596,
+    "content": 0.544
+   }
+  },
+  "next_term": {
+   "share_of_recommendations_open_next_term": 0.268,
+   "recall_at_3_when_limited_to_open_courses": 0.932,
+   "students_with_a_relevant_open_course": 98
+  }
+ }
+}
