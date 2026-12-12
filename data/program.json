@@ -1,0 +1,9 @@
+{
+  "name": "BSc Computer Science (modelled on the UCA programme)",
+  "terms": ["Fall", "Spring"],
+  "max_credits_per_term": 30,
+  "part_time_max_credits_per_term": 18,
+  "pass_grade": 50,
+  "electives_required": 4,
+  "note": "Course codes, credits, terms and most prerequisites follow the UCA Computer Science catalogue (2025-2026). Some prerequisites were simplified or added so that every course has a realistic path. Grades are percentages."
+}
