@@ -277,7 +277,7 @@ class Planner:
                 # "What if I had failed it": it is no longer passed.
                 after = self.plan(done - {course}, {c: g for c, g in grades.items() if c != course},
                                   part_time, preferred_electives)
-                scenario = f"{name(course)} not passed"
+                scenario = f"had not passed {name(course)}"
                 trace.append(f"Remove passed({course}) from the knowledge base and replan")
             elif when is None:
                 scenario = f"{kind} {name(course)}"
