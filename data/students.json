@@ -1,182 +1,791 @@
 [
  {
   "id": "S001",
-  "name": "Saltanat",
+  "name": "Gulnara",
+  "year": 4,
+  "status": "full_time",
   "profile_type": "ai_data",
   "interests": "language and text, prediction, algorithm design, robots",
   "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
    "LINALG",
+   "AI",
    "STAT1",
-   "PROG1"
+   "ARCH",
+   "DAA",
+   "CV",
+   "OS",
+   "SE",
+   "ML",
+   "GRAPH",
+   "FYP1",
+   "DM"
   ],
   "grades": {
-   "MATH1": 64,
-   "LINALG": 100,
-   "STAT1": 86,
-   "PROG1": 71
+   "PROG1": 82,
+   "CALC1": 80,
+   "PHYS1": 68,
+   "PROG2": 69,
+   "CALC2": 89,
+   "PHYS2": 55,
+   "MATH1": 74,
+   "WEB": 99,
+   "OOP": 66,
+   "DSA": 50,
+   "DB": 76,
+   "DLD": 55,
+   "LINALG": 63,
+   "AI": 58,
+   "STAT1": 68,
+   "ARCH": 53,
+   "DAA": 60,
+   "CV": 60,
+   "OS": 74,
+   "SE": 61,
+   "ML": 58,
+   "GRAPH": 61,
+   "FYP1": 51,
+   "DM": 58
   },
+  "failed": [],
+  "retaken": [
+   "DLD"
+  ],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 82,
+     "CALC1": 80,
+     "PHYS1": 68
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 69,
+     "CALC2": 89,
+     "PHYS2": 55
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 74,
+     "WEB": 99,
+     "OOP": 66
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 50,
+     "DB": 76,
+     "DLD": 42,
+     "LINALG": 63
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 58,
+     "STAT1": 68,
+     "CV": 60,
+     "DAA": 60
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DLD": 55,
+     "OS": 74,
+     "SE": 61,
+     "ML": 58
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "ARCH": 53,
+     "GRAPH": 61,
+     "FYP1": 51,
+     "DM": 58
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "ML",
-   "DM",
-   "AI",
+   "DS",
    "NLP",
-   "CV"
+   "ADVSTAT"
   ]
  },
  {
   "id": "S002",
-  "name": "Kamila",
+  "name": "Nilufar",
+  "year": 4,
+  "status": "full_time",
   "profile_type": "theory",
-  "interests": "problem solving, combinatorics, matrices",
+  "interests": "graphs, problem solving, logic",
   "completed": [
-   "MATH1",
-   "LINALG",
    "PROG1",
-   "DSA",
-   "OS",
-   "STAT1",
-   "AI",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
    "DB",
-   "ML",
-   "DM",
-   "NLP",
-   "SE"
+   "DLD",
+   "LINALG",
+   "STAT1"
   ],
   "grades": {
-   "MATH1": 76,
-   "LINALG": 100,
-   "PROG1": 56,
-   "DSA": 82,
-   "OS": 80,
-   "STAT1": 52,
-   "AI": 79,
-   "DB": 66,
-   "ML": 65,
-   "DM": 64,
-   "NLP": 50,
-   "SE": 65
+   "PROG1": 55,
+   "CALC1": 54,
+   "PHYS1": 64,
+   "CALC2": 72,
+   "PHYS2": 64,
+   "MATH1": 58,
+   "WEB": 59,
+   "DB": 51,
+   "DLD": 52,
+   "LINALG": 58,
+   "STAT1": 54
   },
-  "relevant": []
+  "failed": [
+   "ARCH"
+  ],
+  "retaken": [
+   "PHYS2",
+   "WEB",
+   "DB",
+   "STAT1"
+  ],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 55,
+     "CALC1": 54,
+     "PHYS1": 64
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "CALC2": 72,
+     "PHYS2": 49
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 58,
+     "WEB": 42
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PHYS2": 64,
+     "DB": 46,
+     "LINALG": 58
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "WEB": 59,
+     "STAT1": 49
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DB": 51,
+     "DLD": 52
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 54,
+     "ARCH": 47
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "AI",
+   "ADVSTAT"
+  ]
  },
  {
   "id": "S003",
-  "name": "Gulnara",
+  "name": "Elina",
+  "year": 4,
+  "status": "full_time",
   "profile_type": "theory",
-  "interests": "algorithm design, logic, combinatorics",
-  "completed": [],
-  "grades": {},
-  "relevant": [
+  "interests": "problem solving, proofs, frontend, complexity",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
+   "WEB",
+   "OOP",
    "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
    "AI",
-   "LINALG"
+   "STAT1",
+   "DAA",
+   "CV",
+   "OS"
+  ],
+  "grades": {
+   "PROG1": 61,
+   "CALC1": 79,
+   "PHYS1": 81,
+   "PROG2": 63,
+   "CALC2": 98,
+   "PHYS2": 67,
+   "MATH1": 65,
+   "WEB": 51,
+   "OOP": 64,
+   "DSA": 72,
+   "DB": 62,
+   "DLD": 51,
+   "LINALG": 68,
+   "AI": 77,
+   "STAT1": 73,
+   "DAA": 67,
+   "CV": 64,
+   "OS": 61
+  },
+  "failed": [
+   "ARCH",
+   "SE",
+   "GRAPH"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 61,
+     "CALC1": 79,
+     "PHYS1": 81
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 63,
+     "CALC2": 98,
+     "PHYS2": 67
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 65,
+     "WEB": 51,
+     "OOP": 64
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 72,
+     "DB": 62,
+     "DLD": 51
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 77,
+     "STAT1": 73,
+     "ARCH": 46
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "LINALG": 68,
+     "OS": 61,
+     "SE": 31
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "ARCH": 46,
+     "GRAPH": 47,
+     "DAA": 67,
+     "CV": 64
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ADVSTAT"
   ]
  },
  {
   "id": "S004",
-  "name": "Zarina",
-  "profile_type": "software_web",
-  "interests": "backend, websites, testing software",
+  "name": "Meerim",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "prediction, data analysis, machine learning, complexity",
   "completed": [
    "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "DB",
-   "STAT1",
-   "LINALG",
-   "WEB"
+   "WEB",
+   "OOP"
   ],
   "grades": {
-   "PROG1": 95,
-   "MATH1": 61,
-   "DB": 91,
-   "STAT1": 73,
-   "LINALG": 65,
-   "WEB": 77
+   "PROG1": 67,
+   "CALC1": 63,
+   "PHYS1": 75,
+   "PROG2": 67,
+   "CALC2": 66,
+   "PHYS2": 65,
+   "MATH1": 65,
+   "WEB": 65,
+   "OOP": 62
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 67,
+     "CALC1": 63,
+     "PHYS1": 75
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 67,
+     "CALC2": 66,
+     "PHYS2": 65
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 65,
+     "WEB": 65,
+     "OOP": 62
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "SE"
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  },
  {
   "id": "S005",
-  "name": "Diana",
-  "profile_type": "software_web",
-  "interests": "testing software, low-level systems, frontend, teamwork on projects",
-  "completed": [],
-  "grades": {},
-  "relevant": [
+  "name": "Aigerim",
+  "year": 4,
+  "status": "part_time",
+  "profile_type": "ai_data",
+  "interests": "data analysis, chatbots, patterns in data",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
    "WEB",
+   "DSA",
    "DB",
-   "SE",
-   "PROG1"
+   "DLD",
+   "AI",
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 91,
+   "CALC1": 79,
+   "PHYS1": 72,
+   "PROG2": 73,
+   "CALC2": 63,
+   "PHYS2": 79,
+   "MATH1": 68,
+   "WEB": 58,
+   "DSA": 60,
+   "DB": 87,
+   "DLD": 54,
+   "AI": 58,
+   "STAT1": 67,
+   "ARCH": 59
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 91,
+     "CALC1": 79
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 73,
+     "CALC2": 63
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PHYS1": 72,
+     "MATH1": 68
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PHYS2": 79,
+     "DSA": 60
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "WEB": 58,
+     "AI": 58
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DB": 87,
+     "DLD": 54
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 67,
+     "ARCH": 59
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "LINALG"
   ]
  },
  {
   "id": "S006",
-  "name": "Daniyar",
-  "profile_type": "software_web",
-  "interests": "backend, frontend, sql, puzzles",
+  "name": "Ermek",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "the internet, privacy, cryptography, teamwork on projects",
   "completed": [
-   "MATH1",
    "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
    "WEB",
-   "OS",
+   "OOP",
+   "DSA",
    "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "OS",
+   "SE",
+   "ADVSTAT",
    "NET",
-   "STAT1"
+   "GRAPH",
+   "FYP1"
   ],
   "grades": {
-   "MATH1": 76,
-   "PROG1": 88,
-   "WEB": 94,
-   "OS": 86,
-   "DB": 89,
-   "NET": 80,
-   "STAT1": 62
+   "PROG1": 69,
+   "CALC1": 87,
+   "PHYS1": 82,
+   "PROG2": 91,
+   "CALC2": 83,
+   "PHYS2": 78,
+   "MATH1": 100,
+   "WEB": 80,
+   "OOP": 91,
+   "DSA": 96,
+   "DB": 78,
+   "DLD": 85,
+   "LINALG": 87,
+   "AI": 89,
+   "STAT1": 71,
+   "ARCH": 81,
+   "OS": 95,
+   "SE": 91,
+   "ADVSTAT": 64,
+   "NET": 79,
+   "GRAPH": 71,
+   "FYP1": 93
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 87,
+     "PHYS1": 82
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 91,
+     "CALC2": 83,
+     "PHYS2": 78
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 100,
+     "WEB": 80,
+     "OOP": 91
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 96,
+     "DB": 78,
+     "DLD": 85
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 89,
+     "STAT1": 71,
+     "ARCH": 81
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "LINALG": 87,
+     "OS": 95,
+     "SE": 91,
+     "ADVSTAT": 64
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 79,
+     "GRAPH": 71,
+     "FYP1": 93
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "SE"
+   "SEC",
+   "IOT"
   ]
  },
  {
   "id": "S007",
-  "name": "Saltanat",
-  "profile_type": "software_web",
-  "interests": "building applications, javascript, backend",
+  "name": "Aigerim",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "maths, logic, proofs",
   "completed": [
    "PROG1",
-   "STAT1"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "PROG1": 82,
-   "STAT1": 68
+   "PROG1": 76,
+   "CALC1": 76,
+   "PHYS1": 67
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 76,
+     "CALC1": 76,
+     "PHYS1": 67
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "WEB",
-   "DB",
-   "SE"
+   "MATH1",
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT",
+   "CALC2"
   ]
  },
  {
   "id": "S008",
-  "name": "Elina",
+  "name": "Suhrob",
+  "year": 4,
+  "status": "full_time",
   "profile_type": "ai_data",
-  "interests": "language and text, data analysis, hacking, neural networks",
+  "interests": "statistics, language and text, prediction",
   "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DB",
+   "DLD",
    "LINALG",
    "STAT1",
-   "MATH1"
+   "ARCH",
+   "ADVSTAT",
+   "NET",
+   "DM"
   ],
   "grades": {
-   "LINALG": 88,
-   "STAT1": 91,
-   "MATH1": 72
+   "PROG1": 59,
+   "CALC1": 69,
+   "PHYS1": 70,
+   "CALC2": 64,
+   "PHYS2": 71,
+   "MATH1": 64,
+   "WEB": 73,
+   "DB": 64,
+   "DLD": 71,
+   "LINALG": 71,
+   "STAT1": 68,
+   "ARCH": 75,
+   "ADVSTAT": 73,
+   "NET": 68,
+   "DM": 63
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 59,
+     "CALC1": 69,
+     "PHYS1": 70
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "CALC2": 64,
+     "PHYS2": 71
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 64,
+     "WEB": 73
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DB": 64,
+     "DLD": 71,
+     "LINALG": 71
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "STAT1": 68,
+     "ARCH": 75
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "ADVSTAT": 73
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 68,
+     "DM": 63
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
    "ML",
-   "DM",
    "AI",
+   "DS",
    "NLP",
    "CV"
   ]
@@ -184,2089 +793,8237 @@
  {
   "id": "S009",
   "name": "Marat",
-  "profile_type": "ai_data",
-  "interests": "working with images, proofs, statistics, robots",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "network attacks, how hardware works, protocols",
   "completed": [
-   "STAT1",
-   "LINALG",
    "PROG1",
-   "MATH1"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "STAT1": 74,
-   "LINALG": 69,
-   "PROG1": 72,
-   "MATH1": 74
+   "PROG1": 74,
+   "CALC1": 76,
+   "PHYS1": 74
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 74,
+     "CALC1": 76,
+     "PHYS1": 74
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "ML",
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT",
+   "MATH1"
   ]
  },
  {
   "id": "S010",
-  "name": "Ilyas",
-  "profile_type": "systems_security",
-  "interests": "privacy, low-level systems, protocols",
+  "name": "Suhrob",
+  "year": 1,
+  "status": "part_time",
+  "profile_type": "theory",
+  "interests": "complexity, matrices, proofs",
   "completed": [
-   "LINALG",
-   "STAT1",
-   "MATH1",
    "PROG1",
-   "DB",
-   "OS",
-   "NET",
-   "DSA"
+   "CALC1"
   ],
   "grades": {
-   "LINALG": 75,
-   "STAT1": 70,
-   "MATH1": 94,
-   "PROG1": 61,
-   "DB": 75,
-   "OS": 88,
-   "NET": 94,
-   "DSA": 77
+   "PROG1": 85,
+   "CALC1": 73
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 85,
+     "CALC1": 73
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "SEC"
+   "MATH1",
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT",
+   "CALC2"
   ]
  },
  {
   "id": "S011",
-  "name": "Ruslan",
-  "profile_type": "software_web",
-  "interests": "javascript, user interface design, frontend",
+  "name": "Zhanibek",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "complexity, puzzles, graphs",
   "completed": [
    "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "LINALG",
+   "WEB",
+   "OOP",
    "DSA",
    "DB",
-   "SE",
-   "WEB",
-   "STAT1",
+   "DLD",
+   "LINALG",
    "AI",
-   "OS"
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "SE",
+   "ADVSTAT",
+   "NET",
+   "GRAPH",
+   "MOBILE"
   ],
   "grades": {
-   "PROG1": 91,
-   "MATH1": 69,
-   "LINALG": 70,
-   "DSA": 74,
-   "DB": 86,
-   "SE": 84,
-   "WEB": 96,
-   "STAT1": 80,
-   "AI": 73,
-   "OS": 62
+   "PROG1": 79,
+   "CALC1": 72,
+   "PHYS1": 62,
+   "PROG2": 63,
+   "CALC2": 86,
+   "PHYS2": 74,
+   "MATH1": 85,
+   "WEB": 62,
+   "OOP": 58,
+   "DSA": 72,
+   "DB": 62,
+   "DLD": 64,
+   "LINALG": 77,
+   "AI": 90,
+   "STAT1": 73,
+   "ARCH": 66,
+   "DAA": 73,
+   "SE": 50,
+   "ADVSTAT": 81,
+   "NET": 55,
+   "GRAPH": 67,
+   "MOBILE": 73
   },
+  "failed": [
+   "OS"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 79,
+     "CALC1": 72,
+     "PHYS1": 62
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 63,
+     "CALC2": 86,
+     "PHYS2": 74
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 85,
+     "WEB": 62,
+     "OOP": 58
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 72,
+     "DB": 62,
+     "DLD": 64
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 90,
+     "STAT1": 73,
+     "ARCH": 66
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "LINALG": 77,
+     "OS": 49,
+     "SE": 50,
+     "ADVSTAT": 81
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 55,
+     "GRAPH": 67,
+     "DAA": 73,
+     "MOBILE": 73
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": []
  },
  {
   "id": "S012",
-  "name": "Saltanat",
-  "profile_type": "ai_data",
-  "interests": "working with images, robots, machine learning",
+  "name": "Aigerim",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "games, apps, building applications",
   "completed": [
    "PROG1",
-   "LINALG",
-   "STAT1",
-   "DB",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
    "WEB",
-   "OS",
-   "DM",
-   "ML",
-   "DSA"
+   "OOP"
   ],
   "grades": {
-   "PROG1": 63,
-   "LINALG": 71,
-   "STAT1": 100,
-   "DB": 73,
-   "MATH1": 68,
-   "WEB": 66,
-   "OS": 72,
-   "DM": 99,
-   "ML": 90,
-   "DSA": 68
+   "PROG1": 77,
+   "CALC1": 100,
+   "PHYS1": 90,
+   "PROG2": 93,
+   "CALC2": 99,
+   "PHYS2": 90,
+   "MATH1": 90,
+   "WEB": 99,
+   "OOP": 96
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 77,
+     "CALC1": 100,
+     "PHYS1": 90
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 93,
+     "CALC2": 99,
+     "PHYS2": 90
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 90,
+     "WEB": 99,
+     "OOP": 96
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "AI",
-   "NLP",
-   "CV"
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
   ]
  },
  {
   "id": "S013",
   "name": "Zarina",
-  "profile_type": "software_web",
-  "interests": "apps, websites, sql, complexity",
-  "completed": [],
-  "grades": {},
-  "relevant": [
-   "WEB",
-   "DB",
-   "SE",
-   "PROG1"
-  ]
- },
- {
-  "id": "S014",
-  "name": "Aida",
-  "profile_type": "software_web",
-  "interests": "building applications, apps, javascript",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "matrices, graphs, javascript, algorithm design",
   "completed": [
    "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "STAT1",
    "WEB",
+   "OOP",
    "DSA",
-   "OS",
-   "AI",
    "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "OS",
    "SE",
+   "ADVSTAT",
    "NET",
-   "DM"
+   "GRAPH",
+   "FYP1"
   ],
   "grades": {
-   "PROG1": 89,
-   "MATH1": 71,
-   "STAT1": 79,
-   "WEB": 77,
-   "DSA": 64,
-   "OS": 67,
-   "AI": 80,
-   "DB": 86,
-   "SE": 85,
-   "NET": 69,
-   "DM": 72
+   "PROG1": 69,
+   "CALC1": 67,
+   "PHYS1": 75,
+   "PROG2": 81,
+   "CALC2": 78,
+   "PHYS2": 79,
+   "MATH1": 77,
+   "WEB": 74,
+   "OOP": 62,
+   "DSA": 71,
+   "DB": 70,
+   "DLD": 60,
+   "LINALG": 83,
+   "AI": 73,
+   "STAT1": 63,
+   "ARCH": 58,
+   "DAA": 68,
+   "OS": 68,
+   "SE": 62,
+   "ADVSTAT": 80,
+   "NET": 62,
+   "GRAPH": 61,
+   "FYP1": 54
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 67,
+     "PHYS1": 75
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 81,
+     "CALC2": 78,
+     "PHYS2": 79
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 77,
+     "WEB": 74,
+     "OOP": 62
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 71,
+     "DB": 70,
+     "DLD": 60
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 73,
+     "STAT1": 63,
+     "ARCH": 58,
+     "DAA": 68
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "LINALG": 83,
+     "OS": 68,
+     "SE": 62,
+     "ADVSTAT": 80
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 62,
+     "GRAPH": 61,
+     "FYP1": 54
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": []
  },
  {
-  "id": "S015",
-  "name": "Gulnara",
-  "profile_type": "ai_data",
-  "interests": "working with images, language and text, patterns in data",
+  "id": "S014",
+  "name": "Zhanibek",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "matrices, complexity, combinatorics",
   "completed": [
-   "STAT1",
-   "LINALG",
    "PROG1",
-   "ML",
-   "OS",
-   "CV",
-   "NET",
-   "DB",
-   "DM",
-   "WEB",
-   "MATH1"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "STAT1": 93,
-   "LINALG": 81,
-   "PROG1": 64,
-   "ML": 77,
-   "OS": 66,
-   "CV": 86,
-   "NET": 66,
-   "DB": 69,
-   "DM": 95,
-   "WEB": 80,
-   "MATH1": 80
+   "PROG1": 77,
+   "CALC1": 93,
+   "PHYS1": 85
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 77,
+     "CALC1": 93,
+     "PHYS1": 85
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
+   "MATH1",
+   "DSA",
+   "DAA",
+   "LINALG",
    "AI",
-   "NLP"
+   "ADVSTAT",
+   "CALC2"
+  ]
+ },
+ {
+  "id": "S015",
+  "name": "Parvina",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "user interface design, testing software, teamwork on projects",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 71,
+   "CALC1": 68,
+   "PHYS1": 71,
+   "PROG2": 65,
+   "CALC2": 68,
+   "PHYS2": 71,
+   "MATH1": 70,
+   "WEB": 70,
+   "OOP": 70
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 71,
+     "CALC1": 68,
+     "PHYS1": 71
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 65,
+     "CALC2": 68,
+     "PHYS2": 71
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 70,
+     "WEB": 70,
+     "OOP": 70
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
   ]
  },
  {
   "id": "S016",
-  "name": "Dana",
-  "profile_type": "theory",
-  "interests": "matrices, graphs, javascript, algorithm design",
+  "name": "Bakyt",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "building applications, user interface design, testing software",
   "completed": [
-   "LINALG",
    "PROG1",
-   "MATH1"
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DB",
+   "STAT1"
   ],
   "grades": {
-   "LINALG": 91,
-   "PROG1": 63,
-   "MATH1": 99
+   "PROG1": 71,
+   "CALC1": 62,
+   "PHYS1": 65,
+   "PROG2": 64,
+   "CALC2": 57,
+   "PHYS2": 55,
+   "MATH1": 73,
+   "WEB": 64,
+   "OOP": 69,
+   "DB": 81,
+   "STAT1": 53
   },
+  "failed": [
+   "LINALG"
+  ],
+  "retaken": [
+   "PROG1",
+   "PHYS2"
+  ],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 48,
+     "CALC1": 62,
+     "PHYS1": 65
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "CALC2": 57,
+     "PHYS2": 49
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 71,
+     "MATH1": 73
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PHYS2": 55,
+     "PROG2": 64,
+     "DB": 81,
+     "LINALG": 44
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "WEB": 64,
+     "STAT1": 53,
+     "OOP": 69
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "DSA",
-   "AI"
+   "SE",
+   "MOBILE",
+   "GRAPH"
   ]
  },
  {
   "id": "S017",
-  "name": "Saltanat",
-  "profile_type": "systems_security",
-  "interests": "memory and processes, how hardware works, protocols",
+  "name": "Marat",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "working with images, network attacks, robots, language and text",
   "completed": [
-   "LINALG",
    "PROG1",
-   "MATH1",
-   "OS",
-   "STAT1",
-   "DB",
-   "NET",
-   "DSA",
-   "SEC",
-   "AI"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "LINALG": 89,
-   "PROG1": 69,
-   "MATH1": 97,
-   "OS": 80,
-   "STAT1": 62,
-   "DB": 61,
-   "NET": 78,
-   "DSA": 70,
-   "SEC": 90,
-   "AI": 74
+   "PROG1": 75,
+   "CALC1": 78,
+   "PHYS1": 76
   },
-  "relevant": []
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 75,
+     "CALC1": 78,
+     "PHYS1": 76
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
  },
  {
   "id": "S018",
-  "name": "Zarina",
-  "profile_type": "software_web",
-  "interests": "websites, javascript, teamwork on projects, the internet",
-  "completed": [],
-  "grades": {},
+  "name": "Daniyar",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "prediction, forecasting, frontend, machine learning",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 62,
+   "CALC1": 67,
+   "PHYS1": 57
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 62,
+     "CALC1": 67,
+     "PHYS1": 57
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "WEB",
-   "DB",
-   "SE",
-   "PROG1"
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  },
  {
   "id": "S019",
-  "name": "Aruuke",
-  "profile_type": "ai_data",
-  "interests": "forecasting, neural networks, language and text",
+  "name": "Gulnara",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "proofs, puzzles, maths",
   "completed": [
-   "MATH1",
-   "STAT1",
-   "LINALG",
    "PROG1",
-   "ML",
-   "OS",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
    "WEB",
-   "CV",
-   "DB",
-   "NET"
+   "OOP"
   ],
   "grades": {
-   "MATH1": 67,
-   "STAT1": 94,
-   "LINALG": 80,
-   "PROG1": 57,
-   "ML": 84,
-   "OS": 72,
-   "WEB": 69,
-   "CV": 86,
-   "DB": 79,
-   "NET": 78
+   "PROG1": 80,
+   "CALC1": 73,
+   "PHYS1": 88,
+   "PROG2": 71,
+   "CALC2": 76,
+   "PHYS2": 59,
+   "MATH1": 80,
+   "WEB": 75,
+   "OOP": 72
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 80,
+     "CALC1": 73,
+     "PHYS1": 88
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 71,
+     "CALC2": 76,
+     "PHYS2": 59
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 80,
+     "WEB": 75,
+     "OOP": 72
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "DM",
+   "DSA",
+   "DAA",
+   "LINALG",
    "AI",
-   "NLP"
+   "ADVSTAT"
   ]
  },
  {
   "id": "S020",
-  "name": "Bakyt",
-  "profile_type": "software_web",
-  "interests": "javascript, building applications, apps",
-  "completed": [],
-  "grades": {},
-  "relevant": [
+  "name": "Daniyar",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "graphs, proofs, problem solving",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
    "WEB",
+   "OOP",
+   "DSA",
    "DB",
-   "SE",
-   "PROG1"
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 65,
+   "CALC1": 82,
+   "PHYS1": 92,
+   "PROG2": 81,
+   "CALC2": 96,
+   "PHYS2": 82,
+   "MATH1": 72,
+   "WEB": 77,
+   "OOP": 73,
+   "DSA": 70,
+   "DB": 64,
+   "DLD": 62,
+   "LINALG": 87,
+   "AI": 57,
+   "STAT1": 77,
+   "ARCH": 56
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 65,
+     "CALC1": 82,
+     "PHYS1": 92
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 81,
+     "CALC2": 96,
+     "PHYS2": 82
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 72,
+     "WEB": 77,
+     "OOP": 73
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 70,
+     "DB": 64,
+     "DLD": 62,
+     "LINALG": 87
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 57,
+     "STAT1": 77,
+     "ARCH": 56
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DAA",
+   "ADVSTAT"
   ]
  },
  {
   "id": "S021",
-  "name": "Azamat",
-  "profile_type": "systems_security",
-  "interests": "memory and processes, cryptography, privacy",
+  "name": "Gulnara",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "complexity, patterns in data, matrices, proofs",
   "completed": [
    "PROG1",
-   "LINALG",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "DB",
+   "WEB",
+   "OOP",
    "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "CV",
    "OS",
    "SE",
+   "ML",
+   "ADVSTAT",
    "NET",
-   "STAT1"
+   "GRAPH",
+   "FYP1"
   ],
   "grades": {
-   "PROG1": 56,
-   "LINALG": 68,
-   "MATH1": 81,
-   "DB": 80,
-   "DSA": 77,
-   "OS": 89,
-   "SE": 81,
-   "NET": 90,
-   "STAT1": 57
+   "PROG1": 90,
+   "CALC1": 79,
+   "PHYS1": 77,
+   "PROG2": 94,
+   "CALC2": 90,
+   "PHYS2": 82,
+   "MATH1": 80,
+   "WEB": 100,
+   "OOP": 85,
+   "DSA": 82,
+   "DB": 82,
+   "DLD": 81,
+   "LINALG": 97,
+   "AI": 87,
+   "STAT1": 72,
+   "ARCH": 83,
+   "DAA": 89,
+   "CV": 92,
+   "OS": 99,
+   "SE": 100,
+   "ML": 82,
+   "ADVSTAT": 91,
+   "NET": 80,
+   "GRAPH": 85,
+   "FYP1": 73
   },
-  "relevant": [
-   "SEC"
-  ]
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 90,
+     "CALC1": 79,
+     "PHYS1": 77
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 94,
+     "CALC2": 90,
+     "PHYS2": 82
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 80,
+     "WEB": 100,
+     "OOP": 85
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 82,
+     "DB": 82,
+     "DLD": 81,
+     "LINALG": 97
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 87,
+     "STAT1": 72,
+     "ARCH": 83,
+     "DAA": 89
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 99,
+     "SE": 100,
+     "ML": 82,
+     "ADVSTAT": 91
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 80,
+     "GRAPH": 85,
+     "FYP1": 73,
+     "CV": 92
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": []
  },
  {
   "id": "S022",
-  "name": "Aida",
-  "profile_type": "systems_security",
-  "interests": "protocols, cryptography, problem solving, how hardware works",
+  "name": "Elina",
+  "year": 2,
+  "status": "part_time",
+  "profile_type": "ai_data",
+  "interests": "neural networks, prediction, robots, combinatorics",
   "completed": [
-   "MATH1",
-   "LINALG",
-   "STAT1",
    "PROG1",
-   "WEB",
-   "OS",
-   "DSA",
-   "NET",
-   "DB",
-   "ML"
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "MATH1"
   ],
   "grades": {
-   "MATH1": 79,
-   "LINALG": 66,
-   "STAT1": 70,
-   "PROG1": 82,
-   "WEB": 74,
-   "OS": 83,
-   "DSA": 77,
-   "NET": 87,
-   "DB": 62,
-   "ML": 79
+   "PROG1": 79,
+   "CALC1": 71,
+   "PHYS1": 86,
+   "PROG2": 63,
+   "CALC2": 82,
+   "MATH1": 79
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 79,
+     "CALC1": 71
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 63,
+     "CALC2": 82
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PHYS1": 86,
+     "MATH1": 79
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "SEC"
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  },
  {
   "id": "S023",
-  "name": "Zarina",
-  "profile_type": "theory",
-  "interests": "problem solving, combinatorics, graphs",
+  "name": "Nilufar",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "websites, frontend, backend",
   "completed": [
-   "LINALG",
-   "MATH1",
    "PROG1",
-   "STAT1"
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
   ],
   "grades": {
-   "LINALG": 89,
-   "MATH1": 85,
-   "PROG1": 88,
-   "STAT1": 67
+   "PROG1": 71,
+   "CALC1": 74,
+   "PHYS1": 88,
+   "PROG2": 87,
+   "CALC2": 89,
+   "PHYS2": 100,
+   "MATH1": 75,
+   "WEB": 91,
+   "OOP": 87
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 71,
+     "CALC1": 74,
+     "PHYS1": 88
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 87,
+     "CALC2": 89,
+     "PHYS2": 100
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 75,
+     "WEB": 91,
+     "OOP": 87
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "DSA",
-   "AI"
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
   ]
  },
  {
   "id": "S024",
-  "name": "Madina",
-  "profile_type": "ai_data",
-  "interests": "chatbots, language and text, patterns in data",
+  "name": "Gulnara",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "teamwork on projects, low-level systems, javascript, backend",
   "completed": [
-   "MATH1",
    "PROG1",
-   "STAT1",
-   "OS",
-   "LINALG",
-   "DSA",
-   "NET",
-   "WEB",
-   "ML",
-   "DB"
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "WEB"
   ],
   "grades": {
-   "MATH1": 71,
-   "PROG1": 84,
-   "STAT1": 95,
-   "OS": 76,
-   "LINALG": 86,
-   "DSA": 85,
-   "NET": 76,
-   "WEB": 62,
-   "ML": 85,
-   "DB": 69
+   "PROG1": 75,
+   "CALC1": 86,
+   "PHYS1": 68,
+   "PROG2": 54,
+   "CALC2": 84,
+   "PHYS2": 73,
+   "WEB": 73
   },
+  "failed": [
+   "MATH1"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 75,
+     "CALC1": 86,
+     "PHYS1": 68
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 54,
+     "CALC2": 84,
+     "PHYS2": 73
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 46,
+     "WEB": 73
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH"
   ]
  },
  {
   "id": "S025",
-  "name": "Saltanat",
+  "name": "Emir",
+  "year": 1,
+  "status": "full_time",
   "profile_type": "software_web",
-  "interests": "teamwork on projects, building applications, sql",
+  "interests": "chatbots, sql, teamwork on projects, building applications",
   "completed": [
    "PROG1",
-   "LINALG",
-   "DB",
-   "WEB",
-   "OS",
-   "NET",
-   "STAT1",
-   "MATH1",
-   "ML",
-   "DM"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "PROG1": 85,
-   "LINALG": 80,
-   "DB": 88,
-   "WEB": 92,
-   "OS": 75,
-   "NET": 89,
-   "STAT1": 80,
-   "MATH1": 65,
-   "ML": 73,
-   "DM": 63
+   "PROG1": 77,
+   "CALC1": 63,
+   "PHYS1": 70
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 77,
+     "CALC1": 63,
+     "PHYS1": 70
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "SE"
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
   ]
  },
  {
   "id": "S026",
-  "name": "Meerim",
+  "name": "Farrukh",
+  "year": 2,
+  "status": "part_time",
   "profile_type": "theory",
-  "interests": "matrices, proofs, maths",
-  "completed": [],
-  "grades": {},
+  "interests": "proofs, forecasting, puzzles, graphs",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "MATH1"
+  ],
+  "grades": {
+   "PROG1": 61,
+   "CALC1": 72,
+   "PHYS1": 78,
+   "PROG2": 73,
+   "CALC2": 66,
+   "MATH1": 80
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 61,
+     "CALC1": 72
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 73,
+     "CALC2": 66
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PHYS1": 78,
+     "MATH1": 80
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "MATH1",
    "DSA",
+   "DAA",
+   "LINALG",
    "AI",
-   "LINALG"
+   "ADVSTAT"
   ]
  },
  {
   "id": "S027",
-  "name": "Bakyt",
+  "name": "Gulnara",
+  "year": 1,
+  "status": "full_time",
   "profile_type": "systems_security",
-  "interests": "how hardware works, low-level systems, privacy",
+  "interests": "low-level systems, how hardware works, memory and processes",
   "completed": [
-   "STAT1",
    "PROG1",
-   "LINALG"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "STAT1": 63,
-   "PROG1": 76,
-   "LINALG": 78
+   "PROG1": 81,
+   "CALC1": 56,
+   "PHYS1": 73
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 81,
+     "CALC1": 56,
+     "PHYS1": 73
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
    "OS",
    "NET",
    "SEC",
+   "ARCH",
+   "DLD",
+   "IOT",
    "MATH1"
   ]
  },
  {
   "id": "S028",
-  "name": "Nurlan",
-  "profile_type": "software_web",
-  "interests": "building applications, sql, proofs, apps",
+  "name": "Bakyt",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "machine learning, data analysis, chatbots",
   "completed": [
    "PROG1",
-   "STAT1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "LINALG",
-   "OS",
+   "WEB",
+   "OOP",
+   "DSA",
    "DB",
-   "ML",
-   "NET",
-   "WEB"
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "CV"
   ],
   "grades": {
-   "PROG1": 79,
-   "STAT1": 77,
-   "MATH1": 78,
-   "LINALG": 76,
-   "OS": 77,
-   "DB": 98,
-   "ML": 71,
-   "NET": 80,
-   "WEB": 86
+   "PROG1": 71,
+   "CALC1": 70,
+   "PHYS1": 65,
+   "PROG2": 70,
+   "CALC2": 61,
+   "PHYS2": 55,
+   "MATH1": 69,
+   "WEB": 61,
+   "OOP": 62,
+   "DSA": 50,
+   "DB": 55,
+   "DLD": 50,
+   "LINALG": 79,
+   "AI": 53,
+   "STAT1": 66,
+   "CV": 77
   },
+  "failed": [
+   "ARCH"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 71,
+     "CALC1": 70,
+     "PHYS1": 65
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 70,
+     "CALC2": 61,
+     "PHYS2": 55
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 69,
+     "WEB": 61,
+     "OOP": 62
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 50,
+     "DB": 55,
+     "DLD": 50,
+     "LINALG": 79
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 53,
+     "STAT1": 66,
+     "ARCH": 49,
+     "CV": 77
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "SE"
+   "ML",
+   "DS",
+   "DM",
+   "NLP",
+   "ADVSTAT"
   ]
  },
  {
   "id": "S029",
-  "name": "Meerim",
+  "name": "Suhrob",
+  "year": 2,
+  "status": "full_time",
   "profile_type": "software_web",
-  "interests": "apps, teamwork on projects, building applications",
+  "interests": "teamwork on projects, games, frontend, memory and processes",
   "completed": [
-   "PROG1",
-   "STAT1",
-   "MATH1",
-   "DSA",
-   "DB",
-   "WEB",
-   "DM",
-   "SE",
-   "LINALG",
-   "AI",
-   "OS"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "PROG1": 87,
-   "STAT1": 72,
-   "MATH1": 78,
-   "DSA": 78,
-   "DB": 90,
-   "WEB": 100,
-   "DM": 70,
-   "SE": 86,
-   "LINALG": 63,
-   "AI": 73,
-   "OS": 78
+   "CALC1": 61,
+   "PHYS1": 52
   },
-  "relevant": []
+  "failed": [
+   "PROG1",
+   "MATH1"
+  ],
+  "retaken": [
+   "CALC1",
+   "PHYS1"
+  ],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 40,
+     "CALC1": 47,
+     "PHYS1": 42
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {}
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 36,
+     "CALC1": 61,
+     "PHYS1": 52,
+     "MATH1": 41
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
  },
  {
   "id": "S030",
-  "name": "Emir",
-  "profile_type": "systems_security",
-  "interests": "network attacks, low-level systems, cryptography",
+  "name": "Firuz",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "user interface design, building applications, javascript",
   "completed": [
-   "MATH1",
-   "STAT1",
    "PROG1",
-   "WEB",
-   "LINALG",
-   "OS",
-   "DSA"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "MATH1": 78,
-   "STAT1": 79,
-   "PROG1": 63,
-   "WEB": 82,
-   "LINALG": 82,
-   "OS": 95,
-   "DSA": 63
+   "PROG1": 75,
+   "CALC1": 66,
+   "PHYS1": 79
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 75,
+     "CALC1": 66,
+     "PHYS1": 79
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "NET",
-   "SEC"
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
   ]
  },
  {
   "id": "S031",
-  "name": "Azamat",
+  "name": "Saltanat",
+  "year": 4,
+  "status": "part_time",
   "profile_type": "software_web",
-  "interests": "teamwork on projects, javascript, websites",
+  "interests": "sql, backend, javascript",
   "completed": [
-   "STAT1",
-   "LINALG",
    "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "DB",
-   "DSA",
-   "SE",
    "WEB",
-   "ML"
+   "DSA",
+   "DB",
+   "DLD",
+   "AI",
+   "STAT1",
+   "ARCH"
   ],
   "grades": {
-   "STAT1": 66,
-   "LINALG": 76,
-   "PROG1": 87,
-   "MATH1": 77,
+   "PROG1": 69,
+   "CALC1": 87,
+   "PHYS1": 88,
+   "PROG2": 85,
+   "CALC2": 81,
+   "PHYS2": 84,
+   "MATH1": 82,
+   "WEB": 80,
+   "DSA": 81,
    "DB": 90,
-   "DSA": 57,
-   "SE": 74,
-   "WEB": 100,
-   "ML": 75
+   "DLD": 75,
+   "AI": 66,
+   "STAT1": 83,
+   "ARCH": 77
   },
-  "relevant": []
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 87
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 85,
+     "CALC2": 81
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PHYS1": 88,
+     "MATH1": 82
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PHYS2": 84,
+     "DSA": 81
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "WEB": 80,
+     "AI": 66
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DB": 90,
+     "DLD": 75
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 83,
+     "ARCH": 77
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH"
+  ]
  },
  {
   "id": "S032",
-  "name": "Daniyar",
-  "profile_type": "theory",
-  "interests": "combinatorics, problem solving, matrices",
+  "name": "Dinara",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "memory and processes, smart devices, data analysis, hacking",
   "completed": [
-   "MATH1",
-   "LINALG",
-   "STAT1",
    "PROG1",
-   "ML",
-   "DSA",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
    "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
    "AI",
-   "OS"
+   "STAT1",
+   "ARCH",
+   "OS",
+   "SE",
+   "NET",
+   "GRAPH"
   ],
   "grades": {
-   "MATH1": 95,
-   "LINALG": 92,
-   "STAT1": 69,
-   "PROG1": 74,
-   "ML": 65,
-   "DSA": 76,
+   "PROG1": 85,
+   "CALC1": 60,
+   "PHYS1": 82,
+   "PROG2": 74,
+   "CALC2": 62,
+   "PHYS2": 81,
+   "MATH1": 62,
    "WEB": 72,
-   "AI": 78,
-   "OS": 76
+   "OOP": 70,
+   "DSA": 60,
+   "DB": 67,
+   "DLD": 89,
+   "LINALG": 67,
+   "AI": 67,
+   "STAT1": 64,
+   "ARCH": 81,
+   "OS": 66,
+   "SE": 71,
+   "NET": 74,
+   "GRAPH": 69
   },
-  "relevant": []
+  "failed": [],
+  "retaken": [
+   "STAT1"
+  ],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 85,
+     "CALC1": 60,
+     "PHYS1": 82
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 74,
+     "CALC2": 62,
+     "PHYS2": 81
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 62,
+     "WEB": 72,
+     "OOP": 70
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 60,
+     "DB": 67,
+     "DLD": 89
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 67,
+     "STAT1": 48,
+     "ARCH": 81
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "LINALG": 67,
+     "OS": 66,
+     "SE": 71
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 64,
+     "NET": 74,
+     "GRAPH": 69
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "SEC",
+   "IOT"
+  ]
  },
  {
   "id": "S033",
-  "name": "Azamat",
-  "profile_type": "systems_security",
-  "interests": "how hardware works, hacking, network attacks",
+  "name": "Gulnara",
+  "year": 1,
+  "status": "part_time",
+  "profile_type": "software_web",
+  "interests": "websites, user interface design, testing software",
   "completed": [
    "PROG1",
-   "MATH1",
-   "STAT1",
-   "DB",
-   "OS",
-   "DSA",
-   "NET",
-   "WEB"
+   "CALC1"
   ],
   "grades": {
-   "PROG1": 62,
-   "MATH1": 91,
-   "STAT1": 66,
-   "DB": 71,
-   "OS": 96,
-   "DSA": 73,
-   "NET": 73,
-   "WEB": 71
+   "PROG1": 65,
+   "CALC1": 75
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 65,
+     "CALC1": 75
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "SEC"
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
   ]
  },
  {
   "id": "S034",
-  "name": "Elina",
-  "profile_type": "theory",
-  "interests": "teamwork on projects, proofs, graphs, matrices",
+  "name": "Mehrona",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "games, statistics, prediction, neural networks",
   "completed": [
-   "LINALG",
-   "STAT1",
-   "MATH1",
    "PROG1",
-   "WEB",
-   "DSA",
-   "OS"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "LINALG": 73,
-   "STAT1": 66,
-   "MATH1": 93,
-   "PROG1": 91,
-   "WEB": 68,
-   "DSA": 99,
-   "OS": 73
+   "PROG1": 68,
+   "CALC1": 66,
+   "PHYS1": 66
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 68,
+     "CALC1": 66,
+     "PHYS1": 66
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "AI"
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  },
  {
   "id": "S035",
-  "name": "Bakyt",
-  "profile_type": "ai_data",
-  "interests": "working with images, sql, language and text, patterns in data",
-  "completed": [],
-  "grades": {},
+  "name": "Madina",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "the internet, smart devices, privacy",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 78,
+   "CALC1": 75,
+   "PHYS1": 61,
+   "PROG2": 94,
+   "CALC2": 67,
+   "PHYS2": 67,
+   "MATH1": 71,
+   "WEB": 76,
+   "OOP": 78
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 78,
+     "CALC1": 75,
+     "PHYS1": 61
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 94,
+     "CALC2": 67,
+     "PHYS2": 67
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 71,
+     "WEB": 76,
+     "OOP": 78
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "ML",
-   "DM",
-   "AI",
-   "NLP",
-   "CV",
-   "STAT1",
-   "LINALG"
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT"
   ]
  },
  {
   "id": "S036",
-  "name": "Meerim",
-  "profile_type": "software_web",
-  "interests": "teamwork on projects, frontend, user interface design, problem solving",
-  "completed": [],
-  "grades": {},
-  "relevant": [
+  "name": "Madina",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "graphs, problem solving, algorithm design",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
    "WEB",
-   "DB",
-   "SE",
-   "PROG1"
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 80,
+   "CALC1": 82,
+   "PHYS1": 75,
+   "PROG2": 80,
+   "CALC2": 84,
+   "PHYS2": 70,
+   "MATH1": 85,
+   "WEB": 58,
+   "OOP": 70
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 80,
+     "CALC1": 82,
+     "PHYS1": 75
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 80,
+     "CALC2": 84,
+     "PHYS2": 70
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 85,
+     "WEB": 58,
+     "OOP": 70
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT"
   ]
  },
  {
   "id": "S037",
-  "name": "Bakyt",
+  "name": "Daniyar",
+  "year": 3,
+  "status": "full_time",
   "profile_type": "systems_security",
-  "interests": "network attacks, protocols, memory and processes",
-  "completed": [],
-  "grades": {},
+  "interests": "hacking, smart devices, the internet, logic",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "LINALG"
+  ],
+  "grades": {
+   "PROG1": 56,
+   "CALC1": 54,
+   "PHYS1": 56,
+   "CALC2": 56,
+   "PHYS2": 63,
+   "MATH1": 67,
+   "WEB": 57,
+   "LINALG": 54
+  },
+  "failed": [
+   "DB",
+   "STAT1"
+  ],
+  "retaken": [
+   "CALC1",
+   "PHYS2",
+   "WEB"
+  ],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 56,
+     "CALC1": 44,
+     "PHYS1": 56
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PHYS2": 43
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "CALC1": 54,
+     "MATH1": 67,
+     "WEB": 40
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PHYS2": 63,
+     "CALC2": 56,
+     "DB": 41,
+     "LINALG": 54
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "WEB": 57,
+     "STAT1": 43
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
    "OS",
    "NET",
    "SEC",
-   "MATH1"
+   "ARCH",
+   "DLD",
+   "IOT"
   ]
  },
  {
   "id": "S038",
-  "name": "Dana",
+  "name": "Daler",
+  "year": 4,
+  "status": "full_time",
   "profile_type": "systems_security",
-  "interests": "the internet, low-level systems, privacy",
-  "completed": [],
-  "grades": {},
+  "interests": "protocols, network attacks, smart devices",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DB",
+   "DLD",
+   "LINALG",
+   "ARCH",
+   "NET"
+  ],
+  "grades": {
+   "PROG1": 67,
+   "CALC1": 56,
+   "PHYS1": 59,
+   "PROG2": 56,
+   "CALC2": 54,
+   "PHYS2": 58,
+   "MATH1": 55,
+   "WEB": 53,
+   "DB": 52,
+   "DLD": 66,
+   "LINALG": 60,
+   "ARCH": 72,
+   "NET": 69
+  },
+  "failed": [
+   "STAT1",
+   "OS",
+   "GRAPH"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 67,
+     "CALC1": 56,
+     "PHYS1": 59
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 56,
+     "CALC2": 54,
+     "PHYS2": 58
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 55,
+     "WEB": 53
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DB": 52,
+     "DLD": 66,
+     "LINALG": 60
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "STAT1": 37,
+     "ARCH": 72
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 40
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 46,
+     "NET": 69,
+     "GRAPH": 48
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
    "OS",
-   "NET",
    "SEC",
-   "MATH1"
+   "IOT"
   ]
  },
  {
   "id": "S039",
-  "name": "Azamat",
-  "profile_type": "systems_security",
-  "interests": "protocols, cloud, cryptography, apps",
+  "name": "Nurlan",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "frontend, testing software, working with images, games",
   "completed": [
    "PROG1",
-   "LINALG",
-   "OS",
-   "WEB",
-   "NET",
-   "DB",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "STAT1"
+   "WEB",
+   "OOP",
+   "DB",
+   "DLD",
+   "LINALG",
+   "STAT1",
+   "ARCH"
   ],
   "grades": {
-   "PROG1": 73,
-   "LINALG": 75,
-   "OS": 78,
-   "WEB": 69,
-   "NET": 91,
-   "DB": 64,
-   "MATH1": 92,
-   "STAT1": 73
+   "PROG1": 66,
+   "CALC1": 71,
+   "PHYS1": 73,
+   "PROG2": 87,
+   "CALC2": 66,
+   "PHYS2": 71,
+   "MATH1": 66,
+   "WEB": 66,
+   "OOP": 87,
+   "DB": 86,
+   "DLD": 60,
+   "LINALG": 63,
+   "STAT1": 56,
+   "ARCH": 72
   },
+  "failed": [
+   "DSA"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 66,
+     "CALC1": 71,
+     "PHYS1": 73
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 87,
+     "CALC2": 66,
+     "PHYS2": 71
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 66,
+     "WEB": 66,
+     "OOP": 87
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 49,
+     "DB": 86,
+     "DLD": 60,
+     "LINALG": 63
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 56,
+     "ARCH": 72
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "SEC"
+   "SE",
+   "MOBILE",
+   "GRAPH"
   ]
  },
  {
   "id": "S040",
-  "name": "Zarina",
-  "profile_type": "ai_data",
-  "interests": "prediction, statistics, data analysis, testing software",
+  "name": "Ilyas",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "privacy, smart devices, protocols, apps",
   "completed": [
-   "LINALG",
-   "MATH1",
-   "STAT1",
    "PROG1",
-   "DB",
-   "ML",
-   "WEB",
-   "CV",
-   "OS"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "LINALG": 76,
-   "MATH1": 72,
-   "STAT1": 89,
    "PROG1": 65,
-   "DB": 69,
-   "ML": 84,
-   "WEB": 72,
-   "CV": 83,
-   "OS": 71
+   "CALC1": 61,
+   "PHYS1": 76
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 65,
+     "CALC1": 61,
+     "PHYS1": 76
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "DM",
-   "AI",
-   "NLP"
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT",
+   "MATH1"
   ]
  },
  {
   "id": "S041",
-  "name": "Ermek",
-  "profile_type": "ai_data",
-  "interests": "data analysis, robots, prediction",
+  "name": "Aruuke",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "user interface design, games, javascript, graphs",
   "completed": [
-   "LINALG",
-   "STAT1",
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "PROG1"
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "CV",
+   "OS",
+   "SE",
+   "ML",
+   "NET",
+   "GRAPH",
+   "MOBILE",
+   "FYP1"
   ],
   "grades": {
-   "LINALG": 95,
-   "STAT1": 83,
-   "MATH1": 68,
-   "PROG1": 76
+   "PROG1": 83,
+   "CALC1": 86,
+   "PHYS1": 85,
+   "PROG2": 86,
+   "CALC2": 89,
+   "PHYS2": 81,
+   "MATH1": 87,
+   "WEB": 79,
+   "OOP": 91,
+   "DSA": 77,
+   "DB": 79,
+   "DLD": 66,
+   "LINALG": 68,
+   "AI": 73,
+   "STAT1": 69,
+   "ARCH": 65,
+   "CV": 67,
+   "OS": 69,
+   "SE": 72,
+   "ML": 63,
+   "NET": 58,
+   "GRAPH": 66,
+   "MOBILE": 67,
+   "FYP1": 55
   },
-  "relevant": [
-   "ML",
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
-  ]
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 83,
+     "CALC1": 86,
+     "PHYS1": 85
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 86,
+     "CALC2": 89,
+     "PHYS2": 81
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 87,
+     "WEB": 79,
+     "OOP": 91
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 77,
+     "DB": 79,
+     "DLD": 66,
+     "LINALG": 68
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 73,
+     "STAT1": 69,
+     "ARCH": 65,
+     "CV": 67
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 69,
+     "SE": 72,
+     "ML": 63
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 58,
+     "GRAPH": 66,
+     "FYP1": 55,
+     "MOBILE": 67
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": []
  },
  {
   "id": "S042",
-  "name": "Timur",
-  "profile_type": "systems_security",
-  "interests": "privacy, memory and processes, low-level systems",
-  "completed": [],
-  "grades": {},
+  "name": "Daler",
+  "year": 1,
+  "status": "part_time",
+  "profile_type": "theory",
+  "interests": "graphs, logic, maths",
+  "completed": [
+   "PROG1",
+   "CALC1"
+  ],
+  "grades": {
+   "PROG1": 63,
+   "CALC1": 74
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 63,
+     "CALC1": 74
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "OS",
-   "NET",
-   "SEC",
-   "MATH1"
+   "MATH1",
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT",
+   "CALC2"
   ]
  },
  {
   "id": "S043",
-  "name": "Diana",
-  "profile_type": "theory",
-  "interests": "algorithm design, complexity, maths",
+  "name": "Malika",
+  "year": 3,
+  "status": "part_time",
+  "profile_type": "systems_security",
+  "interests": "low-level systems, building applications, how hardware works, network attacks",
   "completed": [
-   "LINALG",
-   "STAT1",
-   "MATH1",
    "PROG1",
-   "OS",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
    "DSA",
-   "DB"
+   "AI"
   ],
   "grades": {
-   "LINALG": 80,
-   "STAT1": 83,
-   "MATH1": 77,
-   "PROG1": 64,
-   "OS": 80,
-   "DSA": 84,
-   "DB": 71
+   "PROG1": 60,
+   "CALC1": 66,
+   "PHYS1": 81,
+   "PROG2": 62,
+   "CALC2": 68,
+   "PHYS2": 77,
+   "MATH1": 67,
+   "WEB": 66,
+   "DSA": 63,
+   "AI": 51
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 60,
+     "CALC1": 66
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 62,
+     "CALC2": 68
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PHYS1": 81,
+     "MATH1": 67
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PHYS2": 77,
+     "DSA": 63
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "WEB": 66,
+     "AI": 51
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "AI"
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT"
   ]
  },
  {
   "id": "S044",
-  "name": "Ilyas",
+  "name": "Dana",
+  "year": 2,
+  "status": "full_time",
   "profile_type": "ai_data",
-  "interests": "working with images, neural networks, data analysis",
+  "interests": "forecasting, language and text, machine learning, frontend",
   "completed": [
-   "LINALG",
-   "STAT1",
-   "MATH1",
    "PROG1",
-   "ML",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
    "WEB",
-   "OS",
-   "CV",
-   "DB",
-   "DSA"
+   "OOP"
   ],
   "grades": {
-   "LINALG": 80,
-   "STAT1": 91,
-   "MATH1": 68,
-   "PROG1": 72,
-   "ML": 84,
-   "WEB": 76,
-   "OS": 79,
-   "CV": 92,
-   "DB": 74,
-   "DSA": 63
+   "PROG1": 91,
+   "CALC1": 74,
+   "PHYS1": 79,
+   "PROG2": 94,
+   "CALC2": 69,
+   "PHYS2": 83,
+   "MATH1": 80,
+   "WEB": 78,
+   "OOP": 96
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 91,
+     "CALC1": 74,
+     "PHYS1": 79
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 94,
+     "CALC2": 69,
+     "PHYS2": 83
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 80,
+     "WEB": 78,
+     "OOP": 96
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "DM",
+   "ML",
    "AI",
-   "NLP"
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  },
  {
   "id": "S045",
-  "name": "Marat",
-  "profile_type": "theory",
-  "interests": "prediction, combinatorics, proofs, maths",
-  "completed": [
-   "LINALG",
-   "MATH1",
-   "STAT1",
-   "PROG1"
-  ],
-  "grades": {
-   "LINALG": 90,
-   "MATH1": 84,
-   "STAT1": 64,
-   "PROG1": 71
-  },
-  "relevant": [
-   "DSA",
-   "AI"
-  ]
- },
- {
-  "id": "S046",
-  "name": "Ilyas",
-  "profile_type": "software_web",
-  "interests": "chatbots, apps, javascript, websites",
-  "completed": [
-   "PROG1",
-   "MATH1",
-   "LINALG"
-  ],
-  "grades": {
-   "PROG1": 88,
-   "MATH1": 72,
-   "LINALG": 83
-  },
-  "relevant": [
-   "WEB",
-   "DB",
-   "SE"
-  ]
- },
- {
-  "id": "S047",
   "name": "Aida",
-  "profile_type": "software_web",
-  "interests": "sql, apps, websites, neural networks",
-  "completed": [
-   "MATH1",
-   "PROG1",
-   "DB",
-   "WEB",
-   "OS",
-   "NET",
-   "STAT1",
-   "LINALG"
-  ],
-  "grades": {
-   "MATH1": 67,
-   "PROG1": 92,
-   "DB": 82,
-   "WEB": 79,
-   "OS": 66,
-   "NET": 70,
-   "STAT1": 65,
-   "LINALG": 82
-  },
-  "relevant": [
-   "SE"
-  ]
- },
- {
-  "id": "S048",
-  "name": "Gulnara",
-  "profile_type": "systems_security",
-  "interests": "cloud, privacy, the internet",
-  "completed": [
-   "MATH1",
-   "PROG1",
-   "STAT1",
-   "OS"
-  ],
-  "grades": {
-   "MATH1": 88,
-   "PROG1": 72,
-   "STAT1": 75,
-   "OS": 88
-  },
-  "relevant": [
-   "NET",
-   "SEC"
-  ]
- },
- {
-  "id": "S049",
-  "name": "Nurlan",
-  "profile_type": "software_web",
-  "interests": "sql, testing software, teamwork on projects",
-  "completed": [
-   "MATH1",
-   "LINALG",
-   "PROG1",
-   "STAT1",
-   "WEB",
-   "DB",
-   "ML",
-   "CV",
-   "DM",
-   "DSA"
-  ],
-  "grades": {
-   "MATH1": 65,
-   "LINALG": 58,
-   "PROG1": 91,
-   "STAT1": 65,
-   "WEB": 80,
-   "DB": 87,
-   "ML": 73,
-   "CV": 77,
-   "DM": 67,
-   "DSA": 64
-  },
-  "relevant": [
-   "SE"
-  ]
- },
- {
-  "id": "S050",
-  "name": "Aruuke",
+  "year": 2,
+  "status": "part_time",
   "profile_type": "theory",
   "interests": "matrices, hacking, maths, graphs",
   "completed": [
    "PROG1",
-   "LINALG",
-   "MATH1",
-   "WEB",
-   "DB",
-   "DSA",
-   "STAT1",
-   "AI",
-   "ML",
-   "DM"
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "MATH1"
   ],
   "grades": {
-   "PROG1": 73,
-   "LINALG": 94,
-   "MATH1": 87,
-   "WEB": 65,
-   "DB": 69,
-   "DSA": 92,
-   "STAT1": 68,
-   "AI": 79,
-   "ML": 76,
-   "DM": 70
+   "PROG1": 60,
+   "CALC1": 62,
+   "PHYS1": 74,
+   "PROG2": 69,
+   "CALC2": 73,
+   "MATH1": 71
   },
-  "relevant": []
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 60,
+     "CALC1": 62
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 69,
+     "CALC2": 73
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PHYS1": 74,
+     "MATH1": 71
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT"
+  ]
  },
  {
-  "id": "S051",
-  "name": "Ilyas",
+  "id": "S046",
+  "name": "Gulnara",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "cryptography, smart devices, low-level systems",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB"
+  ],
+  "grades": {
+   "PROG1": 69,
+   "CALC1": 55,
+   "PHYS1": 76,
+   "PROG2": 62,
+   "CALC2": 62,
+   "PHYS2": 61,
+   "MATH1": 73,
+   "WEB": 70
+  },
+  "failed": [
+   "OOP"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 55,
+     "PHYS1": 76
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 62,
+     "CALC2": 62,
+     "PHYS2": 61
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 73,
+     "WEB": 70,
+     "OOP": 49
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S047",
+  "name": "Shahzoda",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "protocols, hacking, cryptography",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 71,
+   "CALC1": 81,
+   "PHYS1": 68,
+   "PROG2": 91,
+   "CALC2": 79,
+   "PHYS2": 65,
+   "MATH1": 87,
+   "WEB": 73,
+   "OOP": 76
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 71,
+     "CALC1": 81,
+     "PHYS1": 68
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 91,
+     "CALC2": 79,
+     "PHYS2": 65
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 87,
+     "WEB": 73,
+     "OOP": 76
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S048",
+  "name": "Nurlan",
+  "year": 1,
+  "status": "full_time",
   "profile_type": "software_web",
-  "interests": "teamwork on projects, building applications, backend",
-  "completed": [],
-  "grades": {},
+  "interests": "testing software, websites, teamwork on projects",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 78,
+   "CALC1": 64,
+   "PHYS1": 66
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 78,
+     "CALC1": 64,
+     "PHYS1": 66
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
    "WEB",
    "DB",
    "SE",
-   "PROG1"
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S049",
+  "name": "Malika",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "building applications, sql, websites, logic",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 66,
+   "CALC1": 56,
+   "PHYS1": 70
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 66,
+     "CALC1": 56,
+     "PHYS1": 70
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S050",
+  "name": "Elina",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "apps, proofs, teamwork on projects, user interface design",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 97,
+   "CALC1": 97,
+   "PHYS1": 93
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 97,
+     "CALC1": 97,
+     "PHYS1": 93
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S051",
+  "name": "Marat",
+  "year": 3,
+  "status": "part_time",
+  "profile_type": "software_web",
+  "interests": "javascript, building applications, testing software",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DSA",
+   "AI"
+  ],
+  "grades": {
+   "PROG1": 60,
+   "CALC1": 59,
+   "PHYS1": 61,
+   "PROG2": 83,
+   "CALC2": 77,
+   "PHYS2": 76,
+   "MATH1": 81,
+   "WEB": 81,
+   "DSA": 76,
+   "AI": 76
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 60,
+     "CALC1": 59
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 83,
+     "CALC2": 77
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PHYS1": 61,
+     "MATH1": 81
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PHYS2": 76,
+     "DSA": 76
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "WEB": 81,
+     "AI": 76
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH"
   ]
  },
  {
   "id": "S052",
-  "name": "Diana",
-  "profile_type": "systems_security",
-  "interests": "memory and processes, low-level systems, privacy",
+  "name": "Gulnara",
+  "year": 1,
+  "status": "part_time",
+  "profile_type": "software_web",
+  "interests": "websites, apps, backend",
   "completed": [
-   "MATH1",
-   "LINALG",
-   "STAT1",
    "PROG1",
-   "DB",
-   "ML",
-   "OS"
+   "CALC1"
   ],
   "grades": {
-   "MATH1": 85,
-   "LINALG": 73,
-   "STAT1": 67,
-   "PROG1": 67,
-   "DB": 72,
-   "ML": 62,
-   "OS": 82
+   "PROG1": 53,
+   "CALC1": 64
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 53,
+     "CALC1": 64
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "NET",
-   "SEC"
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
   ]
  },
  {
   "id": "S053",
-  "name": "Saltanat",
+  "name": "Diana",
+  "year": 2,
+  "status": "full_time",
   "profile_type": "ai_data",
-  "interests": "prediction, machine learning, statistics",
+  "interests": "working with images, chatbots, patterns in data",
   "completed": [
-   "STAT1",
-   "LINALG",
    "PROG1",
-   "ML",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
-   "DSA",
-   "CV",
-   "DB",
-   "OS",
-   "AI"
+   "WEB"
   ],
   "grades": {
-   "STAT1": 90,
-   "LINALG": 91,
-   "PROG1": 75,
-   "ML": 87,
-   "MATH1": 71,
-   "DSA": 67,
-   "CV": 78,
-   "DB": 84,
-   "OS": 70,
-   "AI": 95
+   "PROG1": 79,
+   "CALC1": 65,
+   "PHYS1": 63,
+   "PROG2": 62,
+   "CALC2": 60,
+   "PHYS2": 75,
+   "MATH1": 60,
+   "WEB": 57
   },
+  "failed": [
+   "OOP"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 79,
+     "CALC1": 65,
+     "PHYS1": 63
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 62,
+     "CALC2": 60,
+     "PHYS2": 75
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 60,
+     "WEB": 57,
+     "OOP": 46
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
+   "ML",
+   "AI",
+   "DS",
    "DM",
-   "NLP"
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  },
  {
   "id": "S054",
-  "name": "Emir",
+  "name": "Nilufar",
+  "year": 2,
+  "status": "full_time",
   "profile_type": "ai_data",
-  "interests": "data analysis, prediction, chatbots",
+  "interests": "patterns in data, chatbots, working with images",
   "completed": [
-   "STAT1",
-   "LINALG",
    "PROG1",
-   "ML",
-   "OS",
-   "WEB",
-   "DB",
-   "CV",
-   "NET",
-   "DM",
-   "MATH1"
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB"
   ],
   "grades": {
-   "STAT1": 96,
-   "LINALG": 91,
    "PROG1": 70,
-   "ML": 91,
-   "OS": 71,
-   "WEB": 71,
-   "DB": 60,
-   "CV": 81,
-   "NET": 70,
-   "DM": 84,
-   "MATH1": 73
+   "CALC1": 70,
+   "PHYS1": 70,
+   "PROG2": 60,
+   "CALC2": 70,
+   "PHYS2": 74,
+   "MATH1": 71,
+   "WEB": 61
   },
+  "failed": [
+   "OOP"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 70,
+     "CALC1": 70,
+     "PHYS1": 70
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 60,
+     "CALC2": 70,
+     "PHYS2": 74
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 71,
+     "WEB": 61,
+     "OOP": 47
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
+   "ML",
    "AI",
-   "NLP"
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  },
  {
   "id": "S055",
-  "name": "Diana",
+  "name": "Timur",
+  "year": 3,
+  "status": "full_time",
   "profile_type": "theory",
-  "interests": "problem solving, combinatorics, javascript, matrices",
-  "completed": [],
-  "grades": {},
-  "relevant": [
+  "interests": "problem solving, logic, graphs",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
    "MATH1",
+   "WEB",
+   "OOP",
    "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
    "AI",
-   "LINALG"
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 64,
+   "CALC1": 91,
+   "PHYS1": 75,
+   "PROG2": 70,
+   "CALC2": 74,
+   "PHYS2": 73,
+   "MATH1": 76,
+   "WEB": 75,
+   "OOP": 71,
+   "DSA": 69,
+   "DB": 63,
+   "DLD": 73,
+   "LINALG": 73,
+   "AI": 72,
+   "STAT1": 66,
+   "ARCH": 69
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 64,
+     "CALC1": 91,
+     "PHYS1": 75
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 70,
+     "CALC2": 74,
+     "PHYS2": 73
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 76,
+     "WEB": 75,
+     "OOP": 71
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 69,
+     "DB": 63,
+     "DLD": 73,
+     "LINALG": 73
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 72,
+     "STAT1": 66,
+     "ARCH": 69
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DAA",
+   "ADVSTAT"
   ]
  },
  {
   "id": "S056",
-  "name": "Meerim",
+  "name": "Aigerim",
+  "year": 1,
+  "status": "part_time",
   "profile_type": "ai_data",
-  "interests": "language and text, chatbots, neural networks",
+  "interests": "machine learning, chatbots, patterns in data",
   "completed": [
-   "LINALG",
-   "STAT1",
-   "MATH1",
    "PROG1",
-   "ML",
-   "WEB",
-   "DSA",
-   "OS",
-   "AI",
-   "DB"
+   "CALC1"
   ],
   "grades": {
-   "LINALG": 90,
-   "STAT1": 87,
-   "MATH1": 79,
-   "PROG1": 58,
-   "ML": 79,
-   "WEB": 72,
-   "DSA": 72,
-   "OS": 77,
-   "AI": 86,
-   "DB": 63
+   "PROG1": 61,
+   "CALC1": 60
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 61,
+     "CALC1": 60
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
+   "ML",
+   "AI",
+   "DS",
    "DM",
    "NLP",
-   "CV"
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  },
  {
   "id": "S057",
-  "name": "Emir",
-  "profile_type": "software_web",
-  "interests": "building applications, teamwork on projects, user interface design",
-  "completed": [],
-  "grades": {},
-  "relevant": [
+  "name": "Mehrona",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "forecasting, statistics, language and text",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
    "WEB",
    "DB",
-   "SE",
-   "PROG1"
+   "DLD",
+   "LINALG",
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 66,
+   "CALC1": 60,
+   "PHYS1": 70,
+   "PROG2": 56,
+   "CALC2": 69,
+   "PHYS2": 64,
+   "MATH1": 76,
+   "WEB": 67,
+   "DB": 72,
+   "DLD": 55,
+   "LINALG": 69,
+   "STAT1": 65,
+   "ARCH": 55
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 66,
+     "CALC1": 60,
+     "PHYS1": 70
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 56,
+     "CALC2": 69,
+     "PHYS2": 64
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 76,
+     "WEB": 67
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DB": 72,
+     "DLD": 55,
+     "LINALG": 69
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 65,
+     "ARCH": 55
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT"
   ]
  },
  {
   "id": "S058",
-  "name": "Elina",
-  "profile_type": "ai_data",
-  "interests": "chatbots, neural networks, robots",
+  "name": "Timur",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "graphs, combinatorics, proofs",
   "completed": [
-   "STAT1",
-   "MATH1"
+   "PROG1",
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "STAT1": 70,
-   "MATH1": 67
+   "PROG1": 71,
+   "CALC1": 77,
+   "PHYS1": 85
   },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 71,
+     "CALC1": 77,
+     "PHYS1": 85
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
   "relevant": [
-   "ML",
-   "DM",
+   "MATH1",
+   "DSA",
+   "DAA",
+   "LINALG",
    "AI",
-   "NLP",
-   "CV",
-   "LINALG"
+   "ADVSTAT",
+   "CALC2"
   ]
  },
  {
   "id": "S059",
-  "name": "Aruuke",
-  "profile_type": "systems_security",
-  "interests": "low-level systems, hacking, network attacks",
-  "completed": [],
-  "grades": {},
-  "relevant": [
-   "OS",
-   "NET",
-   "SEC",
-   "MATH1"
-  ]
- },
- {
-  "id": "S060",
-  "name": "Arsen",
-  "profile_type": "theory",
-  "interests": "proofs, building applications, logic, combinatorics",
-  "completed": [
-   "LINALG",
-   "STAT1",
-   "MATH1",
-   "PROG1",
-   "ML",
-   "DSA",
-   "DB",
-   "AI",
-   "SE"
-  ],
-  "grades": {
-   "LINALG": 81,
-   "STAT1": 77,
-   "MATH1": 85,
-   "PROG1": 71,
-   "ML": 71,
-   "DSA": 89,
-   "DB": 61,
-   "AI": 90,
-   "SE": 68
-  },
-  "relevant": []
- },
- {
-  "id": "S061",
-  "name": "Ermek",
-  "profile_type": "theory",
-  "interests": "graphs, combinatorics, proofs",
-  "completed": [
-   "MATH1",
-   "LINALG",
-   "PROG1"
-  ],
-  "grades": {
-   "MATH1": 82,
-   "LINALG": 83,
-   "PROG1": 72
-  },
-  "relevant": [
-   "DSA",
-   "AI"
-  ]
- },
- {
-  "id": "S062",
-  "name": "Aruuke",
-  "profile_type": "ai_data",
-  "interests": "statistics, patterns in data, machine learning",
-  "completed": [
-   "MATH1",
-   "LINALG",
-   "STAT1",
-   "PROG1"
-  ],
-  "grades": {
-   "MATH1": 81,
-   "LINALG": 84,
-   "STAT1": 84,
-   "PROG1": 74
-  },
-  "relevant": [
-   "ML",
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
-  ]
- },
- {
-  "id": "S063",
-  "name": "Madina",
-  "profile_type": "ai_data",
-  "interests": "robots, machine learning, statistics",
-  "completed": [
-   "PROG1",
-   "LINALG",
-   "STAT1",
-   "ML",
-   "MATH1",
-   "OS",
-   "CV",
-   "NET",
-   "DB",
-   "SEC",
-   "DM"
-  ],
-  "grades": {
-   "PROG1": 65,
-   "LINALG": 96,
-   "STAT1": 78,
-   "ML": 84,
-   "MATH1": 67,
-   "OS": 77,
-   "CV": 94,
-   "NET": 74,
-   "DB": 75,
-   "SEC": 79,
-   "DM": 85
-  },
-  "relevant": [
-   "AI",
-   "NLP"
-  ]
- },
- {
-  "id": "S064",
-  "name": "Daniyar",
-  "profile_type": "software_web",
-  "interests": "javascript, sql, user interface design",
-  "completed": [
-   "STAT1",
-   "LINALG",
-   "PROG1",
-   "MATH1"
-  ],
-  "grades": {
-   "STAT1": 76,
-   "LINALG": 73,
-   "PROG1": 76,
-   "MATH1": 67
-  },
-  "relevant": [
-   "WEB",
-   "DB",
-   "SE"
-  ]
- },
- {
-  "id": "S065",
-  "name": "Marat",
-  "profile_type": "ai_data",
-  "interests": "patterns in data, working with images, prediction, network attacks",
-  "completed": [
-   "LINALG",
-   "STAT1",
-   "PROG1"
-  ],
-  "grades": {
-   "LINALG": 92,
-   "STAT1": 77,
-   "PROG1": 77
-  },
-  "relevant": [
-   "ML",
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
-  ]
- },
- {
-  "id": "S066",
-  "name": "Daniyar",
-  "profile_type": "theory",
-  "interests": "logic, puzzles, proofs",
-  "completed": [
-   "MATH1",
-   "PROG1",
-   "STAT1",
-   "DSA",
-   "LINALG",
-   "AI",
-   "OS",
-   "ML",
-   "NET",
-   "NLP",
-   "DB"
-  ],
-  "grades": {
-   "MATH1": 95,
-   "PROG1": 62,
-   "STAT1": 56,
-   "DSA": 95,
-   "LINALG": 80,
-   "AI": 84,
-   "OS": 69,
-   "ML": 73,
-   "NET": 87,
-   "NLP": 61,
-   "DB": 64
-  },
-  "relevant": []
- },
- {
-  "id": "S067",
-  "name": "Meerim",
-  "profile_type": "systems_security",
-  "interests": "how hardware works, data analysis, cloud, protocols",
-  "completed": [
-   "MATH1",
-   "PROG1",
-   "LINALG",
-   "OS",
-   "WEB",
-   "DSA",
-   "NET",
-   "STAT1",
-   "DB",
-   "AI",
-   "SEC",
-   "SE"
-  ],
-  "grades": {
-   "MATH1": 93,
-   "PROG1": 72,
-   "LINALG": 56,
-   "OS": 92,
-   "WEB": 70,
-   "DSA": 72,
-   "NET": 84,
-   "STAT1": 64,
-   "DB": 65,
-   "AI": 74,
-   "SEC": 88,
-   "SE": 84
-  },
-  "relevant": []
- },
- {
-  "id": "S068",
-  "name": "Diana",
-  "profile_type": "systems_security",
-  "interests": "hacking, privacy, memory and processes",
-  "completed": [
-   "PROG1",
-   "MATH1",
-   "STAT1",
-   "OS",
-   "DB",
-   "DSA",
-   "LINALG",
-   "ML",
-   "DM",
-   "NET"
-  ],
-  "grades": {
-   "PROG1": 81,
-   "MATH1": 89,
-   "STAT1": 73,
-   "OS": 83,
-   "DB": 78,
-   "DSA": 67,
-   "LINALG": 62,
-   "ML": 75,
-   "DM": 67,
-   "NET": 89
-  },
-  "relevant": [
-   "SEC"
-  ]
- },
- {
-  "id": "S069",
-  "name": "Azamat",
-  "profile_type": "ai_data",
-  "interests": "machine learning, data analysis, javascript, chatbots",
-  "completed": [
-   "LINALG",
-   "STAT1"
-  ],
-  "grades": {
-   "LINALG": 76,
-   "STAT1": 85
-  },
-  "relevant": [
-   "ML",
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
-  ]
- },
- {
-  "id": "S070",
-  "name": "Daniyar",
-  "profile_type": "software_web",
-  "interests": "websites, javascript, apps, graphs",
-  "completed": [
-   "STAT1",
-   "PROG1",
-   "LINALG"
-  ],
-  "grades": {
-   "STAT1": 65,
-   "PROG1": 87,
-   "LINALG": 64
-  },
-  "relevant": [
-   "WEB",
-   "DB",
-   "SE"
-  ]
- },
- {
-  "id": "S071",
-  "name": "Bakyt",
-  "profile_type": "theory",
-  "interests": "complexity, maths, algorithm design",
-  "completed": [
-   "LINALG",
-   "MATH1",
-   "STAT1",
-   "PROG1",
-   "DSA",
-   "WEB",
-   "DB",
-   "AI"
-  ],
-  "grades": {
-   "LINALG": 91,
-   "MATH1": 84,
-   "STAT1": 72,
-   "PROG1": 62,
-   "DSA": 85,
-   "WEB": 74,
-   "DB": 70,
-   "AI": 83
-  },
-  "relevant": []
- },
- {
-  "id": "S072",
-  "name": "Kamila",
-  "profile_type": "systems_security",
-  "interests": "protocols, hacking, memory and processes",
-  "completed": [
-   "MATH1",
-   "LINALG",
-   "STAT1",
-   "PROG1",
-   "OS",
-   "DB",
-   "DM",
-   "WEB",
-   "NET"
-  ],
-  "grades": {
-   "MATH1": 99,
-   "LINALG": 74,
-   "STAT1": 80,
-   "PROG1": 72,
-   "OS": 84,
-   "DB": 70,
-   "DM": 69,
-   "WEB": 71,
-   "NET": 81
-  },
-  "relevant": [
-   "SEC"
-  ]
- },
- {
-  "id": "S073",
-  "name": "Daniyar",
-  "profile_type": "ai_data",
-  "interests": "patterns in data, neural networks, robots",
-  "completed": [
-   "LINALG",
-   "STAT1",
-   "MATH1",
-   "PROG1",
-   "WEB",
-   "ML",
-   "CV",
-   "DB",
-   "OS"
-  ],
-  "grades": {
-   "LINALG": 87,
-   "STAT1": 79,
-   "MATH1": 77,
-   "PROG1": 74,
-   "WEB": 63,
-   "ML": 75,
-   "CV": 95,
-   "DB": 70,
-   "OS": 66
-  },
-  "relevant": [
-   "DM",
-   "AI",
-   "NLP"
-  ]
- },
- {
-  "id": "S074",
-  "name": "Ilyas",
-  "profile_type": "ai_data",
-  "interests": "chatbots, patterns in data, websites, language and text",
-  "completed": [
-   "LINALG",
-   "STAT1",
-   "PROG1",
-   "MATH1",
-   "ML",
-   "DSA",
-   "WEB"
-  ],
-  "grades": {
-   "LINALG": 82,
-   "STAT1": 84,
-   "PROG1": 59,
-   "MATH1": 68,
-   "ML": 81,
-   "DSA": 57,
-   "WEB": 74
-  },
-  "relevant": [
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
-  ]
- },
- {
-  "id": "S075",
-  "name": "Ruslan",
-  "profile_type": "systems_security",
-  "interests": "cloud, cryptography, how hardware works",
-  "completed": [
-   "MATH1",
-   "LINALG"
-  ],
-  "grades": {
-   "MATH1": 85,
-   "LINALG": 69
-  },
-  "relevant": [
-   "OS",
-   "NET",
-   "SEC"
-  ]
- },
- {
-  "id": "S076",
-  "name": "Saltanat",
-  "profile_type": "theory",
-  "interests": "problem solving, algorithm design, complexity",
-  "completed": [],
-  "grades": {},
-  "relevant": [
-   "MATH1",
-   "DSA",
-   "AI",
-   "LINALG"
-  ]
- },
- {
-  "id": "S077",
-  "name": "Aibek",
-  "profile_type": "theory",
-  "interests": "graphs, complexity, problem solving",
-  "completed": [
-   "LINALG",
-   "PROG1"
-  ],
-  "grades": {
-   "LINALG": 83,
-   "PROG1": 80
-  },
-  "relevant": [
-   "MATH1",
-   "DSA",
-   "AI"
-  ]
- },
- {
-  "id": "S078",
-  "name": "Gulnara",
-  "profile_type": "ai_data",
-  "interests": "chatbots, machine learning, prediction",
-  "completed": [
-   "STAT1",
-   "MATH1",
-   "PROG1",
-   "LINALG"
-  ],
-  "grades": {
-   "STAT1": 78,
-   "MATH1": 72,
-   "PROG1": 67,
-   "LINALG": 93
-  },
-  "relevant": [
-   "ML",
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
-  ]
- },
- {
-  "id": "S079",
-  "name": "Ermek",
-  "profile_type": "theory",
-  "interests": "problem solving, hacking, algorithm design, combinatorics",
-  "completed": [],
-  "grades": {},
-  "relevant": [
-   "MATH1",
-   "DSA",
-   "AI",
-   "LINALG"
-  ]
- },
- {
-  "id": "S080",
-  "name": "Azamat",
-  "profile_type": "software_web",
-  "interests": "sql, frontend, complexity, teamwork on projects",
-  "completed": [
-   "PROG1",
-   "MATH1",
-   "DB",
-   "WEB",
-   "STAT1",
-   "LINALG",
-   "DSA",
-   "OS",
-   "DM"
-  ],
-  "grades": {
-   "PROG1": 80,
-   "MATH1": 76,
-   "DB": 84,
-   "WEB": 83,
-   "STAT1": 76,
-   "LINALG": 64,
-   "DSA": 64,
-   "OS": 72,
-   "DM": 75
-  },
-  "relevant": [
-   "SE"
-  ]
- },
- {
-  "id": "S081",
-  "name": "Marat",
-  "profile_type": "software_web",
-  "interests": "testing software, user interface design, apps, protocols",
-  "completed": [
-   "PROG1",
-   "STAT1",
-   "LINALG",
-   "ML",
-   "DB"
-  ],
-  "grades": {
-   "PROG1": 84,
-   "STAT1": 65,
-   "LINALG": 66,
-   "ML": 75,
-   "DB": 91
-  },
-  "relevant": [
-   "WEB",
-   "SE"
-  ]
- },
- {
-  "id": "S082",
   "name": "Nurlan",
-  "profile_type": "ai_data",
-  "interests": "machine learning, working with images, neural networks, logic",
-  "completed": [
-   "STAT1",
-   "PROG1",
-   "LINALG",
-   "DB",
-   "WEB"
-  ],
-  "grades": {
-   "STAT1": 71,
-   "PROG1": 73,
-   "LINALG": 96,
-   "DB": 60,
-   "WEB": 82
-  },
-  "relevant": [
-   "ML",
-   "DM",
-   "AI",
-   "NLP",
-   "CV"
-  ]
- },
- {
-  "id": "S083",
-  "name": "Ermek",
+  "year": 1,
+  "status": "full_time",
   "profile_type": "software_web",
-  "interests": "testing software, network attacks, javascript, sql",
+  "interests": "games, building applications, websites, cryptography",
   "completed": [
-   "STAT1",
    "PROG1",
-   "MATH1"
+   "CALC1",
+   "PHYS1"
   ],
   "grades": {
-   "STAT1": 73,
-   "PROG1": 84,
-   "MATH1": 66
+   "PROG1": 60,
+   "CALC1": 68,
+   "PHYS1": 63
   },
-  "relevant": [
-   "WEB",
-   "DB",
-   "SE"
-  ]
- },
- {
-  "id": "S084",
-  "name": "Aruuke",
-  "profile_type": "theory",
-  "interests": "logic, complexity, algorithm design",
-  "completed": [
-   "LINALG",
-   "STAT1",
-   "MATH1",
-   "PROG1",
-   "DSA",
-   "DB",
-   "WEB",
-   "OS",
-   "ML",
-   "AI"
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 60,
+     "CALC1": 68,
+     "PHYS1": 63
+    }
+   }
   ],
-  "grades": {
-   "LINALG": 88,
-   "STAT1": 72,
-   "MATH1": 96,
-   "PROG1": 77,
-   "DSA": 84,
-   "DB": 75,
-   "WEB": 71,
-   "OS": 68,
-   "ML": 67,
-   "AI": 82
-  },
-  "relevant": []
- },
- {
-  "id": "S085",
-  "name": "Nurlan",
-  "profile_type": "software_web",
-  "interests": "combinatorics, sql, apps, backend",
-  "completed": [
-   "LINALG",
-   "PROG1",
-   "WEB",
-   "STAT1"
-  ],
-  "grades": {
-   "LINALG": 62,
-   "PROG1": 90,
-   "WEB": 93,
-   "STAT1": 73
-  },
-  "relevant": [
-   "DB",
-   "SE"
-  ]
- },
- {
-  "id": "S086",
-  "name": "Zarina",
-  "profile_type": "theory",
-  "interests": "proofs, graphs, logic",
-  "completed": [
-   "MATH1",
-   "LINALG",
-   "PROG1",
-   "OS",
-   "STAT1",
-   "DB",
-   "NET",
-   "WEB"
-  ],
-  "grades": {
-   "MATH1": 80,
-   "LINALG": 88,
-   "PROG1": 71,
-   "OS": 68,
-   "STAT1": 71,
-   "DB": 72,
-   "NET": 79,
-   "WEB": 68
-  },
-  "relevant": [
-   "DSA",
-   "AI"
-  ]
- },
- {
-  "id": "S087",
-  "name": "Madina",
-  "profile_type": "systems_security",
-  "interests": "hacking, memory and processes, how hardware works, building applications",
-  "completed": [
-   "MATH1",
-   "LINALG",
-   "STAT1",
-   "PROG1",
-   "OS",
-   "DSA",
-   "ML",
-   "NET",
-   "WEB",
-   "AI"
-  ],
-  "grades": {
-   "MATH1": 87,
-   "LINALG": 72,
-   "STAT1": 76,
-   "PROG1": 75,
-   "OS": 84,
-   "DSA": 65,
-   "ML": 72,
-   "NET": 75,
-   "WEB": 59,
-   "AI": 65
-  },
-  "relevant": [
-   "SEC"
-  ]
- },
- {
-  "id": "S088",
-  "name": "Aruuke",
-  "profile_type": "software_web",
-  "interests": "sql, backend, puzzles, frontend",
-  "completed": [
-   "STAT1",
-   "MATH1",
-   "PROG1",
-   "LINALG",
-   "DB",
-   "WEB"
-  ],
-  "grades": {
-   "STAT1": 70,
-   "MATH1": 72,
-   "PROG1": 90,
-   "LINALG": 75,
-   "DB": 90,
-   "WEB": 87
-  },
-  "relevant": [
-   "SE"
-  ]
- },
- {
-  "id": "S089",
-  "name": "Madina",
-  "profile_type": "systems_security",
-  "interests": "privacy, memory and processes, low-level systems",
-  "completed": [],
-  "grades": {},
-  "relevant": [
-   "OS",
-   "NET",
-   "SEC",
-   "MATH1"
-  ]
- },
- {
-  "id": "S090",
-  "name": "Ilyas",
-  "profile_type": "software_web",
-  "interests": "websites, backend, robots, user interface design",
-  "completed": [],
-  "grades": {},
+  "next_term": "Spring 2027",
   "relevant": [
    "WEB",
    "DB",
    "SE",
-   "PROG1"
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S060",
+  "name": "Ruslan",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "javascript, building applications, smart devices, testing software",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 59,
+   "CALC1": 54,
+   "PHYS1": 62
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 59,
+     "CALC1": 54,
+     "PHYS1": 62
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S061",
+  "name": "Saltanat",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "graphs, logic, problem solving",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 70,
+   "CALC1": 60,
+   "PHYS1": 88,
+   "PROG2": 65,
+   "CALC2": 76,
+   "PHYS2": 59,
+   "MATH1": 79,
+   "WEB": 58,
+   "OOP": 69
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 70,
+     "CALC1": 60,
+     "PHYS1": 88
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 65,
+     "CALC2": 76,
+     "PHYS2": 59
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 79,
+     "WEB": 58,
+     "OOP": 69
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S062",
+  "name": "Arsen",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "working with images, prediction, sql, forecasting",
+  "completed": [],
+  "grades": {},
+  "failed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 35,
+     "CALC1": 38,
+     "PHYS1": 43
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S063",
+  "name": "Saltanat",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "maths, complexity, algorithm design",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA"
+  ],
+  "grades": {
+   "PROG1": 78,
+   "CALC1": 81,
+   "PHYS1": 80,
+   "PROG2": 89,
+   "CALC2": 94,
+   "PHYS2": 86,
+   "MATH1": 94,
+   "WEB": 91,
+   "OOP": 91,
+   "DSA": 95,
+   "DB": 81,
+   "DLD": 71,
+   "LINALG": 90,
+   "AI": 74,
+   "STAT1": 77,
+   "ARCH": 84,
+   "DAA": 74
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 78,
+     "CALC1": 81,
+     "PHYS1": 80
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 89,
+     "CALC2": 94,
+     "PHYS2": 86
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 94,
+     "WEB": 91,
+     "OOP": 91
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 95,
+     "DB": 81,
+     "DLD": 71,
+     "LINALG": 90
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 74,
+     "STAT1": 77,
+     "ARCH": 84,
+     "DAA": 74
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S064",
+  "name": "Farrukh",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "logic, puzzles, maths",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "OS",
+   "SE",
+   "ML",
+   "NET",
+   "GRAPH",
+   "FYP1",
+   "DM"
+  ],
+  "grades": {
+   "PROG1": 79,
+   "CALC1": 83,
+   "PHYS1": 88,
+   "PROG2": 100,
+   "CALC2": 79,
+   "PHYS2": 79,
+   "MATH1": 94,
+   "WEB": 89,
+   "OOP": 97,
+   "DSA": 95,
+   "DB": 86,
+   "DLD": 85,
+   "LINALG": 91,
+   "AI": 88,
+   "STAT1": 81,
+   "ARCH": 88,
+   "DAA": 81,
+   "OS": 91,
+   "SE": 77,
+   "ML": 74,
+   "NET": 79,
+   "GRAPH": 73,
+   "FYP1": 85,
+   "DM": 70
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 79,
+     "CALC1": 83,
+     "PHYS1": 88
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 100,
+     "CALC2": 79,
+     "PHYS2": 79
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 94,
+     "WEB": 89,
+     "OOP": 97
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 95,
+     "DB": 86,
+     "DLD": 85,
+     "LINALG": 91
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 88,
+     "STAT1": 81,
+     "ARCH": 88,
+     "DAA": 81
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 91,
+     "SE": 77,
+     "ML": 74
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 79,
+     "GRAPH": 73,
+     "FYP1": 85,
+     "DM": 70
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S065",
+  "name": "Daler",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "network attacks, combinatorics, protocols, hacking",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DB",
+   "DLD",
+   "LINALG",
+   "STAT1",
+   "ARCH",
+   "OS",
+   "NET"
+  ],
+  "grades": {
+   "PROG1": 66,
+   "CALC1": 66,
+   "PHYS1": 52,
+   "PROG2": 55,
+   "CALC2": 70,
+   "PHYS2": 58,
+   "MATH1": 61,
+   "WEB": 63,
+   "DB": 66,
+   "DLD": 71,
+   "LINALG": 57,
+   "STAT1": 52,
+   "ARCH": 70,
+   "OS": 61,
+   "NET": 76
+  },
+  "failed": [
+   "ADVSTAT",
+   "GRAPH",
+   "DM"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 66,
+     "CALC1": 66,
+     "PHYS1": 52
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 55,
+     "CALC2": 70,
+     "PHYS2": 58
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 61,
+     "WEB": 63
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DB": 66,
+     "DLD": 71,
+     "LINALG": 57
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "STAT1": 52,
+     "ARCH": 70
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 61,
+     "ADVSTAT": 48
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 76,
+     "GRAPH": 49,
+     "DM": 48
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "SEC",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S066",
+  "name": "Azamat",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "building applications, websites, forecasting, games",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 60,
+   "CALC1": 70,
+   "PHYS1": 77
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 60,
+     "CALC1": 70,
+     "PHYS1": 77
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S067",
+  "name": "Malika",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "games, javascript, teamwork on projects",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 85,
+   "CALC1": 72,
+   "PHYS1": 78
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 85,
+     "CALC1": 72,
+     "PHYS1": 78
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S068",
+  "name": "Saltanat",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "sql, frontend, games",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 67,
+   "CALC1": 63,
+   "PHYS1": 52,
+   "PROG2": 65,
+   "CALC2": 67,
+   "PHYS2": 57,
+   "MATH1": 52,
+   "WEB": 57,
+   "OOP": 64,
+   "DSA": 52,
+   "DB": 68,
+   "DLD": 53,
+   "STAT1": 57,
+   "ARCH": 67
+  },
+  "failed": [
+   "AI"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 67,
+     "CALC1": 63,
+     "PHYS1": 52
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 65,
+     "CALC2": 67,
+     "PHYS2": 57
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 52,
+     "WEB": 57,
+     "OOP": 64
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 52,
+     "DB": 68,
+     "DLD": 53
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 43,
+     "STAT1": 57,
+     "ARCH": 67
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S069",
+  "name": "Diana",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "chatbots, neural networks, machine learning",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 71,
+   "CALC1": 54,
+   "PHYS1": 64
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 71,
+     "CALC1": 54,
+     "PHYS1": 64
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S070",
+  "name": "Mehrona",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "data analysis, robots, language and text, the internet",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB"
+  ],
+  "grades": {
+   "PROG1": 65,
+   "CALC1": 67,
+   "PHYS1": 63,
+   "CALC2": 75,
+   "PHYS2": 55,
+   "MATH1": 57,
+   "WEB": 50
+  },
+  "failed": [
+   "PROG2"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 65,
+     "CALC1": 67,
+     "PHYS1": 63
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 44,
+     "CALC2": 75,
+     "PHYS2": 55
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 57,
+     "WEB": 50
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S071",
+  "name": "Farrukh",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "proofs, graphs, maths",
+  "completed": [
+   "PROG1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 57,
+   "PHYS1": 54
+  },
+  "failed": [
+   "CALC1"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 57,
+     "CALC1": 47,
+     "PHYS1": 54
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "MATH1",
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT",
+   "CALC2"
+  ]
+ },
+ {
+  "id": "S072",
+  "name": "Dana",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "matrices, maths, combinatorics, how hardware works",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 82,
+   "CALC1": 80,
+   "PHYS1": 91,
+   "PROG2": 95,
+   "CALC2": 76,
+   "PHYS2": 86,
+   "MATH1": 78,
+   "WEB": 85,
+   "OOP": 99
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 82,
+     "CALC1": 80,
+     "PHYS1": 91
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 95,
+     "CALC2": 76,
+     "PHYS2": 86
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 78,
+     "WEB": 85,
+     "OOP": 99
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S073",
+  "name": "Asel",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "graphs, algorithm design, puzzles",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "PHYS2",
+   "MATH1",
+   "WEB"
+  ],
+  "grades": {
+   "PROG1": 76,
+   "CALC1": 64,
+   "PHYS1": 69,
+   "PROG2": 67,
+   "PHYS2": 60,
+   "MATH1": 64,
+   "WEB": 53
+  },
+  "failed": [
+   "OOP"
+  ],
+  "retaken": [
+   "CALC1"
+  ],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 76,
+     "CALC1": 46,
+     "PHYS1": 69
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 67,
+     "PHYS2": 60
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "CALC1": 64,
+     "MATH1": 64,
+     "WEB": 53,
+     "OOP": 38
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT",
+   "CALC2"
+  ]
+ },
+ {
+  "id": "S074",
+  "name": "Yerlan",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "backend, javascript, testing software, proofs",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 79,
+   "CALC1": 71,
+   "PHYS1": 89,
+   "PROG2": 75,
+   "CALC2": 74,
+   "PHYS2": 79,
+   "MATH1": 80,
+   "WEB": 83,
+   "OOP": 75
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 79,
+     "CALC1": 71,
+     "PHYS1": 89
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 75,
+     "CALC2": 74,
+     "PHYS2": 79
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 80,
+     "WEB": 83,
+     "OOP": 75
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S075",
+  "name": "Alisher",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "frontend, user interface design, games, how hardware works",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA"
+  ],
+  "grades": {
+   "PROG1": 94,
+   "CALC1": 84,
+   "PHYS1": 89,
+   "PROG2": 100,
+   "CALC2": 100,
+   "PHYS2": 100,
+   "MATH1": 91,
+   "WEB": 100,
+   "OOP": 100,
+   "DSA": 99,
+   "DB": 100,
+   "DLD": 100,
+   "LINALG": 82,
+   "AI": 97,
+   "STAT1": 97,
+   "ARCH": 99,
+   "DAA": 100
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 94,
+     "CALC1": 84,
+     "PHYS1": 89
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 100,
+     "CALC2": 100,
+     "PHYS2": 100
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 91,
+     "WEB": 100,
+     "OOP": 100
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 99,
+     "DB": 100,
+     "DLD": 100,
+     "LINALG": 82
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 97,
+     "STAT1": 97,
+     "ARCH": 99,
+     "DAA": 100
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S076",
+  "name": "Diana",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "backend, websites, teamwork on projects",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA"
+  ],
+  "grades": {
+   "PROG1": 68,
+   "CALC1": 69,
+   "PHYS1": 70,
+   "PROG2": 68,
+   "CALC2": 62,
+   "PHYS2": 76,
+   "MATH1": 63,
+   "WEB": 76,
+   "OOP": 69,
+   "DSA": 73,
+   "DLD": 67,
+   "LINALG": 50,
+   "AI": 55,
+   "STAT1": 67,
+   "ARCH": 67,
+   "DAA": 55
+  },
+  "failed": [
+   "DB"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 68,
+     "CALC1": 69,
+     "PHYS1": 70
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 68,
+     "CALC2": 62,
+     "PHYS2": 76
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 63,
+     "WEB": 76,
+     "OOP": 69
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 73,
+     "DB": 49,
+     "DLD": 67,
+     "LINALG": 50
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 55,
+     "STAT1": 67,
+     "ARCH": 67,
+     "DAA": 55
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S077",
+  "name": "Asel",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "teamwork on projects, testing software, sql",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 77,
+   "CALC1": 91,
+   "PHYS1": 76,
+   "PROG2": 94,
+   "CALC2": 82,
+   "PHYS2": 80,
+   "MATH1": 56,
+   "WEB": 80,
+   "OOP": 94
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 77,
+     "CALC1": 91,
+     "PHYS1": 76
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 94,
+     "CALC2": 82,
+     "PHYS2": 80
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 56,
+     "WEB": 80,
+     "OOP": 94
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S078",
+  "name": "Marat",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "maths, complexity, graphs",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "OS",
+   "SE",
+   "NET",
+   "GRAPH",
+   "FYP1",
+   "DM"
+  ],
+  "grades": {
+   "PROG1": 69,
+   "CALC1": 74,
+   "PHYS1": 68,
+   "PROG2": 61,
+   "CALC2": 87,
+   "PHYS2": 81,
+   "MATH1": 73,
+   "WEB": 63,
+   "OOP": 88,
+   "DSA": 62,
+   "DB": 52,
+   "DLD": 68,
+   "LINALG": 73,
+   "AI": 68,
+   "STAT1": 73,
+   "ARCH": 52,
+   "DAA": 89,
+   "OS": 66,
+   "SE": 61,
+   "NET": 57,
+   "GRAPH": 67,
+   "FYP1": 78,
+   "DM": 70
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 74,
+     "PHYS1": 68
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 61,
+     "CALC2": 87,
+     "PHYS2": 81
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 73,
+     "WEB": 63,
+     "OOP": 88
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 62,
+     "DB": 52,
+     "DLD": 68
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 68,
+     "STAT1": 73,
+     "ARCH": 52,
+     "DAA": 89
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "LINALG": 73,
+     "OS": 66,
+     "SE": 61
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 57,
+     "GRAPH": 67,
+     "FYP1": 78,
+     "DM": 70
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S079",
+  "name": "Madina",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "logic, complexity, algorithm design",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 62,
+   "CALC1": 75,
+   "PHYS1": 50,
+   "PROG2": 70,
+   "CALC2": 83,
+   "PHYS2": 75,
+   "MATH1": 89,
+   "WEB": 68,
+   "OOP": 71
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 62,
+     "CALC1": 75,
+     "PHYS1": 50
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 70,
+     "CALC2": 83,
+     "PHYS2": 75
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 89,
+     "WEB": 68,
+     "OOP": 71
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S080",
+  "name": "Saltanat",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "apps, websites, games",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "OS",
+   "SE",
+   "ML",
+   "ADVSTAT",
+   "NET",
+   "GRAPH",
+   "MOBILE",
+   "FYP1"
+  ],
+  "grades": {
+   "PROG1": 69,
+   "CALC1": 65,
+   "PHYS1": 72,
+   "PROG2": 91,
+   "CALC2": 82,
+   "PHYS2": 80,
+   "MATH1": 65,
+   "WEB": 76,
+   "OOP": 84,
+   "DSA": 80,
+   "DB": 83,
+   "DLD": 78,
+   "LINALG": 56,
+   "AI": 81,
+   "STAT1": 74,
+   "ARCH": 67,
+   "DAA": 88,
+   "OS": 85,
+   "SE": 82,
+   "ML": 74,
+   "ADVSTAT": 60,
+   "NET": 80,
+   "GRAPH": 62,
+   "MOBILE": 89,
+   "FYP1": 63
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 65,
+     "PHYS1": 72
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 91,
+     "CALC2": 82,
+     "PHYS2": 80
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 65,
+     "WEB": 76,
+     "OOP": 84
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 80,
+     "DB": 83,
+     "DLD": 78,
+     "LINALG": 56
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 81,
+     "STAT1": 74,
+     "ARCH": 67,
+     "DAA": 88
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 85,
+     "SE": 82,
+     "ML": 74,
+     "ADVSTAT": 60
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 80,
+     "GRAPH": 62,
+     "FYP1": 63,
+     "MOBILE": 89
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": []
+ },
+ {
+  "id": "S081",
+  "name": "Nurlan",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "backend, websites, neural networks, games",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 79,
+   "CALC1": 80,
+   "PHYS1": 80,
+   "PROG2": 94,
+   "CALC2": 81,
+   "PHYS2": 75,
+   "MATH1": 83,
+   "WEB": 78,
+   "OOP": 86
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 79,
+     "CALC1": 80,
+     "PHYS1": 80
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 94,
+     "CALC2": 81,
+     "PHYS2": 75
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 83,
+     "WEB": 78,
+     "OOP": 86
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S082",
+  "name": "Aigerim",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "complexity, maths, proofs, protocols",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA"
+  ],
+  "grades": {
+   "PROG1": 72,
+   "CALC1": 67,
+   "PHYS1": 75,
+   "PROG2": 83,
+   "CALC2": 59,
+   "PHYS2": 75,
+   "MATH1": 70,
+   "WEB": 76,
+   "OOP": 59,
+   "DSA": 75,
+   "DB": 68,
+   "DLD": 64,
+   "AI": 76,
+   "STAT1": 58,
+   "ARCH": 70,
+   "DAA": 68
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 72,
+     "CALC1": 67,
+     "PHYS1": 75
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 83,
+     "CALC2": 59,
+     "PHYS2": 75
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 70,
+     "WEB": 76,
+     "OOP": 59
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 75,
+     "DB": 68,
+     "DLD": 64
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 76,
+     "STAT1": 58,
+     "ARCH": 70,
+     "DAA": 68
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "LINALG",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S083",
+  "name": "Arsen",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "puzzles, robots, neural networks, statistics",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 77,
+   "CALC1": 80,
+   "PHYS1": 64,
+   "PROG2": 94,
+   "CALC2": 80,
+   "PHYS2": 64,
+   "MATH1": 52,
+   "WEB": 60,
+   "OOP": 75
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 77,
+     "CALC1": 80,
+     "PHYS1": 64
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 94,
+     "CALC2": 80,
+     "PHYS2": 64
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 52,
+     "WEB": 60,
+     "OOP": 75
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S084",
+  "name": "Zarina",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "statistics, language and text, data analysis",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 82,
+   "CALC1": 81,
+   "PHYS1": 78
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 82,
+     "CALC1": 81,
+     "PHYS1": 78
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S085",
+  "name": "Daniyar",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "the internet, smart devices, neural networks, protocols",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 54,
+   "CALC1": 66,
+   "PHYS1": 59
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 54,
+     "CALC1": 66,
+     "PHYS1": 59
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT",
+   "MATH1"
+  ]
+ },
+ {
+  "id": "S086",
+  "name": "Gulnara",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "complexity, teamwork on projects, sql, apps",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 73,
+   "CALC1": 68,
+   "PHYS1": 70
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 73,
+     "CALC1": 68,
+     "PHYS1": 70
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S087",
+  "name": "Marat",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "complexity, maths, matrices",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "ADVSTAT",
+   "GRAPH"
+  ],
+  "grades": {
+   "PROG1": 69,
+   "CALC1": 74,
+   "PHYS1": 68,
+   "PROG2": 66,
+   "CALC2": 80,
+   "PHYS2": 56,
+   "MATH1": 72,
+   "WEB": 57,
+   "OOP": 52,
+   "DSA": 71,
+   "DB": 57,
+   "DLD": 56,
+   "LINALG": 71,
+   "AI": 60,
+   "STAT1": 52,
+   "ARCH": 62,
+   "DAA": 76,
+   "ADVSTAT": 58,
+   "GRAPH": 57
+  },
+  "failed": [
+   "OS",
+   "SE"
+  ],
+  "retaken": [
+   "ARCH"
+  ],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 74,
+     "PHYS1": 68
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 66,
+     "CALC2": 80,
+     "PHYS2": 56
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 72,
+     "WEB": 57,
+     "OOP": 52
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 71,
+     "DB": 57,
+     "DLD": 56,
+     "LINALG": 71
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 60,
+     "STAT1": 52,
+     "ARCH": 35
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 40,
+     "SE": 44,
+     "ADVSTAT": 58
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "ARCH": 62,
+     "GRAPH": 57,
+     "DAA": 76
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": []
+ },
+ {
+  "id": "S088",
+  "name": "Aibek",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "logic, graphs, problem solving",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 72,
+   "CALC1": 96,
+   "PHYS1": 67,
+   "PROG2": 73,
+   "CALC2": 80,
+   "PHYS2": 73,
+   "MATH1": 87,
+   "WEB": 65,
+   "OOP": 68
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 72,
+     "CALC1": 96,
+     "PHYS1": 67
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 73,
+     "CALC2": 80,
+     "PHYS2": 73
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 87,
+     "WEB": 65,
+     "OOP": 68
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S089",
+  "name": "Firuz",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "statistics, patterns in data, language and text",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "STAT1"
+  ],
+  "grades": {
+   "PROG1": 64,
+   "CALC1": 50,
+   "PHYS1": 68,
+   "PROG2": 65,
+   "CALC2": 52,
+   "PHYS2": 74,
+   "MATH1": 53,
+   "WEB": 68,
+   "OOP": 50,
+   "DSA": 53,
+   "DB": 65,
+   "DLD": 61,
+   "LINALG": 61,
+   "STAT1": 54
+  },
+  "failed": [
+   "AI"
+  ],
+  "retaken": [
+   "WEB",
+   "OOP"
+  ],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 64,
+     "CALC1": 50,
+     "PHYS1": 68
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 65,
+     "CALC2": 52,
+     "PHYS2": 74
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 53,
+     "WEB": 45,
+     "OOP": 49
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 53,
+     "DB": 65,
+     "DLD": 61,
+     "LINALG": 61
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "WEB": 68,
+     "OOP": 50,
+     "AI": 43,
+     "STAT1": 54
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S090",
+  "name": "Suhrob",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "robots, machine learning, backend, prediction",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "OS",
+   "SE",
+   "ML",
+   "GRAPH",
+   "FYP1"
+  ],
+  "grades": {
+   "PROG1": 66,
+   "CALC1": 63,
+   "PHYS1": 71,
+   "PROG2": 68,
+   "CALC2": 53,
+   "PHYS2": 56,
+   "MATH1": 68,
+   "WEB": 65,
+   "OOP": 74,
+   "DSA": 75,
+   "DB": 67,
+   "DLD": 53,
+   "LINALG": 76,
+   "AI": 72,
+   "STAT1": 69,
+   "ARCH": 51,
+   "OS": 66,
+   "SE": 70,
+   "ML": 82,
+   "GRAPH": 57,
+   "FYP1": 52
+  },
+  "failed": [
+   "NET"
+  ],
+  "retaken": [
+   "DSA"
+  ],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 66,
+     "CALC1": 63,
+     "PHYS1": 71
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 68,
+     "CALC2": 53,
+     "PHYS2": 56
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 68,
+     "WEB": 65,
+     "OOP": 74
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 45,
+     "DB": 67,
+     "DLD": 53,
+     "LINALG": 76
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "STAT1": 69,
+     "ARCH": 51
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 75,
+     "OS": 66,
+     "SE": 70,
+     "ML": 82
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 72,
+     "NET": 47,
+     "GRAPH": 57,
+     "FYP1": 52
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S091",
+  "name": "Alisher",
+  "year": 2,
+  "status": "part_time",
+  "profile_type": "software_web",
+  "interests": "user interface design, testing software, frontend",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "MATH1"
+  ],
+  "grades": {
+   "PROG1": 87,
+   "CALC1": 54,
+   "PHYS1": 62,
+   "PROG2": 72,
+   "CALC2": 58,
+   "MATH1": 60
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 87,
+     "CALC1": 54
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 72,
+     "CALC2": 58
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PHYS1": 62,
+     "MATH1": 60
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "DB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S092",
+  "name": "Kamila",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "memory and processes, matrices, privacy, the internet",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "AI",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 78,
+   "CALC1": 63,
+   "PHYS1": 51,
+   "PROG2": 75,
+   "CALC2": 61,
+   "PHYS2": 62,
+   "MATH1": 62,
+   "WEB": 72,
+   "OOP": 50,
+   "DSA": 58,
+   "DB": 67,
+   "DLD": 71,
+   "AI": 54,
+   "ARCH": 60
+  },
+  "failed": [
+   "LINALG",
+   "STAT1",
+   "DAA"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 78,
+     "CALC1": 63,
+     "PHYS1": 51
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 75,
+     "CALC2": 61,
+     "PHYS2": 62
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 62,
+     "WEB": 72,
+     "OOP": 50
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 58,
+     "DB": 67,
+     "DLD": 71,
+     "LINALG": 48
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 54,
+     "STAT1": 45,
+     "ARCH": 60,
+     "DAA": 38
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S093",
+  "name": "Kamila",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "teamwork on projects, apps, sql",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 82,
+   "CALC1": 66,
+   "PHYS1": 73,
+   "PROG2": 86,
+   "CALC2": 70,
+   "PHYS2": 82,
+   "MATH1": 62,
+   "WEB": 80,
+   "OOP": 77
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 82,
+     "CALC1": 66,
+     "PHYS1": 73
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 86,
+     "CALC2": 70,
+     "PHYS2": 82
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 62,
+     "WEB": 80,
+     "OOP": 77
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S094",
+  "name": "Shahzoda",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "smart devices, low-level systems, memory and processes",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DB",
+   "DLD",
+   "LINALG",
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 50,
+   "CALC1": 75,
+   "PHYS1": 76,
+   "CALC2": 61,
+   "PHYS2": 65,
+   "MATH1": 62,
+   "WEB": 63,
+   "DB": 54,
+   "DLD": 74,
+   "LINALG": 69,
+   "STAT1": 65,
+   "ARCH": 75
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 50,
+     "CALC1": 75,
+     "PHYS1": 76
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "CALC2": 61,
+     "PHYS2": 65
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 62,
+     "WEB": 63
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DB": 54,
+     "DLD": 74,
+     "LINALG": 69
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 65,
+     "ARCH": 75
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S095",
+  "name": "Elina",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "machine learning, patterns in data, backend, data analysis",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DB",
+   "DLD",
+   "LINALG",
+   "STAT1",
+   "ARCH",
+   "DM"
+  ],
+  "grades": {
+   "PROG1": 57,
+   "CALC1": 56,
+   "PHYS1": 60,
+   "CALC2": 57,
+   "PHYS2": 64,
+   "MATH1": 64,
+   "WEB": 63,
+   "DB": 63,
+   "DLD": 61,
+   "LINALG": 51,
+   "STAT1": 50,
+   "ARCH": 61,
+   "DM": 65
+  },
+  "failed": [
+   "ADVSTAT"
+  ],
+  "retaken": [
+   "DLD"
+  ],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 57,
+     "CALC1": 56,
+     "PHYS1": 60
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "CALC2": 57,
+     "PHYS2": 64
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 64,
+     "WEB": 63
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DB": 63,
+     "DLD": 49,
+     "LINALG": 51
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "STAT1": 50
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DLD": 61,
+     "ADVSTAT": 45
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "ARCH": 61,
+     "DM": 65
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "NLP",
+   "CV",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S096",
+  "name": "Azamat",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "puzzles, logic, maths",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 88,
+   "CALC1": 97,
+   "PHYS1": 90
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 88,
+     "CALC1": 97,
+     "PHYS1": 90
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "MATH1",
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT",
+   "CALC2"
+  ]
+ },
+ {
+  "id": "S097",
+  "name": "Aigerim",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "websites, user interface design, testing software",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 78,
+   "CALC1": 89,
+   "PHYS1": 100,
+   "PROG2": 97,
+   "CALC2": 81,
+   "PHYS2": 96,
+   "MATH1": 83,
+   "WEB": 97,
+   "OOP": 90
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 78,
+     "CALC1": 89,
+     "PHYS1": 100
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 97,
+     "CALC2": 81,
+     "PHYS2": 96
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 83,
+     "WEB": 97,
+     "OOP": 90
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S098",
+  "name": "Arsen",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "language and text, neural networks, algorithm design, forecasting",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "CV",
+   "OS",
+   "SE",
+   "ML",
+   "ADVSTAT",
+   "NET",
+   "GRAPH",
+   "DM"
+  ],
+  "grades": {
+   "PROG1": 62,
+   "CALC1": 68,
+   "PHYS1": 74,
+   "PROG2": 65,
+   "CALC2": 73,
+   "PHYS2": 72,
+   "MATH1": 76,
+   "WEB": 64,
+   "OOP": 70,
+   "DSA": 74,
+   "DB": 74,
+   "DLD": 57,
+   "LINALG": 67,
+   "AI": 89,
+   "STAT1": 67,
+   "ARCH": 68,
+   "CV": 58,
+   "OS": 61,
+   "SE": 51,
+   "ML": 62,
+   "ADVSTAT": 78,
+   "NET": 63,
+   "GRAPH": 50,
+   "DM": 76
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 62,
+     "CALC1": 68,
+     "PHYS1": 74
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 65,
+     "CALC2": 73,
+     "PHYS2": 72
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 76,
+     "WEB": 64,
+     "OOP": 70
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 74,
+     "DB": 74,
+     "DLD": 57,
+     "LINALG": 67
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 89,
+     "STAT1": 67,
+     "ARCH": 68
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 61,
+     "SE": 51,
+     "ML": 62,
+     "ADVSTAT": 78
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 63,
+     "GRAPH": 50,
+     "DM": 76,
+     "CV": 58
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DS",
+   "NLP"
+  ]
+ },
+ {
+  "id": "S099",
+  "name": "Kamila",
+  "year": 3,
+  "status": "part_time",
+  "profile_type": "theory",
+  "interests": "complexity, puzzles, graphs",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DSA",
+   "AI"
+  ],
+  "grades": {
+   "PROG1": 67,
+   "CALC1": 79,
+   "PHYS1": 57,
+   "PROG2": 70,
+   "CALC2": 88,
+   "PHYS2": 78,
+   "MATH1": 93,
+   "WEB": 80,
+   "DSA": 87,
+   "AI": 87
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 67,
+     "CALC1": 79
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 70,
+     "CALC2": 88
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PHYS1": 57,
+     "MATH1": 93
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PHYS2": 78,
+     "DSA": 87
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "WEB": 80,
+     "AI": 87
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DAA",
+   "LINALG",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S100",
+  "name": "Aruuke",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "games, backend, apps, neural networks",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "OS",
+   "SE",
+   "ML",
+   "ADVSTAT",
+   "NET",
+   "GRAPH",
+   "FYP1"
+  ],
+  "grades": {
+   "PROG1": 91,
+   "CALC1": 95,
+   "PHYS1": 69,
+   "PROG2": 100,
+   "CALC2": 91,
+   "PHYS2": 66,
+   "MATH1": 84,
+   "WEB": 90,
+   "OOP": 100,
+   "DSA": 79,
+   "DB": 100,
+   "DLD": 69,
+   "LINALG": 93,
+   "AI": 85,
+   "STAT1": 97,
+   "ARCH": 70,
+   "DAA": 88,
+   "OS": 100,
+   "SE": 74,
+   "ML": 94,
+   "ADVSTAT": 93,
+   "NET": 100,
+   "GRAPH": 100,
+   "FYP1": 70
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 91,
+     "CALC1": 95,
+     "PHYS1": 69
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 100,
+     "CALC2": 91,
+     "PHYS2": 66
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 84,
+     "WEB": 90,
+     "OOP": 100
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 79,
+     "DB": 100,
+     "DLD": 69,
+     "LINALG": 93
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 85,
+     "STAT1": 97,
+     "ARCH": 70,
+     "DAA": 88
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 100,
+     "SE": 74,
+     "ML": 94,
+     "ADVSTAT": 93
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 100,
+     "GRAPH": 100,
+     "FYP1": 70
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "MOBILE"
+  ]
+ },
+ {
+  "id": "S101",
+  "name": "Asel",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "robots, machine learning, prediction",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DB",
+   "LINALG",
+   "STAT1"
+  ],
+  "grades": {
+   "PROG1": 61,
+   "CALC1": 68,
+   "PHYS1": 53,
+   "PROG2": 58,
+   "CALC2": 53,
+   "PHYS2": 55,
+   "MATH1": 61,
+   "WEB": 59,
+   "DB": 53,
+   "LINALG": 69,
+   "STAT1": 60
+  },
+  "failed": [],
+  "retaken": [
+   "PROG2",
+   "PHYS2"
+  ],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 61,
+     "CALC1": 68,
+     "PHYS1": 53
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 49,
+     "CALC2": 53,
+     "PHYS2": 38
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 61,
+     "WEB": 59
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 58,
+     "PHYS2": 55,
+     "DB": 53,
+     "LINALG": 69
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 60
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S102",
+  "name": "Farrukh",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "proofs, logic, chatbots, maths",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DLD",
+   "LINALG",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 55,
+   "CALC1": 55,
+   "PHYS1": 57,
+   "CALC2": 60,
+   "PHYS2": 63,
+   "MATH1": 69,
+   "WEB": 54,
+   "DLD": 61,
+   "LINALG": 64,
+   "ARCH": 57
+  },
+  "failed": [
+   "DB",
+   "STAT1"
+  ],
+  "retaken": [
+   "MATH1"
+  ],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 55,
+     "CALC1": 55,
+     "PHYS1": 57
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "CALC2": 60,
+     "PHYS2": 63
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 47,
+     "WEB": 54
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DB": 45,
+     "DLD": 61,
+     "LINALG": 64
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 69,
+     "STAT1": 49,
+     "ARCH": 57
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DSA",
+   "DAA",
+   "AI",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S103",
+  "name": "Malika",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "patterns in data, forecasting, algorithm design, neural networks",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 69,
+   "CALC1": 88,
+   "PHYS1": 85
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 88,
+     "PHYS1": 85
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S104",
+  "name": "Elina",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "chatbots, prediction, working with images",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DB",
+   "DLD",
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 73,
+   "CALC1": 70,
+   "PHYS1": 74,
+   "PROG2": 79,
+   "CALC2": 73,
+   "PHYS2": 92,
+   "MATH1": 53,
+   "WEB": 63,
+   "OOP": 64,
+   "DB": 73,
+   "DLD": 83,
+   "STAT1": 78,
+   "ARCH": 73
+  },
+  "failed": [
+   "DSA"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 73,
+     "CALC1": 70,
+     "PHYS1": 74
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 79,
+     "CALC2": 73,
+     "PHYS2": 92
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 53,
+     "WEB": 63,
+     "OOP": 64
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DSA": 48,
+     "DB": 73,
+     "DLD": 83
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 78,
+     "ARCH": 73
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S105",
+  "name": "Asel",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "sql, teamwork on projects, websites",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 75,
+   "CALC1": 88,
+   "PHYS1": 75,
+   "PROG2": 98,
+   "CALC2": 87,
+   "PHYS2": 84,
+   "MATH1": 69,
+   "WEB": 83,
+   "OOP": 99
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 75,
+     "CALC1": 88,
+     "PHYS1": 75
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 98,
+     "CALC2": 87,
+     "PHYS2": 84
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 69,
+     "WEB": 83,
+     "OOP": 99
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "DB",
+   "SE",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S106",
+  "name": "Shahzoda",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "memory and processes, smart devices, how hardware works",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 67,
+   "CALC1": 71,
+   "PHYS1": 74,
+   "PROG2": 74,
+   "CALC2": 77,
+   "PHYS2": 72,
+   "MATH1": 74,
+   "WEB": 80,
+   "OOP": 84
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 67,
+     "CALC1": 71,
+     "PHYS1": 74
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 74,
+     "CALC2": 77,
+     "PHYS2": 72
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 74,
+     "WEB": 80,
+     "OOP": 84
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S107",
+  "name": "Asel",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "cryptography, memory and processes, network attacks, machine learning",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "CV"
+  ],
+  "grades": {
+   "PROG1": 64,
+   "CALC1": 68,
+   "PHYS1": 70,
+   "PROG2": 79,
+   "CALC2": 68,
+   "PHYS2": 57,
+   "MATH1": 71,
+   "WEB": 70,
+   "OOP": 69,
+   "DSA": 53,
+   "DB": 70,
+   "LINALG": 78,
+   "AI": 56,
+   "STAT1": 61,
+   "CV": 73
+  },
+  "failed": [
+   "DAA"
+  ],
+  "retaken": [
+   "PHYS2"
+  ],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 64,
+     "CALC1": 68,
+     "PHYS1": 70
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PROG2": 79,
+     "CALC2": 68,
+     "PHYS2": 49
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 71,
+     "WEB": 70,
+     "OOP": 69
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PHYS2": 57,
+     "DSA": 53,
+     "DB": 70,
+     "LINALG": 78
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 56,
+     "STAT1": 61,
+     "DAA": 47,
+     "CV": 73
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S108",
+  "name": "Ermek",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "patterns in data, language and text, data analysis",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DB",
+   "DLD",
+   "LINALG",
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 54,
+   "CALC1": 70,
+   "PHYS1": 61,
+   "CALC2": 67,
+   "PHYS2": 76,
+   "MATH1": 61,
+   "WEB": 74,
+   "DB": 59,
+   "DLD": 69,
+   "LINALG": 86,
+   "STAT1": 69,
+   "ARCH": 55
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 54,
+     "CALC1": 70,
+     "PHYS1": 61
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "CALC2": 67,
+     "PHYS2": 76
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "MATH1": 61,
+     "WEB": 74
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DB": 59,
+     "DLD": 69,
+     "LINALG": 86
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 69,
+     "ARCH": 55
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT"
+  ]
+ },
+ {
+  "id": "S109",
+  "name": "Daler",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "logic, algorithm design, graphs",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "OS",
+   "SE",
+   "ML",
+   "ADVSTAT",
+   "NET",
+   "GRAPH",
+   "FYP1"
+  ],
+  "grades": {
+   "PROG1": 74,
+   "CALC1": 60,
+   "PHYS1": 68,
+   "PROG2": 70,
+   "CALC2": 76,
+   "PHYS2": 61,
+   "MATH1": 73,
+   "WEB": 62,
+   "OOP": 67,
+   "DSA": 69,
+   "DB": 90,
+   "DLD": 63,
+   "LINALG": 70,
+   "AI": 63,
+   "STAT1": 61,
+   "ARCH": 53,
+   "DAA": 55,
+   "OS": 60,
+   "SE": 70,
+   "ML": 56,
+   "ADVSTAT": 55,
+   "NET": 69,
+   "GRAPH": 53,
+   "FYP1": 58
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 74,
+     "CALC1": 60,
+     "PHYS1": 68
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 70,
+     "CALC2": 76,
+     "PHYS2": 61
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 73,
+     "WEB": 62,
+     "OOP": 67
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 69,
+     "DB": 90,
+     "DLD": 63,
+     "LINALG": 70
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 63,
+     "STAT1": 61,
+     "ARCH": 53
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 60,
+     "SE": 70,
+     "ML": 56,
+     "ADVSTAT": 55
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 69,
+     "GRAPH": 53,
+     "FYP1": 58,
+     "DAA": 55
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": []
+ },
+ {
+  "id": "S110",
+  "name": "Nilufar",
+  "year": 3,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "backend, javascript, user interface design",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "MATH1",
+   "DB",
+   "LINALG"
+  ],
+  "grades": {
+   "PROG1": 55,
+   "CALC1": 51,
+   "PHYS1": 66,
+   "CALC2": 54,
+   "MATH1": 54,
+   "DB": 57,
+   "LINALG": 55
+  },
+  "failed": [
+   "PHYS2",
+   "WEB",
+   "STAT1"
+  ],
+  "retaken": [
+   "PROG1",
+   "PHYS1"
+  ],
+  "history": [
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PROG1": 36,
+     "CALC1": 51,
+     "PHYS1": 41
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "CALC2": 54
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 55,
+     "PHYS1": 66,
+     "MATH1": 54
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PHYS2": 49,
+     "DB": 57,
+     "LINALG": 55
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "WEB": 47,
+     "STAT1": 41
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "WEB",
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH",
+   "PROG2"
+  ]
+ },
+ {
+  "id": "S111",
+  "name": "Aida",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "language and text, data analysis, prediction",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DB",
+   "DLD",
+   "LINALG",
+   "STAT1",
+   "ARCH",
+   "ADVSTAT",
+   "GRAPH",
+   "DM"
+  ],
+  "grades": {
+   "PROG1": 64,
+   "CALC1": 66,
+   "PHYS1": 58,
+   "PROG2": 51,
+   "CALC2": 51,
+   "PHYS2": 66,
+   "MATH1": 62,
+   "WEB": 69,
+   "DB": 65,
+   "DLD": 60,
+   "LINALG": 60,
+   "STAT1": 65,
+   "ARCH": 57,
+   "ADVSTAT": 61,
+   "GRAPH": 59,
+   "DM": 75
+  },
+  "failed": [
+   "OS",
+   "ML",
+   "NET"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 64,
+     "CALC1": 66,
+     "PHYS1": 58
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 51,
+     "CALC2": 51,
+     "PHYS2": 66
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 62,
+     "WEB": 69
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DB": 65,
+     "DLD": 60,
+     "LINALG": 60
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "STAT1": 65,
+     "ARCH": 57
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 49,
+     "ML": 45,
+     "ADVSTAT": 61
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 43,
+     "GRAPH": 59,
+     "DM": 75
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "NLP",
+   "CV"
+  ]
+ },
+ {
+  "id": "S112",
+  "name": "Nurlan",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "frontend, backend, websites",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "CV",
+   "OS",
+   "SE",
+   "ADVSTAT",
+   "GRAPH",
+   "MOBILE",
+   "FYP1"
+  ],
+  "grades": {
+   "PROG1": 62,
+   "CALC1": 61,
+   "PHYS1": 75,
+   "PROG2": 74,
+   "CALC2": 65,
+   "PHYS2": 75,
+   "MATH1": 77,
+   "WEB": 66,
+   "OOP": 75,
+   "DSA": 69,
+   "DB": 61,
+   "DLD": 68,
+   "LINALG": 71,
+   "AI": 61,
+   "STAT1": 59,
+   "ARCH": 68,
+   "CV": 71,
+   "OS": 59,
+   "SE": 64,
+   "ADVSTAT": 59,
+   "GRAPH": 65,
+   "MOBILE": 74,
+   "FYP1": 61
+  },
+  "failed": [
+   "NET"
+  ],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 62,
+     "CALC1": 61,
+     "PHYS1": 75
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 74,
+     "CALC2": 65,
+     "PHYS2": 75
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 77,
+     "WEB": 66,
+     "OOP": 75
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 69,
+     "DB": 61,
+     "DLD": 68,
+     "LINALG": 71
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 61,
+     "STAT1": 59,
+     "ARCH": 68,
+     "CV": 71
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "OS": 59,
+     "SE": 64,
+     "ADVSTAT": 59
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "NET": 46,
+     "GRAPH": 65,
+     "FYP1": 61,
+     "MOBILE": 74
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": []
+ },
+ {
+  "id": "S113",
+  "name": "Zarina",
+  "year": 4,
+  "status": "part_time",
+  "profile_type": "software_web",
+  "interests": "sql, building applications, apps",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "DSA",
+   "DB",
+   "DLD",
+   "AI",
+   "STAT1",
+   "ARCH"
+  ],
+  "grades": {
+   "PROG1": 67,
+   "CALC1": 75,
+   "PHYS1": 69,
+   "PROG2": 72,
+   "CALC2": 75,
+   "PHYS2": 58,
+   "MATH1": 88,
+   "WEB": 64,
+   "DSA": 65,
+   "DB": 70,
+   "DLD": 65,
+   "AI": 69,
+   "STAT1": 56,
+   "ARCH": 54
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 67,
+     "CALC1": 75
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 72,
+     "CALC2": 75
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "PHYS1": 69,
+     "MATH1": 88
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "PHYS2": 58,
+     "DSA": 65
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "WEB": 64,
+     "AI": 69
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "DB": 70,
+     "DLD": 65
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "STAT1": 56,
+     "ARCH": 54
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "SE",
+   "OOP",
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S114",
+  "name": "Alisher",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "statistics, patterns in data, chatbots",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 62,
+   "CALC1": 60,
+   "PHYS1": 68
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 62,
+     "CALC1": 60,
+     "PHYS1": 68
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S115",
+  "name": "Dinara",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "low-level systems, network attacks, matrices, smart devices",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 73,
+   "CALC1": 57,
+   "PHYS1": 76,
+   "PROG2": 68,
+   "CALC2": 64,
+   "PHYS2": 71,
+   "MATH1": 59,
+   "WEB": 65,
+   "OOP": 80
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 73,
+     "CALC1": 57,
+     "PHYS1": 76
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 68,
+     "CALC2": 64,
+     "PHYS2": 71
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 59,
+     "WEB": 65,
+     "OOP": 80
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S116",
+  "name": "Ruslan",
+  "year": 4,
+  "status": "full_time",
+  "profile_type": "software_web",
+  "interests": "teamwork on projects, apps, javascript",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP",
+   "DSA",
+   "DB",
+   "DLD",
+   "LINALG",
+   "AI",
+   "STAT1",
+   "ARCH",
+   "DAA",
+   "OS",
+   "SE"
+  ],
+  "grades": {
+   "PROG1": 77,
+   "CALC1": 72,
+   "PHYS1": 55,
+   "PROG2": 74,
+   "CALC2": 57,
+   "PHYS2": 66,
+   "MATH1": 71,
+   "WEB": 72,
+   "OOP": 54,
+   "DSA": 75,
+   "DB": 71,
+   "DLD": 74,
+   "LINALG": 63,
+   "AI": 68,
+   "STAT1": 72,
+   "ARCH": 51,
+   "DAA": 55,
+   "OS": 70,
+   "SE": 65
+  },
+  "failed": [
+   "NET"
+  ],
+  "retaken": [
+   "AI",
+   "STAT1"
+  ],
+  "history": [
+   {
+    "term": "Fall 2023",
+    "grades": {
+     "PROG1": 77,
+     "CALC1": 72,
+     "PHYS1": 55
+    }
+   },
+   {
+    "term": "Spring 2024",
+    "grades": {
+     "PROG2": 74,
+     "CALC2": 57,
+     "PHYS2": 66
+    }
+   },
+   {
+    "term": "Fall 2024",
+    "grades": {
+     "MATH1": 71,
+     "WEB": 72,
+     "OOP": 54
+    }
+   },
+   {
+    "term": "Spring 2025",
+    "grades": {
+     "DSA": 75,
+     "DB": 71,
+     "DLD": 74
+    }
+   },
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "AI": 46,
+     "STAT1": 49,
+     "ARCH": 51,
+     "DAA": 55
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "LINALG": 63,
+     "OS": 70,
+     "SE": 65
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "AI": 68,
+     "STAT1": 72,
+     "NET": 39
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "MOBILE",
+   "GRAPH"
+  ]
+ },
+ {
+  "id": "S117",
+  "name": "Aruuke",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "ai_data",
+  "interests": "combinatorics, data analysis, robots, patterns in data",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 69,
+   "CALC1": 80,
+   "PHYS1": 73,
+   "PROG2": 65,
+   "CALC2": 79,
+   "PHYS2": 73,
+   "MATH1": 57,
+   "WEB": 73,
+   "OOP": 72
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 69,
+     "CALC1": 80,
+     "PHYS1": 73
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 65,
+     "CALC2": 79,
+     "PHYS2": 73
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 57,
+     "WEB": 73,
+     "OOP": 72
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
+  ]
+ },
+ {
+  "id": "S118",
+  "name": "Farrukh",
+  "year": 1,
+  "status": "full_time",
+  "profile_type": "theory",
+  "interests": "neural networks, problem solving, graphs, combinatorics",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1"
+  ],
+  "grades": {
+   "PROG1": 100,
+   "CALC1": 97,
+   "PHYS1": 92
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PROG1": 100,
+     "CALC1": 97,
+     "PHYS1": 92
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "MATH1",
+   "DSA",
+   "DAA",
+   "LINALG",
+   "AI",
+   "ADVSTAT",
+   "CALC2"
+  ]
+ },
+ {
+  "id": "S119",
+  "name": "Aigerim",
+  "year": 2,
+  "status": "full_time",
+  "profile_type": "systems_security",
+  "interests": "hacking, apps, memory and processes, how hardware works",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "PROG2",
+   "CALC2",
+   "PHYS2",
+   "MATH1",
+   "WEB",
+   "OOP"
+  ],
+  "grades": {
+   "PROG1": 70,
+   "CALC1": 63,
+   "PHYS1": 78,
+   "PROG2": 74,
+   "CALC2": 74,
+   "PHYS2": 62,
+   "MATH1": 66,
+   "WEB": 64,
+   "OOP": 64
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 70,
+     "CALC1": 63,
+     "PHYS1": 78
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "PROG2": 74,
+     "CALC2": 74,
+     "PHYS2": 62
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "MATH1": 66,
+     "WEB": 64,
+     "OOP": 64
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "OS",
+   "NET",
+   "SEC",
+   "ARCH",
+   "DLD",
+   "IOT"
+  ]
+ },
+ {
+  "id": "S120",
+  "name": "Zarina",
+  "year": 2,
+  "status": "part_time",
+  "profile_type": "ai_data",
+  "interests": "data analysis, forecasting, language and text, logic",
+  "completed": [
+   "PROG1",
+   "CALC1",
+   "PHYS1",
+   "CALC2",
+   "MATH1"
+  ],
+  "grades": {
+   "PROG1": 59,
+   "CALC1": 72,
+   "PHYS1": 70,
+   "CALC2": 72,
+   "MATH1": 59
+  },
+  "failed": [],
+  "retaken": [],
+  "history": [
+   {
+    "term": "Fall 2025",
+    "grades": {
+     "PROG1": 59,
+     "CALC1": 72
+    }
+   },
+   {
+    "term": "Spring 2026",
+    "grades": {
+     "CALC2": 72
+    }
+   },
+   {
+    "term": "Fall 2026",
+    "grades": {
+     "PHYS1": 70,
+     "MATH1": 59
+    }
+   }
+  ],
+  "next_term": "Spring 2027",
+  "relevant": [
+   "ML",
+   "AI",
+   "DS",
+   "DM",
+   "NLP",
+   "CV",
+   "ADVSTAT",
+   "STAT1",
+   "LINALG"
   ]
  }
 ]
