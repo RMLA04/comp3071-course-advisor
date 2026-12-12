@@ -273,11 +273,17 @@ with chat_tab:
         st.session_state.history.append(("user", question, None))
         st.session_state.history.append(("assistant", response.text, response.trace))
     avatars = {"user": ":material/person:", "assistant": ":material/school:"}
-    for role, text, trace in st.session_state.history:
-        with st.chat_message(role, avatar=avatars[role]):
-            st.markdown(text)
-            if role == "assistant":
-                show_trace(trace)
+    history = st.session_state.history
+    # Newest question and answer first, right under the input box; older ones below.
+    pairs = [history[i:i + 2] for i in range(0, len(history), 2)][::-1]
+    for n, pair in enumerate(pairs):
+        if n == 1:
+            st.caption("Earlier questions")
+        for role, text, trace in pair:
+            with st.chat_message(role, avatar=avatars[role]):
+                st.markdown(text)
+                if role == "assistant":
+                    show_trace(trace)
 
 
 # ---- tab 3: course map -------------------------------------------------------------------------
@@ -330,3 +336,4 @@ with eval_tab:
                     st.image(str(fig))
         with st.expander("All numbers (results.json)"):
             st.json(res, expanded=False)
+            
