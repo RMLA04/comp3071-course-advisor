@@ -77,7 +77,7 @@ def _features(chars: bool):
 
 
 CLASSIFIERS = {
-    "Logistic regression": lambda: LogisticRegression(C=10, max_iter=2000),
+    "Logistic regression": lambda:LogisticRegression(C=30, max_iter=2000),
     "Linear SVM": lambda: LinearSVC(),
     "Naive Bayes": lambda: ComplementNB(),
 }

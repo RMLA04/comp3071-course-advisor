@@ -37,7 +37,8 @@ from sklearn.pipeline import FeatureUnion, Pipeline
 
 from .catalogue import Catalogue, DATA_DIR
 
-INTENTS = ["prereq_check", "recommend", "course_info", "plan_path", "list_eligible"]
+INTENTS = ["prereq_check", "recommend", "course_info", "plan_path", "list_eligible",
+           "plan_graduation", "what_if"]
 
 COMPLETED_CUES = {"finished", "passed", "completed", "done", "did", "took", "taken",
                   "after", "have", "got", "with", "know"}
@@ -129,7 +130,7 @@ class IntentPrediction:
 
 
 class IntentClassifier:
-    def __init__(self, extractor: EntityExtractor, C: float = 10.0, use_chars: bool = True):
+    def __init__(self, extractor: EntityExtractor, C: float = 30.0, use_chars: bool = True):
         self.extractor = extractor
         word = TfidfVectorizer(lowercase=True, ngram_range=(1, 2), sublinear_tf=True)
         if use_chars:
@@ -209,6 +210,8 @@ def load_phrases(path: str | Path) -> tuple[list[str], list[str]]:
 
 # ---- baselines used in the evaluation ----------------------------------------
 KEYWORD_RULES = [
+    ("what_if", ("what if", "what happens if", "suppose", "if i fail", "if i drop", "if i skip")),
+    ("plan_graduation", ("graduat", "degree", "diploma", "finish my studies", "remaining semesters")),
     ("recommend", ("recommend", "suggest", "advise", "should i")),
     ("plan_path", ("prerequisite", "before", "path", "need", "require", "unlock", "reach")),
     ("course_info", ("about", "describe", "tell me", "information", "overview", "learn")),
